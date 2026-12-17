@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CATEGORIES, SITE } from '../../data/site';
+
+const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime()
+);
+---
+
+<BaseLayout
+  title={`文章分类 | ${SITE.name}`}
+  description="梯子榜全部博客文章分类目录：机场推荐、性价比方案、客户端与教程、专线与解锁、百科与防坑。"
+>
+  <section class="blog-hero" style="padding-block: 36px 28px;">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">首页</a>
+        <span>/</span>
+        <span style="color: var(--text);">文章分类</span>
+      </div>
+      <h1 style="font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; margin-bottom: 8px;">文章分类目录</h1>
+      <p style="color: var(--muted);">共 {Object.keys(CATEGORIES).length} 个专栏分类，合计 {posts.length} 篇文章。</p>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="container">
+      <div class="grid-2">
+        {Object.values(CATEGORIES).map((cat) => {
+          const catPosts = posts.filter((p) => p.data.category === cat.slug);
+          return (
+            <div class="airport-item-card">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+                <span class={`badge badge-${cat.badgeTone}`}>{cat.name}</span>
+                <span class="count-pill">{catPosts.length} 篇文章</span>
+              </div>
+              <h2 style="font-size: 1.18rem; font-weight: 850;">
+                <a href={`/categories/${cat.slug}/`} style="color: var(--text);">{cat.name}</a>
+              </h2>
+              <p style="font-size: 0.9rem; color: var(--muted);">{cat.description}</p>
+              <ul class="sidebar-list">
+                {catPosts.slice(0, 3).map((p) => (
+                  <li>
+                    <a href={`/posts/${p.id}/`}>
+                      <span>{p.data.title}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <div style="margin-top: auto; padding-top: 6px;">
+                <a href={`/categories/${cat.slug}/`} class="btn btn-sm btn-outline">查看全部 {catPosts.length} 篇 →</a>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

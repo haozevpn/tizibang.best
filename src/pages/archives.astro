@@ -1,0 +1,72 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Sidebar from '../components/Sidebar.astro';
+import { CATEGORIES, SITE } from '../data/site';
+
+const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime()
+);
+
+// Group by YYYY-MM
+const grouped = new Map<string, typeof allPosts>();
+for (const post of allPosts) {
+  const ym = (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 7);
+  const arr = grouped.get(ym) ?? [];
+  arr.push(post);
+  grouped.set(ym, arr);
+}
+---
+
+<BaseLayout
+  title={`文章时间轴归档 | ${SITE.name}`}
+  description="按月份时间顺序浏览梯子榜全站文章归档，快速查找各期测评、指南与客户端教程。"
+>
+  <section class="blog-hero" style="padding-block: 36px 28px;">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">首页</a>
+        <span>/</span>
+        <span style="color: var(--text);">文章归档</span>
+      </div>
+      <h1 style="font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; margin-bottom: 8px;">博客文章归档</h1>
+      <p style="color: var(--muted);">按最新更新月份倒序排列，共收录 {allPosts.length} 篇文章。</p>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top: 32px;">
+    <div class="blog-grid">
+      <div style="display: grid; gap: 28px;">
+        {Array.from(grouped.entries()).map(([month, posts]) => (
+          <section class="sidebar-card" style="padding: 24px;">
+            <h2 style="font-size: 1.15rem; font-weight: 850; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 2px solid var(--border); display: flex; justify-content: space-between; align-items: center;">
+              <span>{month}</span>
+              <span class="count-pill">{posts.length} 篇</span>
+            </h2>
+            <ul class="sidebar-list">
+              {posts.map((post) => {
+                const cat = CATEGORIES[post.data.category];
+                const d = (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 10);
+                return (
+                  <li style="padding: 10px 0;">
+                    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+                      <a href={`/posts/${post.id}/`} style="padding: 0; font-size: 0.96rem; font-weight: 700; color: var(--text);">
+                        {post.data.title}
+                      </a>
+                      <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
+                        <span class={`badge badge-${cat?.badgeTone ?? 'green'}`}>{cat?.name}</span>
+                        <time datetime={d} style="font-size: 0.8rem; color: var(--muted);">{d}</time>
+                      </div>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ))}
+      </div>
+
+      <Sidebar posts={allPosts} />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,260 @@
+---
+import { NAV_ITEMS, SITE } from '../data/site';
+import ThemeToggle from './ThemeToggle.astro';
+import AffiliateLink from './AffiliateLink.astro';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+const normalize = (p: string) => (p === '/' ? '/' : p.endsWith('/') ? p : `${p}/`);
+const activePath = normalize(currentPath);
+---
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner" id="header-inner">
+    <a class="site-logo" href="/">
+      <span class="site-logo-mark" aria-hidden="true">T</span>
+      <span>{SITE.name}<span class="site-logo-domain">.best</span></span>
+    </a>
+
+    <nav class="site-nav" aria-label="主导航">
+      <button
+        class="menu-button"
+        id="menu-button"
+        type="button"
+        popovertarget="site-menu"
+        popovertargetaction="toggle"
+        aria-controls="site-menu"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+        <span>菜单</span>
+      </button>
+
+      <ul id="site-menu" class="site-menu" popover="auto">
+        {NAV_ITEMS.map((item, idx) => {
+          const itemPath = normalize(item.href);
+          const isCurrent =
+            itemPath === '/'
+              ? activePath === '/'
+              : activePath.startsWith(itemPath) ||
+                Boolean(item.children?.some((c) => activePath === normalize(c.href)));
+
+          if (!item.children) {
+            return (
+              <li>
+                <a href={item.href} aria-current={isCurrent ? 'page' : undefined}>
+                  {item.label}
+                </a>
+              </li>
+            );
+          }
+
+          const subId = `submenu-${idx}`;
+          return (
+            <li class="nav-dropdown" data-nav-dropdown>
+              <button
+                class="dropdown-trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls={subId}
+                popovertarget={subId}
+                data-current={isCurrent ? 'true' : undefined}
+              >
+                <span>{item.label}</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+              <ul id={subId} class="dropdown-list">
+                {item.children.map((child) => (
+                  <>
+                    {child.sepBefore && <li class="dropdown-sep" role="separator" />}
+                    <li>
+                      <a
+                        href={child.href}
+                        aria-current={activePath === normalize(child.href) ? 'page' : undefined}
+                      >
+                        {child.label}
+                      </a>
+                    </li>
+                  </>
+                ))}
+              </ul>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <AffiliateLink
+        href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW"
+        class="header-cta"
+      >
+        极连云 8折 ↗
+      </AffiliateLink>
+      <ThemeToggle />
+    </div>
+  </div>
+</header>
+
+<script>
+  if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+    import('@oddbird/popover-polyfill');
+  }
+
+  const header = document.getElementById('site-header');
+  const inner = document.getElementById('header-inner');
+  const siteMenu = document.getElementById('site-menu');
+  const dropdownItems = Array.from(document.querySelectorAll('[data-nav-dropdown]'));
+
+  let isWide = false;
+  let lastMeasuredWidth = 0;
+
+  function syncDropdowns(wide: boolean) {
+    for (const item of dropdownItems) {
+      const trigger = item.querySelector(':scope > .dropdown-trigger') as HTMLButtonElement | null;
+      const list = item.querySelector(':scope > .dropdown-list') as HTMLElement | null;
+      if (!trigger || !list) continue;
+
+      if (wide) {
+        list.setAttribute('popover', 'auto');
+        list.hidden = false;
+        trigger.setAttribute('aria-expanded', 'false');
+      } else {
+        list.removeAttribute('popover');
+        list.hidden = true;
+        trigger.setAttribute('aria-expanded', 'false');
+      }
+    }
+  }
+
+  function measureLayout() {
+    if (!header || !inner || !siteMenu) return;
+
+    const currentWidth = header.clientWidth;
+    if (!isWide && lastMeasuredWidth && currentWidth <= lastMeasuredWidth) {
+      return;
+    }
+
+    const menuWasOpen = !isWide && siteMenu.matches(':popover-open');
+
+    header.classList.add('is-measuring');
+    header.classList.add('is-wide');
+    // Temporarily hide dropdowns in measurement so open submenus don't distort scrollWidth
+    for (const item of dropdownItems) {
+      const list = item.querySelector(':scope > .dropdown-list') as HTMLElement | null;
+      if (list) list.hidden = true;
+    }
+
+    const fits = inner.scrollWidth <= inner.clientWidth + 1;
+
+    isWide = fits;
+    lastMeasuredWidth = currentWidth;
+
+    if (fits) {
+      header.classList.add('is-wide');
+      siteMenu.removeAttribute('popover');
+    } else {
+      header.classList.remove('is-wide');
+      siteMenu.setAttribute('popover', 'auto');
+    }
+
+    syncDropdowns(fits);
+
+    if (!fits && menuWasOpen) {
+      try {
+        (siteMenu as HTMLElement & { showPopover?: () => void }).showPopover?.();
+      } catch {}
+    }
+
+    requestAnimationFrame(() => {
+      header.classList.remove('is-measuring');
+    });
+  }
+
+  // Dropdown interactions for both narrow (disclosure) and wide (popover + hover preview)
+  for (const item of dropdownItems) {
+    const trigger = item.querySelector(':scope > .dropdown-trigger') as HTMLButtonElement | null;
+    const list = item.querySelector(':scope > .dropdown-list') as HTMLElement | null;
+    if (!trigger || !list) continue;
+
+    let hoverPreview = false;
+
+    trigger.addEventListener('click', (e) => {
+      if (!isWide) {
+        e.preventDefault();
+        const expanded = trigger.getAttribute('aria-expanded') === 'true';
+        list.hidden = expanded;
+        trigger.setAttribute('aria-expanded', String(!expanded));
+      } else if (hoverPreview) {
+        hoverPreview = false;
+        e.preventDefault();
+      }
+    });
+
+    list.addEventListener('toggle', (e: Event) => {
+      if (!isWide) return;
+      const toggleEvent = e as ToggleEvent;
+      const open = toggleEvent.newState === 'open';
+      trigger.setAttribute('aria-expanded', String(open));
+      if (!open) hoverPreview = false;
+
+      if (open && !CSS.supports('position-area', 'block-end')) {
+        const tRect = trigger.getBoundingClientRect();
+        const lRect = list.getBoundingClientRect();
+        let top = tRect.bottom + 8;
+        if (top + lRect.height > window.innerHeight - 12) {
+          top = Math.max(12, tRect.top - lRect.height - 8);
+        }
+        const left = Math.max(12, Math.min(tRect.left, window.innerWidth - lRect.width - 12));
+        list.style.top = `${top}px`;
+        list.style.left = `${left}px`;
+      }
+    });
+
+    item.addEventListener('pointerenter', (e) => {
+      if (!isWide || !window.matchMedia('(hover: hover)').matches || (e as PointerEvent).pointerType === 'touch') {
+        return;
+      }
+      if (!list.matches(':popover-open')) {
+        hoverPreview = true;
+        try {
+          (list as HTMLElement & { showPopover?: (opts?: { source?: HTMLElement }) => void }).showPopover?.({ source: trigger });
+        } catch {}
+      }
+    });
+
+    item.addEventListener('pointerleave', () => {
+      if (!isWide || !hoverPreview) return;
+      hoverPreview = false;
+      try {
+        (list as HTMLElement & { hidePopover?: () => void }).hidePopover?.();
+      } catch {}
+    });
+
+    item.addEventListener('focusout', (e) => {
+      if (!isWide) return;
+      const related = (e as FocusEvent).relatedTarget as Node | null;
+      if (related && !item.contains(related) && list.matches(':popover-open')) {
+        try {
+          (list as HTMLElement & { hidePopover?: () => void }).hidePopover?.();
+        } catch {}
+      }
+    });
+  }
+
+  measureLayout();
+
+  if (header && siteMenu && 'ResizeObserver' in window) {
+    const ro = new ResizeObserver(() => measureLayout());
+    ro.observe(header);
+    ro.observe(siteMenu);
+  } else {
+    window.addEventListener('resize', measureLayout);
+  }
+</script>

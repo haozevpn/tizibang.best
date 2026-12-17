@@ -1,0 +1,53 @@
+---
+import { CATEGORIES, SITE } from '../data/site';
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="site-logo" style="margin-bottom: 10px;">
+          <span class="site-logo-mark" aria-hidden="true">T</span>
+          <span>{SITE.name}<span class="site-logo-domain">.best</span></span>
+        </div>
+        <p style="font-size: 0.86rem; color: var(--muted); max-inline-size: 34ch; line-height: 1.7;">
+          独立运营的机场推荐与网络技术测评博客。基于真实体验撰写评测与教程，每月人工核对价格、折扣码与跑路预警。
+        </p>
+      </div>
+
+      <div>
+        <div class="footer-heading">博客栏目</div>
+        <ul class="footer-links">
+          {Object.values(CATEGORIES).map((cat) => (
+            <li><a href={`/categories/${cat.slug}/`}>{cat.name}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-heading">专题频道</div>
+        <ul class="footer-links">
+          <li><a href="/rankings/">2026 机场排行榜</a></li>
+          <li><a href="/coupons/">优惠码大全</a></li>
+          <li><a href="/tools/">测速与检测工具</a></li>
+          <li><a href="/faq/">常见问题 FAQ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-heading">归档与订阅</div>
+        <ul class="footer-links">
+          <li><a href="/archives/">时间轴归档</a></li>
+          <li><a href="/tags/">全站标签云</a></li>
+          <li><a href="/rss.xml">RSS 订阅源</a></li>
+          <li><a href="/sitemap-index.xml">Sitemap 站点地图</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 {SITE.domain} · 独立博客</span>
+      <span>{SITE.disclaimer}</span>
+    </div>
+  </div>
+</footer>

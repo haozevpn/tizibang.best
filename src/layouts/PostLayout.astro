@@ -1,0 +1,189 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { MarkdownHeading } from 'astro';
+import BaseLayout from './BaseLayout.astro';
+import AffiliateLink from '../components/AffiliateLink.astro';
+import { CATEGORIES, SITE } from '../data/site';
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+  headings: MarkdownHeading[];
+  prevPost?: CollectionEntry<'posts'> | null;
+  nextPost?: CollectionEntry<'posts'> | null;
+  relatedPosts?: CollectionEntry<'posts'>[];
+}
+
+const { post, headings, prevPost, nextPost, relatedPosts = [] } = Astro.props;
+const { title, description, keywords, category, badgeLabel, tags, pubDate, updatedDate, author, readingTime, wordCount } = post.data;
+const catMeta = CATEGORIES[category];
+const pubStr = pubDate.toISOString().slice(0, 10);
+const updStr = (updatedDate ?? pubDate).toISOString().slice(0, 10);
+const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  datePublished: pubStr,
+  dateModified: updStr,
+  author: {
+    '@type': 'Person',
+    name: author,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.name,
+  },
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': `${SITE.url}/posts/${post.id}/`,
+  },
+};
+---
+
+<BaseLayout
+  title={`${title} | ${SITE.name}`}
+  description={description}
+  keywords={keywords}
+  ogType="article"
+  jsonLd={jsonLd}
+>
+  <div class="container">
+    <div class="article-layout">
+      <div>
+        <nav class="breadcrumbs" aria-label="面包屑导航">
+          <a href="/">首页</a>
+          <span aria-hidden="true">/</span>
+          <a href={`/categories/${category}/`}>{catMeta?.name}</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" style="color: var(--text);">{title}</span>
+        </nav>
+
+        <article>
+          <header class="article-header">
+            <div>
+              <a href={`/categories/${category}/`} class={`badge badge-${catMeta?.badgeTone ?? 'green'}`}>
+                {badgeLabel ?? catMeta?.name}
+              </a>
+            </div>
+            <h1 class="article-title">{title}</h1>
+            <div class="article-meta">
+              <span>作者：{author}</span>
+              <span>发布：<time datetime={pubStr}>{pubStr}</time></span>
+              {updStr !== pubStr && <span>更新：<time datetime={updStr}>{updStr}</time></span>}
+              {readingTime && <span>{readingTime}</span>}
+              {wordCount && <span>{wordCount}</span>}
+            </div>
+          </header>
+
+          <div class="article-prose">
+            <slot />
+          </div>
+
+          {tags.length > 0 && (
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border);">
+              <span style="font-size: 0.82rem; color: var(--muted); align-self: center;">标签：</span>
+              {tags.map((tag) => (
+                <a href={`/tags/${encodeURIComponent(tag)}/`} class="tag-chip">#{tag}</a>
+              ))}
+            </div>
+          )}
+
+          <p style="margin-top: 18px; padding: 12px 16px; border-radius: var(--radius-sm); background: var(--surface-alt); font-size: 0.8rem; color: var(--muted);">
+            <strong>推广披露：</strong>本文部分机场链接含推广合作返佣，但测评观点与实测数据均保持独立客观，详情可查看 <a href="/rankings/#disclosure">完整排行榜与披露说明</a>。
+          </p>
+        </article>
+
+        {(prevPost || nextPost) && (
+          <nav class="post-footer-nav" aria-label="文章上下篇">
+            {prevPost ? (
+              <a href={`/posts/${prevPost.id}/`} class="post-nav-card">
+                <div class="post-nav-label">← 上一篇</div>
+                <div class="post-nav-title">{prevPost.data.title}</div>
+              </a>
+            ) : <div />}
+            {nextPost ? (
+              <a href={`/posts/${nextPost.id}/`} class="post-nav-card" style="text-align: right;">
+                <div class="post-nav-label">下一篇 →</div>
+                <div class="post-nav-title">{nextPost.data.title}</div>
+              </a>
+            ) : <div />}
+          </nav>
+        )}
+
+        {relatedPosts.length > 0 && (
+          <section style="margin-top: 36px;">
+            <h2 style="font-size: 1.08rem; font-weight: 850; margin-bottom: 14px;">同栏目推荐阅读</h2>
+            <div class="grid-2">
+              {relatedPosts.map((rp) => (
+                <a href={`/posts/${rp.id}/`} class="post-nav-card">
+                  <div class="post-nav-label">{rp.data.updatedDate?.toISOString().slice(0, 10) ?? rp.data.pubDate.toISOString().slice(0, 10)}</div>
+                  <div class="post-nav-title">{rp.data.title}</div>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
+
+      <aside class="article-aside" aria-label="文章目录与推荐">
+        <div class="sidebar-card" style="border-color: color-mix(in srgb, var(--accent) 32%, transparent);">
+          <div class="sidebar-card-title">
+            <span>本月首选专线</span>
+            <span class="badge badge-green">8折码</span>
+          </div>
+          <div style="font-weight: 850; margin-bottom: 6px;">极连云 JLY VIP</div>
+          <p style="font-size: 0.82rem; color: var(--muted); margin-bottom: 12px; line-height: 1.6;">
+            IEPL/IPLC 物理专线，1.0 倍率不限设备，起步 ¥15.5/月。优惠码 <code class="cp-code">JLY888</code>。
+          </p>
+          <AffiliateLink
+            href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW"
+            class="btn btn-sm btn-block"
+          >
+            前往极连云注册 →
+          </AffiliateLink>
+        </div>
+
+        {tocHeadings.length > 0 && (
+          <div class="sidebar-card">
+            <div class="sidebar-card-title">本文目录</div>
+            <ul class="toc-list" id="article-toc">
+              {tocHeadings.map((h) => (
+                <li>
+                  <a href={`#${h.slug}`} class={h.depth === 3 ? 'toc-h3' : undefined}>
+                    {h.text}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const tocLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('#article-toc a'));
+    if (tocLinks.length && 'IntersectionObserver' in window) {
+      const headingEls = tocLinks
+        .map((a) => document.getElementById(a.getAttribute('href')?.slice(1) || ''))
+        .filter((el): el is HTMLElement => Boolean(el));
+
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              tocLinks.forEach((l) => l.classList.remove('is-active'));
+              const active = tocLinks.find((l) => l.getAttribute('href') === `#${entry.target.id}`);
+              active?.classList.add('is-active');
+              break;
+            }
+          }
+        },
+        { rootMargin: '-80px 0px -65% 0px', threshold: 0.1 }
+      );
+      headingEls.forEach((el) => io.observe(el));
+    }
+  </script>
+</BaseLayout>

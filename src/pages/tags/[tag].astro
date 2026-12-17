@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import { SITE } from '../../data/site';
+
+export async function getStaticPaths() {
+  const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+    (a, b) => (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime()
+  );
+
+  const uniqueTags = Array.from(new Set(posts.flatMap((p) => p.data.tags)));
+
+  return uniqueTags.map((tag) => ({
+    params: { tag },
+    props: {
+      tag,
+      tagPosts: posts.filter((p) => p.data.tags.includes(tag)),
+      allPosts: posts,
+    },
+  }));
+}
+
+const { tag, tagPosts, allPosts } = Astro.props;
+---
+
+<BaseLayout
+  title={`#${tag} 相关文章 | ${SITE.name}`}
+  description={`梯子榜关于「${tag}」的全部机场测评、工具与使用教程文章（共 ${tagPosts.length} 篇）。`}
+>
+  <section class="blog-hero" style="padding-block: 36px 28px;">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">首页</a>
+        <span>/</span>
+        <a href="/tags/">标签</a>
+        <span>/</span>
+        <span style="color: var(--text);">#{tag}</span>
+      </div>
+      <span class="badge badge-green" style="margin-bottom: 10px;">专题标签</span>
+      <h1 style="font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; margin-bottom: 8px;">#{tag}</h1>
+      <p style="color: var(--muted);">共找到 {tagPosts.length} 篇相关文章</p>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top: 32px;">
+    <div class="blog-grid">
+      <div class="post-feed">
+        {tagPosts.map((post) => (
+          <PostCard post={post} />
+        ))}
+      </div>
+      <Sidebar posts={allPosts} />
+    </div>
+  </section>
+</BaseLayout>

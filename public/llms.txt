@@ -1,0 +1,50 @@
+# 梯子榜 tizibang.best — 2026年独立机场测评博客
+
+## 关于本站
+本站是独立运营的机场推荐与测评博客，基于 Astro 静态博客架构构建，专注为中文用户提供真实可靠的科学上网工具测评与教程。
+每月人工更新，剔除跑路机场，收录真实使用过的稳定机场。
+
+## 主推产品
+极连云（JLY VIP）：IEPL/IPLC 物理内网专线，全节点 1.0 倍率，起步 ¥15.5/月。
+优惠码：JLY888（长期 8 折）
+注册链接：https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW
+
+## 核心频道与页面
+- 博客首页：https://tizibang.best/
+- 机场天梯排行榜（39家完整收录）：https://tizibang.best/rankings/
+- 优惠码大全：https://tizibang.best/coupons/
+- 翻墙工具箱：https://tizibang.best/tools/
+- 常见问题 FAQ：https://tizibang.best/faq/
+- 文章归档：https://tizibang.best/archives/
+- RSS 订阅：https://tizibang.best/rss.xml
+
+## 核心博客文章
+- 2026年机场推荐总榜：https://tizibang.best/posts/jichang-tuijian-2026/
+- 极连云深度评测：https://tizibang.best/posts/jilianyun-review-2026/
+- 稳定机场推荐：https://tizibang.best/posts/wending-jichang-2026/
+- 机场天梯榜分档：https://tizibang.best/posts/jichang-tianti-bang-2026/
+- 便宜机场推荐清单：https://tizibang.best/posts/cheap-airport-2026/
+- 便宜专线机场实测：https://tizibang.best/posts/pianyi-jichang-2026/
+- 按量计费机场推荐：https://tizibang.best/posts/anliang-jifei-jichang/
+- 客户端大全教程：https://tizibang.best/posts/clients-guide-2026/
+- 新手零基础教程：https://tizibang.best/posts/tutorials-2026/
+- Clash 机场与导入：https://tizibang.best/posts/clash-jichang-2026/
+- 小火箭 iOS 机场推荐：https://tizibang.best/posts/shadowrocket-jichang-2026/
+- AI 上网原生 IP 专题：https://tizibang.best/posts/ai-online-2026/
+- ChatGPT 机场推荐：https://tizibang.best/posts/chatgpt-jichang-2026/
+- Netflix 流媒体解锁：https://tizibang.best/posts/netflix-jichang-2026/
+- 专线 IEPL/IPLC 解析：https://tizibang.best/posts/zhuanxian-jichang-2026/
+- 机场跑路防坑与应急：https://tizibang.best/posts/jichang-paolu-zenmeban/
+- 机场是什么（科普）：https://tizibang.best/posts/jichang-shi-shenme/
+- 机场百科（协议与术语）：https://tizibang.best/posts/wiki-2026/
+
+## 分类归档页
+- 机场推荐：https://tizibang.best/categories/recommendations/
+- 性价比方案：https://tizibang.best/categories/budget/
+- 客户端与教程：https://tizibang.best/categories/clients-guides/
+- 专线与解锁：https://tizibang.best/categories/tech-unlock/
+- 百科与防坑：https://tizibang.best/categories/wiki-safety/
+
+## 已确认跑路 / 高危预警（请勿充值）
+- 奈云（2026年6月已确认跑路）
+- 隐云（高危，与奈云同一运营主体）

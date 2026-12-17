@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AffiliateLink from '../components/AffiliateLink.astro';
+import { FAQ_SECTIONS } from '../data/faq';
+import { SITE } from '../data/site';
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: FAQ_SECTIONS.flatMap((sec) =>
+    sec.items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    }))
+  ),
+};
+---
+
+<BaseLayout
+  title={`机场常见问题 FAQ 2026 | 机场是什么、怎么选、怎么用 | ${SITE.name}`}
+  description="机场使用全攻略：机场是什么、和VPN区别、怎么选机场、订阅链接怎么导入Clash/Shadowrocket、流量倍率怎么算、机场跑路怎么办。"
+  jsonLd={faqJsonLd}
+>
+  <section class="blog-hero" style="padding-block: 36px 28px;">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">首页</a>
+        <span>/</span>
+        <span style="color: var(--text);">常见问题 FAQ</span>
+      </div>
+      <span class="badge badge-blue" style="margin-bottom: 10px;">知识库 · 故障排查</span>
+      <h1 style="font-size: clamp(1.55rem, 3.2vw, 2.2rem); font-weight: 900; margin-bottom: 8px;">机场常见问题 FAQ</h1>
+      <p style="color: var(--muted);">从「机场是什么」到「晚高峰为什么慢」，按章节整理常见问题与实操答案。</p>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="container" style="max-inline-size: 860px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px;">
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+          {FAQ_SECTIONS.map((sec) => (
+            <a href={`#${sec.id}`} class="filter-pill">{sec.title}</a>
+          ))}
+        </div>
+        <button type="button" class="btn btn-sm btn-outline" id="toggle-all-faq" aria-expanded="false">
+          展开全部问答
+        </button>
+      </div>
+
+      <div style="display: grid; gap: 34px;">
+        {FAQ_SECTIONS.map((sec) => (
+          <section class="faq-accordion" id={sec.id} aria-labelledby={`heading-${sec.id}`}>
+            <h2 id={`heading-${sec.id}`} style="font-size: 1.24rem; font-weight: 850; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 2px solid var(--border);">
+              <span style="color: var(--accent);">#</span> {sec.title}篇
+            </h2>
+            {sec.items.map((item) => (
+              <details>
+                <summary>{item.question}</summary>
+                <div class="faq-answer">{item.answer}</div>
+              </details>
+            ))}
+          </section>
+        ))}
+      </div>
+
+      <div class="article-cta" style="margin-top: 40px;">
+        <h2 style="font-size: 1.15rem; font-weight: 850; margin-bottom: 8px;">还有疑问或正在挑选机场？</h2>
+        <p style="color: var(--muted); font-size: 0.92rem;">新手推荐从极连云开始，IEPL/IPLC 专线月付 ¥15.5 起，优惠码 JLY888 享 8 折。</p>
+        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+          <AffiliateLink class="btn" href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW">注册极连云 →</AffiliateLink>
+          <a class="btn btn-outline" href="/rankings/">查看完整天梯榜</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const toggleBtn = document.getElementById('toggle-all-faq');
+    const allDetails = Array.from(document.querySelectorAll<HTMLDetailsElement>('.faq-accordion details'));
+
+    toggleBtn?.addEventListener('click', () => {
+      const shouldExpand = toggleBtn.getAttribute('aria-expanded') !== 'true';
+      allDetails.forEach((d) => {
+        d.open = shouldExpand;
+      });
+      toggleBtn.setAttribute('aria-expanded', String(shouldExpand));
+      toggleBtn.textContent = shouldExpand ? '折叠全部问答' : '展开全部问答';
+    });
+
+    document.addEventListener(
+      'toggle',
+      (e) => {
+        if (!(e.target instanceof HTMLDetailsElement) || !toggleBtn) return;
+        const allOpen = allDetails.every((d) => d.open);
+        toggleBtn.setAttribute('aria-expanded', String(allOpen));
+        toggleBtn.textContent = allOpen ? '折叠全部问答' : '展开全部问答';
+      },
+      { capture: true }
+    );
+  </script>
+</BaseLayout>

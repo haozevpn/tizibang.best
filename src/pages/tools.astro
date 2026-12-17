@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { TOOL_CATEGORIES } from '../data/tools';
+import { SITE } from '../data/site';
+---
+
+<BaseLayout
+  title={`翻墙工具大全 2026：测速 / IP检测 / DNS泄漏 / 流媒体解锁检测 | ${SITE.name}`}
+  description="翻墙常用在线工具整理：节点延迟测速、IP归属检测、DNS泄漏测试、流媒体解锁检测、ChatGPT访问测试，直接用不用下载。"
+  keywords="IP检测,DNS泄漏检测,流媒体解锁检测,订阅转换,Clash控制面板"
+>
+  <section class="blog-hero" style="padding-block: 36px 28px;">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">首页</a>
+        <span>/</span>
+        <span style="color: var(--text);">翻墙工具箱</span>
+      </div>
+      <span class="badge badge-purple" style="margin-bottom: 10px;">在线检测 · 无需安装</span>
+      <h1 style="font-size: clamp(1.55rem, 3.2vw, 2.2rem); font-weight: 900; margin-bottom: 8px;">
+        翻墙工具大全 2026：测速 / IP 检测 / 解锁一站搞定
+      </h1>
+      <p style="color: var(--muted);">开启代理后直接访问以下在线检测站或运行脚本，即可校验当前节点的真实 IP、DNS 泄漏、延迟与解锁能力。</p>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="article-layout">
+      <div>
+        <div class="info-box">
+          使用建议：测试「国内直连 vs 代理分流」时，可分别开启 Clash 规则模式与全局模式对照测试结果；检查 AI 访问稳定性请重点关注 `ipinfo.io` 和 `scamalytics`。
+        </div>
+
+        {TOOL_CATEGORIES.map((cat) => (
+          <section id={cat.id} style="margin-top: 34px; scroll-margin-top: 84px;">
+            <h2 style="font-size: 1.25rem; font-weight: 850; margin-bottom: 6px; padding-bottom: 8px; border-bottom: 2px solid var(--border);">
+              <span style="color: var(--accent);">#</span> {cat.title}
+            </h2>
+            {cat.subtitle && (
+              <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 14px;">{cat.subtitle}</p>
+            )}
+
+            <div class="grid-2">
+              {cat.items.map((tool) => (
+                <div class="airport-item-card" style="padding: 18px 20px;">
+                  <div style="font-weight: 800; font-size: 1rem;">{tool.name}</div>
+                  <p style="font-size: 0.87rem; color: var(--muted); line-height: 1.65;">{tool.description}</p>
+
+                  {tool.command && (
+                    <div style="background: var(--surface-alt); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px;">
+                      <code style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent); word-break: break-all;">
+                        {tool.command}
+                      </code>
+                      <button type="button" class="copy-btn" data-copy={tool.command} style="align-self: flex-end;">
+                        复制命令
+                      </button>
+                    </div>
+                  )}
+
+                  {tool.url && (
+                    <div style="margin-top: auto; padding-top: 4px;">
+                      <a href={tool.url} class="btn btn-sm btn-outline" rel="noopener noreferrer" target="_blank">
+                        {tool.actionLabel ?? '访问工具'} ↗
+                      </a>
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+          </section>
+        ))}
+      </div>
+
+      <aside class="article-aside" aria-label="工具分类导航">
+        <div class="sidebar-card">
+          <div class="sidebar-card-title">工具分类目录</div>
+          <ul class="toc-list">
+            {TOOL_CATEGORIES.map((cat) => (
+              <li><a href={`#${cat.id}`}>{cat.title}</a></li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-title">延伸阅读</div>
+          <ul class="sidebar-list">
+            <li><a href="/posts/ai-online-2026/">AI 原生 IP 机场推荐</a></li>
+            <li><a href="/posts/clients-guide-2026/">Clash / 小火箭教程</a></li>
+            <li><a href="/posts/tutorials-2026/">分流规则与 TUN 模式</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>

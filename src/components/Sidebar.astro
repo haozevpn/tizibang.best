@@ -1,0 +1,117 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { CATEGORIES } from '../data/site';
+import { FEATURED_COUPONS } from '../data/airports';
+import AffiliateLink from './AffiliateLink.astro';
+
+interface Props {
+  posts: CollectionEntry<'posts'>[];
+  popularTags?: [string, number][];
+}
+
+const { posts, popularTags = [] } = Astro.props;
+
+const categoryCounts = Object.values(CATEGORIES).map((cat) => ({
+  ...cat,
+  count: posts.filter((p) => p.data.category === cat.slug).length,
+}));
+---
+
+<aside class="blog-sidebar" aria-label="博客侧边栏">
+  <div class="sidebar-card" style="border-color: color-mix(in srgb, var(--accent) 32%, transparent);">
+    <div class="sidebar-card-title">
+      <span>编辑部主推</span>
+      <span class="badge badge-green">9.4 分</span>
+    </div>
+    <div style="font-size: 1.06rem; font-weight: 850; margin-bottom: 6px;">极连云 JLY VIP</div>
+    <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px;">
+      <span class="badge badge-green">IEPL/IPLC 专线</span>
+      <span class="badge badge-orange">1.0 倍率</span>
+    </div>
+    <p style="font-size: 0.84rem; color: var(--muted); margin-bottom: 12px; line-height: 1.65;">
+      起步 ¥15.5/月（100GB），不限设备，全解锁 ChatGPT / Netflix。优惠码 <code class="cp-code">JLY888</code> 长期 8 折。
+    </p>
+    <div style="display: flex; gap: 8px;">
+      <AffiliateLink
+        href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW"
+        class="btn btn-sm"
+        style="flex: 1;"
+      >
+        立即注册 →
+      </AffiliateLink>
+      <a href="/posts/jilianyun-review-2026/" class="btn btn-sm btn-outline">测评</a>
+    </div>
+  </div>
+
+  <div class="sidebar-card">
+    <div class="sidebar-card-title">
+      <span>博客分类</span>
+      <a href="/categories/" style="font-size: 0.78rem; font-weight: 600;">全部</a>
+    </div>
+    <ul class="sidebar-list">
+      {categoryCounts.map((cat) => (
+        <li>
+          <a href={`/categories/${cat.slug}/`}>
+            <span>{cat.name}</span>
+            <span class="count-pill">{cat.count}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  <div class="sidebar-card">
+    <div class="sidebar-card-title">
+      <span>热门优惠码</span>
+      <a href="/coupons/" style="font-size: 0.78rem; font-weight: 600;">更多 →</a>
+    </div>
+    <div>
+      {FEATURED_COUPONS.map((c) => (
+        <div class="coupon-row">
+          <div>
+            <strong style="font-size: 0.86rem;">{c.airport.split(' ')[0]}</strong>
+            <span style="font-size: 0.76rem; color: var(--accent); margin-left: 6px; font-weight: 700;">{c.discount}</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 6px;">
+            <span class="cp-code">{c.code}</span>
+            <button type="button" class="copy-btn" data-copy={c.code} aria-label={`复制 ${c.airport} 优惠码 ${c.code}`}>
+              复制
+            </button>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+
+  {popularTags.length > 0 && (
+    <div class="sidebar-card">
+      <div class="sidebar-card-title">
+        <span>热门标签</span>
+        <a href="/tags/" style="font-size: 0.78rem; font-weight: 600;">标签云</a>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+        {popularTags.map(([tag, count]) => (
+          <a href={`/tags/${encodeURIComponent(tag)}/`} class="tag-chip">
+            #{tag} <span style="opacity: 0.7;">({count})</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  )}
+
+  <div class="sidebar-card" style="border-color: color-mix(in srgb, var(--danger) 30%, transparent); background: color-mix(in srgb, var(--danger-soft) 40%, var(--surface));">
+    <div class="sidebar-card-title" style="color: var(--danger);">
+      <span>跑路 / 高危预警</span>
+    </div>
+    <p style="font-size: 0.82rem; color: var(--muted); margin-bottom: 10px;">
+      以下机场已失联或处于高危状态，请勿充值：
+    </p>
+    <ul class="sidebar-list" style="margin-bottom: 10px;">
+      <li><a href="/posts/jichang-paolu-zenmeban/" style="color: var(--danger); font-weight: 700;">奈云（2026-06 已跑路）</a></li>
+      <li><a href="/posts/jichang-paolu-zenmeban/" style="color: var(--orange); font-weight: 700;">隐云（高危 · 同主体）</a></li>
+    </ul>
+    <a href="/posts/jichang-paolu-zenmeban/" style="font-size: 0.82rem; font-weight: 700; color: var(--danger);">
+      查看防跑路攻略与排查 →
+    </a>
+  </div>
+</aside>

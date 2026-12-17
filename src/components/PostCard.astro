@@ -1,0 +1,39 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { CATEGORIES } from '../data/site';
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+}
+
+const { post } = Astro.props;
+const { title, description, category, badgeLabel, tags, pubDate, updatedDate, readingTime, wordCount } = post.data;
+const catMeta = CATEGORIES[category];
+const displayDate = (updatedDate ?? pubDate).toISOString().slice(0, 10);
+---
+
+<article class="post-card" data-category={category} data-search={`${title} ${description} ${tags.join(' ')}`.toLowerCase()}>
+  <div class="post-card-top">
+    <a href={`/categories/${category}/`} class={`badge badge-${catMeta?.badgeTone ?? 'green'}`}>
+      {badgeLabel ?? catMeta?.name}
+    </a>
+    <time datetime={displayDate}>{displayDate}</time>
+    {readingTime && <span>· {readingTime}</span>}
+    {wordCount && <span>· {wordCount}</span>}
+  </div>
+
+  <h2 class="post-card-title">
+    <a href={`/posts/${post.id}/`}>{title}</a>
+  </h2>
+
+  <p class="post-card-excerpt">{description}</p>
+
+  <div class="post-card-foot">
+    <div class="post-card-tags">
+      {tags.slice(0, 4).map((tag) => (
+        <a href={`/tags/${encodeURIComponent(tag)}/`} class="tag-chip">#{tag}</a>
+      ))}
+    </div>
+    <a href={`/posts/${post.id}/`} style="font-weight: 700; white-space: nowrap;">阅读全文 →</a>
+  </div>
+</article>

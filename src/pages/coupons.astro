@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AffiliateLink from '../components/AffiliateLink.astro';
+import { FEATURED_COUPONS, MORE_COUPONS } from '../data/airports';
+import { SITE } from '../data/site';
+---
+
+<BaseLayout
+  title={`机场优惠码大全 2026：极连云/光年梯/快狸等长期有效折扣码 | ${SITE.name}`}
+  description="2026年机场优惠码汇总：极连云JLY888（8折）、光年梯GNT80（8折）、快狸kl888、云界线yjx888等，均经过核实，支持一键复制。"
+  keywords="机场优惠码,极连云优惠码,JLY888,光年梯优惠码,机场折扣码"
+>
+  <section class="blog-hero" style="padding-block: 36px 28px;">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">首页</a>
+        <span>/</span>
+        <span style="color: var(--text);">优惠码大全</span>
+      </div>
+      <span class="badge badge-orange" style="margin-bottom: 10px;">长期有效折扣码</span>
+      <h1 style="font-size: clamp(1.55rem, 3.2vw, 2.2rem); font-weight: 900; margin-bottom: 8px;">机场优惠码大全 2026</h1>
+      <p style="color: var(--muted);">以下优惠码均经核实，点击按钮即可直接复制使用。最近更新：{SITE.updatedAt}。</p>
+    </div>
+  </section>
+
+  <section class="container" style="padding-block: 28px 64px;">
+    <div class="info-box" style="margin-bottom: 28px;">
+      <strong>使用方式：</strong>点击对应机场链接进入官网，购买套餐时在「优惠码 / Coupon」输入框粘贴折扣码，即可即时减免。
+    </div>
+
+    <div class="section-head">
+      <h2 class="section-heading">主推机场专属优惠码</h2>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 40px;">
+      {FEATURED_COUPONS.map((item, idx) => (
+        <article class={`airport-item-card ${item.featured ? 'is-featured' : ''}`}>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span class={`rank-badge ${idx < 3 ? 'top' : ''}`}>#{idx + 1}</span>
+              <div>
+                <h3 style="font-size: 1.06rem; font-weight: 850; margin: 0;">{item.airport}</h3>
+                <div style="font-size: 0.78rem; color: var(--muted);">{item.lineType}</div>
+              </div>
+            </div>
+            {item.featured && <span class="badge badge-green">编辑主推</span>}
+          </div>
+
+          {item.description && (
+            <p style="font-size: 0.88rem; color: var(--muted);">{item.description}</p>
+          )}
+
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-radius: var(--radius-sm); background: var(--orange-soft); border: 1px solid color-mix(in srgb, var(--orange) 28%, transparent);">
+            <div>
+              <div style="font-size: 0.75rem; color: var(--muted);">优惠码</div>
+              <div style="font-size: 1.28rem; font-weight: 900; font-family: var(--font-mono); color: var(--orange); letter-spacing: 1px;">
+                {item.code}
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 12px;">
+              <div style="text-align: right;">
+                <div style="font-size: 1.2rem; font-weight: 900; color: var(--accent);">{item.discount}</div>
+                <div style="font-size: 0.74rem; color: var(--muted);">{item.note}</div>
+              </div>
+              <button type="button" class="copy-btn" data-copy={item.code}>复制</button>
+            </div>
+          </div>
+
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: auto;">
+            <span style="font-size: 0.85rem; color: var(--muted);">{item.priceInfo}</span>
+            <div style="display: flex; gap: 8px;">
+              {item.reviewUrl && (
+                <a href={item.reviewUrl} class="btn btn-sm btn-outline">详细测评</a>
+              )}
+              <AffiliateLink href={item.url} class="btn btn-sm">使用优惠注册 →</AffiliateLink>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <div class="section-head">
+      <h2 class="section-heading">更多机场优惠码汇总</h2>
+    </div>
+
+    <div class="table-wrapper" tabindex="0" role="region" aria-label="更多机场优惠码汇总表">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>机场名称</th>
+            <th>线路类型</th>
+            <th>优惠码</th>
+            <th>折扣力度</th>
+            <th>起步价格</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          {MORE_COUPONS.map((c) => (
+            <tr>
+              <td><strong>{c.airport}</strong></td>
+              <td>{c.lineType}</td>
+              <td>
+                <span style="display: inline-flex; align-items: center; gap: 6px;">
+                  <code class="cp-code">{c.code}</code>
+                  <button type="button" class="copy-btn" data-copy={c.code}>复制</button>
+                </span>
+              </td>
+              <td style="color: var(--accent); font-weight: 750;">{c.discount}</td>
+              <td>{c.priceInfo}</td>
+              <td>
+                {c.url.startsWith('http') ? (
+                  <AffiliateLink href={c.url} class="btn btn-sm btn-outline">注册 ↗</AffiliateLink>
+                ) : (
+                  <a href={c.url} class="btn btn-sm btn-outline">查看榜单</a>
+                )}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="notice" style="margin-top: 28px;">
+      <strong>免责声明：</strong>优惠码均经本站核实，但机场可能随时调整促销规则，实际折扣请以各官网结账页显示为准。详情见 <a href="/rankings/#disclosure">推广披露</a>。
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,20 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { AFFILIATE_REL, AFFILIATE_TARGET } from '../utils/affiliate';
+
+interface Props extends Omit<HTMLAttributes<'a'>, 'target' | 'rel'> {
+  href: string;
+}
+
+const { href, class: className, ...rest } = Astro.props;
+---
+
+<a
+  href={href}
+  target={AFFILIATE_TARGET}
+  rel={AFFILIATE_REL}
+  class={className}
+  {...rest}
+>
+  <slot />
+</a>

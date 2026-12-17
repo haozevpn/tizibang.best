@@ -1,3 +1,10 @@
+# Dependencies & build output
+node_modules/
+dist/
+.astro/
+release/
+*.zip
+
 # Local IDE / tool config
 .claude/
 

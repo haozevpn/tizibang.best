@@ -1,0 +1,183 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import Sidebar from '../components/Sidebar.astro';
+import { CATEGORIES, SITE } from '../data/site';
+
+const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime()
+);
+
+const featuredPosts = allPosts.filter((p) => p.data.featured).slice(0, 4);
+
+const tagCountMap = new Map<string, number>();
+for (const p of allPosts) {
+  for (const t of p.data.tags) {
+    tagCountMap.set(t, (tagCountMap.get(t) ?? 0) + 1);
+  }
+}
+const popularTags = Array.from(tagCountMap.entries())
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 12);
+
+const blogJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: SITE.name,
+  description: SITE.description,
+  url: SITE.url,
+};
+---
+
+<BaseLayout jsonLd={blogJsonLd}>
+  <section class="blog-hero">
+    <div class="container">
+      <div class="blog-hero-inner">
+        <div class="hero-kicker">独立测评博客 · 真实自用 · 每月人工核查</div>
+        <h1>2026 机场测评、客户端教程与网络工具博客</h1>
+        <p class="blog-hero-desc">
+          专注中国用户科学上网体验的独立技术博客。记录实测速度、晚高峰稳定性、原生 IP 解锁、Clash / 小火箭 / sing-box 客户端教程，以及跑路高危预警。
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px;">
+          <a href="/rankings/" class="btn">查看 2026 天梯排行榜 →</a>
+          <a href="/posts/tutorials-2026/" class="btn btn-outline">新手入门教程</a>
+          <a href="/rss.xml" class="btn btn-outline">RSS 订阅</a>
+        </div>
+        <div class="hero-meta-bar">
+          <span>已发布 <strong>{allPosts.length}</strong> 篇深度文章</span>
+          <span>·</span>
+          <span>收录机场 <strong>39</strong> 家（含预警）</span>
+          <span>·</span>
+          <span>最近更新 <strong>{SITE.updatedAt}</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {featuredPosts.length > 0 && (
+    <section class="section-block" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-heading" id="featured-heading">置顶精选文章</h2>
+          <a href="/rankings/" class="section-sublink">查看 39 家完整天梯榜 →</a>
+        </div>
+        <div class="featured-grid">
+          {featuredPosts.map((post) => {
+            const cat = CATEGORIES[post.data.category];
+            const d = (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 10);
+            return (
+              <a class="featured-card" href={`/posts/${post.id}/`}>
+                <div>
+                  <span class={`badge badge-${cat?.badgeTone ?? 'green'}`}>
+                    {post.data.badgeLabel ?? cat?.name}
+                  </span>
+                </div>
+                <div class="featured-card-title">{post.data.title}</div>
+                <p class="featured-card-desc">{post.data.description}</p>
+                <div class="featured-card-meta">
+                  <span>{d}</span>
+                  <span>{post.data.readingTime ?? '阅读详情 →'}</span>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="container">
+    <div class="blog-grid">
+      <div>
+        <div class="section-head">
+          <h2 class="section-heading" id="feed-heading">最新文章</h2>
+          <a href="/archives/" class="section-sublink">时间轴归档 ({allPosts.length}) →</a>
+        </div>
+
+        <div class="filter-toolbar" role="search">
+          <div class="filter-pills" id="category-filter-pills">
+            <button type="button" class="filter-pill" data-cat-filter="all" aria-pressed="true">
+              全部 ({allPosts.length})
+            </button>
+            {Object.values(CATEGORIES).map((cat) => {
+              const count = allPosts.filter((p) => p.data.category === cat.slug).length;
+              return (
+                <button type="button" class="filter-pill" data-cat-filter={cat.slug} aria-pressed="false">
+                  {cat.name} ({count})
+                </button>
+              );
+            })}
+          </div>
+          <div class="search-input-wrap">
+            <label for="post-search" class="sr-only">搜索博客文章</label>
+            <input
+              id="post-search"
+              type="search"
+              class="search-input"
+              placeholder="搜索关键词（如 Clash / AI / 专线）..."
+            />
+          </div>
+        </div>
+
+        <div class="post-feed" id="post-feed">
+          {allPosts.map((post) => (
+            <PostCard post={post} />
+          ))}
+        </div>
+
+        <p id="empty-filter-msg" hidden style="padding: 32px; text-align: center; color: var(--muted); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-top: 16px;">
+          没有找到匹配的文章，试试切换分类或清空搜索词。
+        </p>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; padding: 18px 22px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);">
+          <div style="font-size: 0.9rem; color: var(--muted);">
+            想按时间顺序或标签浏览全部内容？
+          </div>
+          <div style="display: flex; gap: 10px;">
+            <a href="/archives/" class="btn btn-sm btn-outline">文章归档</a>
+            <a href="/tags/" class="btn btn-sm btn-outline">标签索引</a>
+          </div>
+        </div>
+      </div>
+
+      <Sidebar posts={allPosts} popularTags={popularTags} />
+    </div>
+  </section>
+
+  <script>
+    const pills = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-cat-filter]'));
+    const searchInput = document.getElementById('post-search') as HTMLInputElement | null;
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('#post-feed .post-card'));
+    const emptyMsg = document.getElementById('empty-filter-msg');
+
+    let currentCat = 'all';
+
+    function applyFilter() {
+      const q = (searchInput?.value ?? '').trim().toLowerCase();
+      let visibleCount = 0;
+
+      for (const card of cards) {
+        const matchCat = currentCat === 'all' || card.dataset.category === currentCat;
+        const matchSearch = !q || (card.dataset.search ?? '').includes(q);
+        const show = matchCat && matchSearch;
+        card.hidden = !show;
+        if (show) visibleCount++;
+      }
+
+      if (emptyMsg) {
+        emptyMsg.hidden = visibleCount > 0;
+      }
+    }
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        currentCat = pill.dataset.catFilter ?? 'all';
+        pills.forEach((p) => p.setAttribute('aria-pressed', String(p === pill)));
+        applyFilter();
+      });
+    });
+
+    searchInput?.addEventListener('input', applyFilter);
+  </script>
+</BaseLayout>

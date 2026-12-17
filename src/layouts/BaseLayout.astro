@@ -1,0 +1,165 @@
+---
+import { SITE } from '../data/site';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  keywords?: string;
+  canonical?: string;
+  ogType?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+  title = SITE.title,
+  description = SITE.description,
+  keywords,
+  canonical,
+  ogType = 'website',
+  jsonLd,
+} = Astro.props;
+
+const currentPath = Astro.url.pathname;
+const canonicalUrl = canonical ?? new URL(currentPath, SITE.url).href;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script is:inline>
+      try {
+        var savedScheme = localStorage.getItem('color-scheme');
+        if (savedScheme === 'light' || savedScheme === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').setAttribute('content', savedScheme);
+        }
+      } catch {}
+    </script>
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {keywords && <meta name="keywords" content={keywords} />}
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE.name} RSS`} href="/rss.xml" />
+
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content={SITE.name} />
+
+    {jsonLd && (
+      <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    )}
+  </head>
+  <body>
+    <a href="#main-content" class="sr-only" style="padding: 8px 14px; background: var(--accent); color: var(--accent-contrast);">
+      跳到主要内容
+    </a>
+
+    <SiteHeader currentPath={currentPath} />
+
+    <main id="main-content">
+      <slot />
+    </main>
+
+    <SiteFooter />
+
+    <script>
+      import { enforceAffiliateAttributes } from '../utils/affiliate';
+
+      // 0. Ensure any dynamically rendered affiliate links also comply
+      enforceAffiliateAttributes(document);
+      if ('MutationObserver' in window) {
+        const affObserver = new MutationObserver((mutations) => {
+          for (const m of mutations) {
+            if (m.type === 'childList') {
+              m.addedNodes.forEach((node) => {
+                if (node instanceof Element) {
+                  if (node.matches('a[href]')) {
+                    enforceAffiliateAttributes(node.parentElement ?? document);
+                  } else {
+                    enforceAffiliateAttributes(node);
+                  }
+                }
+              });
+            } else if (m.type === 'attributes' && m.target instanceof HTMLAnchorElement) {
+              enforceAffiliateAttributes(m.target.parentElement ?? document);
+            }
+          }
+        });
+        affObserver.observe(document.body, {
+          childList: true,
+          subtree: true,
+          attributes: true,
+          attributeFilter: ['href', 'target', 'rel'],
+        });
+      }
+
+      // 1. Wrap markdown prose tables in accessible scrollable table-wrapper
+      document.querySelectorAll('.article-prose table').forEach((table) => {
+        if (table.parentElement?.classList.contains('table-wrapper')) return;
+        const wrapper = document.createElement('div');
+        wrapper.className = 'table-wrapper';
+        wrapper.setAttribute('tabindex', '0');
+        wrapper.setAttribute('role', 'region');
+        wrapper.setAttribute('aria-label', '数据对比表格');
+        table.parentNode?.insertBefore(wrapper, table);
+        wrapper.appendChild(table);
+      });
+
+      // 2. Copy button helper for coupon codes and CLI commands
+      document.addEventListener('click', async (e) => {
+        const target = e.target as HTMLElement | null;
+        const btn = target?.closest('[data-copy]') as HTMLButtonElement | null;
+        if (!btn) return;
+        const text = btn.getAttribute('data-copy');
+        if (!text) return;
+
+        const original = btn.textContent || '复制';
+        try {
+          await navigator.clipboard.writeText(text);
+          btn.textContent = '已复制';
+          setTimeout(() => {
+            btn.textContent = original;
+          }, 1600);
+        } catch {
+          btn.textContent = '请手动复制';
+          setTimeout(() => {
+            btn.textContent = original;
+          }, 1600);
+        }
+      });
+
+      // 3. Rating bar animation (visible immediately if IntersectionObserver unavailable)
+      const bars = document.querySelectorAll<HTMLElement>('.rating-fill[data-w]');
+      if (bars.length) {
+        if (!('IntersectionObserver' in window)) {
+          bars.forEach((b) => {
+            b.style.width = `${b.dataset.w}%`;
+          });
+        } else {
+          const io = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  const el = entry.target as HTMLElement;
+                  el.style.width = `${el.dataset.w}%`;
+                  io.unobserve(el);
+                }
+              });
+            },
+            { threshold: 0.25 }
+          );
+          bars.forEach((b) => io.observe(b));
+        }
+      }
+    </script>
+  </body>
+</html>

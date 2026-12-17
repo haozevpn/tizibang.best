@@ -1,0 +1,258 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AffiliateLink from '../components/AffiliateLink.astro';
+import { AIRPORTS } from '../data/airports';
+import { SITE } from '../data/site';
+
+const testedAirports = AIRPORTS.filter((a) => a.tier === 'tested');
+const listedAirports = AIRPORTS.filter((a) => a.tier === 'listed');
+const warningAirports = AIRPORTS.filter((a) => a.tier === 'warning');
+---
+
+<BaseLayout
+  title={`2026 机场排行榜与推荐清单（39家收录） | ${SITE.name}`}
+  description="梯子榜2026年机场天梯排行榜与推荐清单：完整收录39家在售及预警机场，前8名编辑部实测推荐，附优惠码、跑路预警与推广披露。"
+  keywords="机场排行榜,机场天梯榜,机场推荐2026,极连云,光年梯,快狸,大佬云"
+>
+  <section class="blog-hero" style="padding-block: 36px 28px;">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">首页</a>
+        <span>/</span>
+        <span style="color: var(--text);">机场排行榜</span>
+      </div>
+      <span class="badge badge-green" style="margin-bottom: 10px;">2026 榜单 · 每月更新</span>
+      <h1 style="font-size: clamp(1.55rem, 3.2vw, 2.2rem); font-weight: 900; margin-bottom: 8px;">
+        2026 机场天梯排行榜与推荐清单
+      </h1>
+      <p style="color: var(--muted); max-inline-size: 66ch;">
+        收录 <strong>{AIRPORTS.length}</strong> 家机场（8 家实测推荐 + 29 家资料收录 + 2 家高危跑路预警）。选机场看三件事：用途、预算、晚高峰表现；先看实测区，预警名单务必避开。
+      </p>
+      <div class="hero-meta-bar">
+        <span>更新：<strong>{SITE.updatedAt}</strong></span>
+        <span>·</span>
+        <span>编辑实测：<strong>{testedAirports.length}</strong> 家</span>
+        <span>·</span>
+        <span>资料收录：<strong>{listedAirports.length}</strong> 家</span>
+        <span>·</span>
+        <a href="#disclosure">推广披露说明</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-block: 28px 64px;">
+    <div class="filter-toolbar" style="margin-bottom: 24px;">
+      <div class="filter-pills" id="airport-filters">
+        <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">全部 ({AIRPORTS.length})</button>
+        <button type="button" class="filter-pill" data-filter="tested" aria-pressed="false">编辑实测 ({testedAirports.length})</button>
+        <button type="button" class="filter-pill" data-filter="dedicated" aria-pressed="false">IEPL/IPLC 专线</button>
+        <button type="button" class="filter-pill" data-filter="budget" aria-pressed="false">性价比推荐</button>
+        <button type="button" class="filter-pill" data-filter="ai" aria-pressed="false">解锁 ChatGPT / AI</button>
+        <button type="button" class="filter-pill" data-filter="under10" aria-pressed="false">月付 ¥10 以下</button>
+        <button type="button" class="filter-pill" data-filter="unlimited-devices" aria-pressed="false">不限设备</button>
+        <button type="button" class="filter-pill" data-filter="warning" aria-pressed="false">跑路预警 ({warningAirports.length})</button>
+      </div>
+      <div class="search-input-wrap">
+        <label for="airport-search" class="sr-only">搜索机场名称</label>
+        <input id="airport-search" type="search" class="search-input" placeholder="搜机场名 / 协议 / 优惠码..." />
+      </div>
+    </div>
+
+    <div id="tested-section" style="margin-bottom: 40px;">
+      <div class="section-head">
+        <div>
+          <h2 class="section-heading">编辑精选 Top 8（实测推荐）</h2>
+          <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">均经编辑部实际购买订阅测试满周期，适合作为主力梯子。</p>
+        </div>
+        <a href="/posts/jichang-tuijian-2026/" class="section-sublink">阅读详细测评文章 →</a>
+      </div>
+
+      <div class="grid-2">
+        {testedAirports.map((a) => (
+          <article
+            class={`airport-item-card ${a.rank === 1 ? 'is-featured' : ''}`}
+            data-tier={a.tier}
+            data-tags={a.tags.join(',')}
+            data-search={`${a.name} ${a.tagline} ${a.description} ${a.protocols} ${a.couponCode ?? ''}`.toLowerCase()}
+          >
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span class={`rank-badge ${a.rank <= 3 ? 'top' : ''}`}>#{a.rank}</span>
+                <div>
+                  <h3 style="font-size: 1.08rem; font-weight: 850; margin: 0;">{a.name}</h3>
+                  <div style="font-size: 0.8rem; color: var(--muted);">{a.tagline}</div>
+                </div>
+              </div>
+              {a.score && (
+                <div style="text-align: right; flex-shrink: 0;">
+                  <div style="font-size: 1.15rem; font-weight: 900; color: var(--accent);">{a.score}</div>
+                  <div style="font-size: 0.72rem; color: var(--muted);">综合分</div>
+                </div>
+              )}
+            </div>
+
+            <p style="font-size: 0.9rem; color: var(--muted); line-height: 1.65;">{a.description}</p>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+              {a.specs.map((spec) => (
+                <span class="tag-chip">{spec}</span>
+              ))}
+            </div>
+
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); flex-wrap: wrap;">
+              <div>
+                <span style="font-size: 1.05rem; font-weight: 900; color: var(--orange);">{a.price}</span>
+                {a.couponCode ? (
+                  <span style="margin-left: 8px; display: inline-flex; align-items: center; gap: 5px;">
+                    <code class="cp-code">{a.couponCode}</code>
+                    <button type="button" class="copy-btn" data-copy={a.couponCode}>复制</button>
+                  </span>
+                ) : a.couponNote ? (
+                  <span style="font-size: 0.78rem; color: var(--muted); margin-left: 8px;">{a.couponNote}</span>
+                ) : null}
+              </div>
+              <div style="display: flex; gap: 8px;">
+                {a.reviewUrl && (
+                  <a href={a.reviewUrl} class="btn btn-sm btn-outline">详细评测</a>
+                )}
+                <AffiliateLink href={a.url} class="btn btn-sm">立即注册 →</AffiliateLink>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <div id="listed-section" style="margin-bottom: 40px;">
+      <div class="section-head">
+        <div>
+          <h2 class="section-heading">资料收录区（#9 — #37）</h2>
+          <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">以下机场为公开资料与读者反馈整理，建议首次购买先选月付试水。</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        {listedAirports.map((a) => (
+          <article
+            class="airport-item-card"
+            data-tier={a.tier}
+            data-tags={a.tags.join(',')}
+            data-search={`${a.name} ${a.tagline} ${a.description} ${a.protocols} ${a.couponCode ?? ''}`.toLowerCase()}
+          >
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span class="rank-badge">#{a.rank}</span>
+                <div>
+                  <h3 style="font-size: 1.02rem; font-weight: 850; margin: 0;">{a.name}</h3>
+                  <div style="font-size: 0.78rem; color: var(--muted);">{a.tagline}</div>
+                </div>
+              </div>
+              <span style="font-size: 0.96rem; font-weight: 850; color: var(--orange); flex-shrink: 0;">{a.price}</span>
+            </div>
+
+            <p style="font-size: 0.88rem; color: var(--muted); line-height: 1.65;">{a.description}</p>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+              <span class="tag-chip">{a.traffic}</span>
+              <span class="tag-chip">{a.protocols}</span>
+              {a.couponCode && (
+                <span style="display: inline-flex; align-items: center; gap: 4px;">
+                  <code class="cp-code">{a.couponCode} {a.couponNote ? `· ${a.couponNote}` : ''}</code>
+                  <button type="button" class="copy-btn" data-copy={a.couponCode}>复制</button>
+                </span>
+              )}
+            </div>
+
+            <div style="margin-top: auto; padding-top: 8px; display: flex; justify-content: flex-end;">
+              <AffiliateLink href={a.url} class="btn btn-sm btn-outline">访问官网 →</AffiliateLink>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <div id="warning-section" style="margin-bottom: 36px;">
+      <div class="section-head">
+        <div>
+          <h2 class="section-heading" style="color: var(--danger);">跑路 / 高危预警名单</h2>
+          <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">以下平台已失联或严重异常，请绝对避免充值或续费。</p>
+        </div>
+        <a href="/posts/jichang-paolu-zenmeban/" class="section-sublink" style="color: var(--danger);">查看防跑路应急指南 →</a>
+      </div>
+
+      <div class="grid-2">
+        {warningAirports.map((a) => (
+          <article
+            class="airport-item-card is-warning"
+            data-tier={a.tier}
+            data-tags=""
+            data-search={`${a.name} ${a.tagline} ${a.description}`.toLowerCase()}
+          >
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+              <div style="display: flex; align-items: center; gap: 10px;">
+                <span class="rank-badge" style="background: var(--danger-soft); color: var(--danger);">#{a.rank}</span>
+                <div>
+                  <h3 style="font-size: 1.02rem; font-weight: 850; color: var(--danger); margin: 0;">{a.name}</h3>
+                  <div style="font-size: 0.78rem; color: var(--danger);">{a.tagline}</div>
+                </div>
+              </div>
+              <span class="badge badge-danger">请勿充值</span>
+            </div>
+            <p style="font-size: 0.88rem; color: var(--muted);">{a.description}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <div id="disclosure" class="notice" style="margin-top: 28px;">
+      <strong>推广披露：</strong>本站部分注册链接含推广返佣，排序结合实测表现与合作因素。我们保证所有测速数据、优缺点分析及跑路预警均以真实客观为原则，不会因合作而掩盖缺点或保留高危机场。价格以各官网实时页面为准。
+    </div>
+  </section>
+
+  <script>
+    const pills = Array.from(document.querySelectorAll<HTMLButtonElement>('#airport-filters [data-filter]'));
+    const searchInput = document.getElementById('airport-search') as HTMLInputElement | null;
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('.airport-item-card'));
+    const sections = [
+      document.getElementById('tested-section'),
+      document.getElementById('listed-section'),
+      document.getElementById('warning-section'),
+    ];
+
+    let activeFilter = 'all';
+
+    function filterAirports() {
+      const q = (searchInput?.value ?? '').trim().toLowerCase();
+
+      for (const card of cards) {
+        const tier = card.dataset.tier ?? '';
+        const tags = (card.dataset.tags ?? '').split(',');
+        const searchStr = card.dataset.search ?? '';
+
+        let matchFilter = true;
+        if (activeFilter === 'tested') matchFilter = tier === 'tested';
+        else if (activeFilter === 'warning') matchFilter = tier === 'warning';
+        else if (activeFilter !== 'all') matchFilter = tags.includes(activeFilter);
+
+        const matchSearch = !q || searchStr.includes(q);
+        card.hidden = !(matchFilter && matchSearch);
+      }
+
+      for (const sec of sections) {
+        if (!sec) continue;
+        const anyVisible = Array.from(sec.querySelectorAll<HTMLElement>('.airport-item-card')).some((c) => !c.hidden);
+        sec.hidden = !anyVisible;
+      }
+    }
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        activeFilter = pill.dataset.filter ?? 'all';
+        pills.forEach((p) => p.setAttribute('aria-pressed', String(p === pill)));
+        filterAirports();
+      });
+    });
+
+    searchInput?.addEventListener('input', filterAirports);
+  </script>
+</BaseLayout>
