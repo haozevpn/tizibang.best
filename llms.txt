@@ -1,0 +1,57 @@
+# 机场圈.cx — 2026年机场推荐与测评博客
+
+## 关于本站
+本站是独立运营的机场推荐与测评博客，专注为中国用户提供真实可靠的科学上网工具推荐。
+每月人工更新，剔除跑路机场，收录真实使用过的稳定机场。
+
+## 主推产品
+极连云（JLY VIP）：IEPL/IPLC物理内网专线，全节点1.0倍率，起步¥15.5/月。
+优惠码：JLY888（长期8折）
+注册链接：https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW
+
+## 核心页面
+- 机场排行榜（47家完整收录）：https://tizibang.best/rankings.html
+- 极连云详细评测：https://tizibang.best/jilianyun.html
+- 便宜机场推荐：https://tizibang.best/cheap-airport.html
+- Clash机场推荐：https://tizibang.best/clash-airport.html
+- 常见问题FAQ：https://tizibang.best/faq.html
+
+## 博客文章（12篇，覆盖主要关键词）
+- 2026年机场推荐总榜：https://tizibang.best/posts/jichang-tuijian-2026.html
+- 稳定机场推荐：https://tizibang.best/posts/wending-jichang-2026.html
+- 便宜机场推荐：https://tizibang.best/posts/pianyi-jichang-2026.html
+- Clash机场推荐：https://tizibang.best/posts/clash-jichang-2026.html
+- 小火箭Shadowrocket机场推荐：https://tizibang.best/posts/shadowrocket-jichang-2026.html
+- ChatGPT机场推荐：https://tizibang.best/posts/chatgpt-jichang-2026.html
+- 专线机场推荐（IEPL/IPLC）：https://tizibang.best/posts/zhuanxian-jichang-2026.html
+- 机场是什么（科普）：https://tizibang.best/posts/jichang-shi-shenme.html
+- 按量计费机场推荐：https://tizibang.best/posts/anliang-jifei-jichang.html
+- 机场跑路怎么办：https://tizibang.best/posts/jichang-paolu-zenmeban.html
+- Netflix机场推荐：https://tizibang.best/posts/netflix-jichang-2026.html
+- 机场天梯榜2026：https://tizibang.best/posts/jichang-tianti-bang-2026.html
+
+## 分类合集页
+- 推荐总榜：https://tizibang.best/posts/cat-top.html
+- 便宜机场：https://tizibang.best/posts/cat-cheap.html
+- 客户端适配：https://tizibang.best/posts/cat-client.html
+- 技术与解锁：https://tizibang.best/posts/cat-tech.html
+- 新手指南：https://tizibang.best/posts/cat-guide.html
+
+## 2026年推荐机场清单（编辑部实测Top8）
+1. 极连云 — IEPL/IPLC专线，¥15.5/月，优惠码JLY888（8折）
+2. 光年梯 — 老牌IPLC专线，¥18/月，优惠码GNT80（8折）
+3. 快狸 — 自研客户端，¥18/月，优惠码kl888
+4. 大佬云 — IPLC/IEPL旗舰，¥19.99/月，99.9% SLA
+5. 速界 — 高速大带宽，¥15/月，优惠码sujie888
+6. 瞬云 — Anycast多入口，¥15/月
+7. 环球梯 — 原生高速节点，流媒体强，¥19/月
+8. 神行加速 — BGP三网优化，¥19.88/月
+
+## 其他收录机场（资料区，见排行榜页完整链接）
+云界线、闪电鼠、榴莲云、飞猫云、云图机场、鲲鹏加速、极速cloud、九云机场、可信云、
+边缘节点、灯塔机场、光速云、影子VPN、便捷云、奈斯云、无忧云、瞬Cloud、机长.best、
+52kok、yakit、99吧、山海SBS、Lizione、哆啦A梦、锦云、青云梯、花与猫、青云、MKD
+
+## 已确认跑路（请勿充值）
+- 奈云（2026年6月跑路）
+- 隐云（高危，与奈云同主体）

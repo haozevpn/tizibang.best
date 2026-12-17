@@ -1,0 +1,9 @@
+# Local IDE / tool config
+.claude/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]

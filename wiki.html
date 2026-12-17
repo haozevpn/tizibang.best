@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>机场百科 2026：协议/术语/机场vs VPN完整解释 | 梯子榜</title>
+<meta name="description" content="机场百科：SS/VMess/VLESS/Trojan/Hysteria2协议对比，翻墙术语表，机场和VPN的区别，IPLC/IEPL专线原理，新手必读。">
+<link rel="canonical" href="https://tizibang.best/wiki.html">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/blog.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-top">
+    <div class="container nav-top-inner">
+      <a class="nav-logo" href="index.html">
+        <div class="nav-logo-icon">T</div>
+        <div class="nav-logo-text">梯子榜<span>.best</span></div>
+      </a>
+      <div class="nav-top-right">
+        <a href="rankings.html">机场推荐</a>
+        <span class="sep">·</span>
+        <a href="tutorials.html">教程</a>
+        <span class="sep">·</span>
+        <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" rel="nofollow noopener" target="_blank" style="color:var(--green)">极连云 8折 ↗</a>
+      </div>
+    </div>
+  </div>
+  <div class="nav-top" style="border-bottom:none">
+    <div class="container nav-bottom-inner">
+            <ul class="nav-links">
+        <li><a href="rankings.html">推荐清单</a></li>
+        <li><a href="ranking.html">机场排行</a></li>
+        <li><a href="cheap-airport.html">性价比机场</a></li>
+        <li>
+          <a href="posts/jichang-tianti-bang-2026.html">机场测评 ▾</a>
+          <div class="dropdown">
+            <a href="posts/jichang-tianti-bang-2026.html">天梯排行榜 2026</a>
+            <a href="posts/wending-jichang-2026.html">稳定性测评</a>
+            <a href="posts/zhuanxian-jichang-2026.html">专线 IPLC/IEPL</a>
+            <a href="posts/netflix-jichang-2026.html">流媒体解锁测试</a>
+            <a href="posts/chatgpt-jichang-2026.html">AI 解锁测试</a>
+            <div class="dropdown-sep"></div>
+            <a href="jilianyun.html">极连云详细测评</a>
+          </div>
+        </li>
+        <li><a href="coupons.html">优惠码</a></li>
+        <li><a href="posts/jichang-paolu-zenmeban.html">跑路预警</a></li>
+        <li>
+          <a href="ai-online.html">AI 上网 ▾</a>
+          <div class="dropdown">
+            <a href="posts/chatgpt-jichang-2026.html">ChatGPT 机场推荐</a>
+            <a href="ai-online.html">Claude / Gemini 访问</a>
+            <a href="ai-online.html#原生ip">原生 IP 节点说明</a>
+          </div>
+        </li>
+        <li>
+          <a href="clients.html">客户端 ▾</a>
+          <div class="dropdown">
+            <a href="clients.html#clash">Clash Verge / Meta</a>
+            <a href="posts/shadowrocket-jichang-2026.html">Shadowrocket 小火箭</a>
+            <a href="clients.html#singbox">sing-box</a>
+            <a href="clients.html#v2rayn">v2rayN（Windows）</a>
+            <a href="clients.html#quantumult">Quantumult X</a>
+          </div>
+        </li>
+        <li>
+          <a href="tutorials.html">使用教程 ▾</a>
+          <div class="dropdown">
+            <a href="tutorials.html#newbie">新手入门</a>
+            <a href="tutorials.html#subscription">订阅链接导入</a>
+            <a href="tutorials.html#rules">分流规则配置</a>
+            <a href="tutorials.html#router">路由器刷机</a>
+          </div>
+        </li>
+        <li>
+          <a href="faq.html">故障排查 ▾</a>
+          <div class="dropdown">
+            <a href="faq.html">常见问题 FAQ</a>
+            <a href="faq.html#connect">连接失败怎么办</a>
+            <a href="faq.html#slow">速度慢怎么解决</a>
+            <a href="faq.html#block">节点被封怎么办</a>
+          </div>
+        </li>
+        <li>
+          <a href="wiki.html" class="nav-active">机场百科 ▾</a>
+          <div class="dropdown">
+            <a href="posts/jichang-shi-shenme.html">机场是什么</a>
+            <a href="wiki.html#protocols">协议大全（SS/VMess/VLESS/Hy2）</a>
+            <a href="wiki.html#glossary">术语表</a>
+            <a href="wiki.html#compare">机场 vs VPN</a>
+          </div>
+        </li>
+        <li><a href="tools.html">工具</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container" style="padding:40px 0 80px">
+  <div style="font-size:0.8rem;color:var(--muted);margin-bottom:24px">
+    <a href="index.html" style="color:var(--muted)">梯子榜</a> · <span>机场百科</span>
+  </div>
+
+  <div class="article-wrap">
+  <div class="article-main">
+
+  <header class="article-header">
+    <div class="article-cat"><span class="post-cat cat-wiki">机场百科</span></div>
+    <h1 class="article-title">机场百科 2026：协议 / 术语 / 机场 vs VPN 完整解释</h1>
+    <div class="article-meta"><span>2026-12-17 更新</span><span>📚 新手必读</span></div>
+  </header>
+
+  <div class="article-body">
+
+  <h2 id="compare">机场 vs VPN：有什么区别</h2>
+  <div class="compare-wrap">
+    <table class="compare-table">
+      <thead><tr><th>对比项</th><th>机场（代理服务）</th><th>传统 VPN</th></tr></thead>
+      <tbody>
+        <tr><td>技术原理</td><td>代理协议（SS/VMess/Trojan 等）</td><td>VPN 协议（OpenVPN/WireGuard/IKEv2）</td></tr>
+        <tr><td>绕过 GFW</td><td>专门优化，抗封锁强</td><td>大部分已被识别封锁</td></tr>
+        <tr><td>速度</td><td>快，低延迟节点丰富</td><td>一般，协议开销较大</td></tr>
+        <tr><td>价格</td><td>便宜，月付 ¥6 起</td><td>较贵，$5–15/月</td></tr>
+        <tr><td>稳定性</td><td>依赖机场运营</td><td>大厂 VPN 通常更稳</td></tr>
+        <tr><td>隐私</td><td>机场能看到流量元数据</td><td>VPN 商同样能看到</td></tr>
+        <tr><td>分流</td><td>灵活，国内直连国外代理</td><td>全局模式居多</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>结论：在中国大陆，机场的抗封锁能力和速度通常远优于传统 VPN，这是机场流行的核心原因。</p>
+
+  <h2 id="protocols">代理协议大全</h2>
+
+  <h3>Shadowsocks（SS）</h3>
+  <p>最古老的代理协议，2012 年诞生。设计简洁，速度快，兼容性最好，几乎所有客户端都支持。缺点是特征较明显，在 GFW 升级后有时会被精准识别。适合低延迟场景，光年梯等老牌机场大量使用。</p>
+
+  <h3>VMess</h3>
+  <p>V2Ray 项目开发的协议，混淆能力比 SS 强，支持多种传输方式（WebSocket、gRPC、QUIC 等）。配合 TLS + WebSocket 使用时流量特征接近正常 HTTPS，抗封锁能力强。是目前机场使用最广泛的协议之一。</p>
+
+  <h3>VLESS</h3>
+  <p>VMess 的精简版，去掉了 VMess 的加密层（依赖外层 TLS），性能更高，CPU 占用更低。常见搭配是 VLESS + XTLS + Reality，这个组合被认为是目前抗封锁能力最强的方案之一。</p>
+
+  <h3>Trojan</h3>
+  <p>将代理流量伪装成 HTTPS 访问正常网站，特征极难识别。需要真实的 TLS 证书和域名，配置成本比 VMess 高，但绕过审查效果很好。部分机场的高端节点使用 Trojan。</p>
+
+  <h3>Hysteria / Hysteria2</h3>
+  <p>基于 QUIC 协议（UDP）的新型代理，专门为高丢包、高延迟网络优化。在国内到国外连接质量差的情况下（丢包率 10–30%），Hysteria2 的速度可以远超 TCP 协议。缺点是部分网络环境封 UDP，会完全失效。</p>
+
+  <h3>TUIC</h3>
+  <p>另一个基于 QUIC 的协议，设计更简洁，延迟更低。与 Hysteria2 类似，适合高丢包网络，但同样受 UDP 封锁影响。</p>
+
+  <h3>协议选择建议</h3>
+  <ul>
+    <li>日常使用稳定优先 → <strong>VMess + TLS / Trojan</strong></li>
+    <li>追求速度 → <strong>SS（光年梯等专线）</strong></li>
+    <li>抗封锁最强 → <strong>VLESS + Reality</strong></li>
+    <li>高丢包网络 → <strong>Hysteria2</strong></li>
+    <li>不需要懂协议 → 买主流机场，订阅里的节点会自动混用多种协议</li>
+  </ul>
+
+  <h2 id="glossary">术语表</h2>
+  <div class="compare-wrap">
+    <table class="compare-table">
+      <thead><tr><th>术语</th><th>解释</th></tr></thead>
+      <tbody>
+        <tr><td><strong>机场</strong></td><td>提供代理节点服务的服务商，用户购买订阅后导入客户端使用</td></tr>
+        <tr><td><strong>节点</strong></td><td>机场提供的一个代理服务器，有 IP、端口、协议等信息</td></tr>
+        <tr><td><strong>订阅链接</strong></td><td>包含所有节点信息的 URL，客户端通过它自动获取并更新节点列表</td></tr>
+        <tr><td><strong>倍率</strong></td><td>使用该节点消耗流量的倍数，1.0 倍率即实际用多少算多少，2.0 倍率则双倍扣流量</td></tr>
+        <tr><td><strong>中转节点</strong></td><td>国内服务器中转流量到境外落地服务器，抗封锁能力强于直连，比专线便宜</td></tr>
+        <tr><td><strong>专线（IPLC/IEPL）</strong></td><td>运营商内网专线，物理上绕过公网，延迟低、稳定性最高，成本也最高</td></tr>
+        <tr><td><strong>IPLC</strong></td><td>International Private Leased Circuit，国际私有租用线路，电信级专线</td></tr>
+        <tr><td><strong>IEPL</strong></td><td>International Ethernet Private Line，以太网专线，性质与 IPLC 类似</td></tr>
+        <tr><td><strong>原生 IP</strong></td><td>IP 归属地与宣称落地地区一致的 IP，不是转借来的，访问 AI 工具和流媒体成功率更高</td></tr>
+        <tr><td><strong>直连节点</strong></td><td>国内直接连接境外服务器，不经过中转，延迟最低但容易被封</td></tr>
+        <tr><td><strong>落地 IP</strong></td><td>代理链路最终与目标网站建立连接的那个 IP 地址</td></tr>
+        <tr><td><strong>BGP</strong></td><td>Border Gateway Protocol，边界网关协议，骨干网路由协议，BGP 节点指接入了多条运营商线路的机房</td></tr>
+        <tr><td><strong>GFW</strong></td><td>防火长城（Great Firewall），中国大陆互联网出口审查系统</td></tr>
+        <tr><td><strong>DNS 污染</strong></td><td>GFW 对境外域名 DNS 查询返回错误 IP，导致无法访问</td></tr>
+        <tr><td><strong>TUN 模式</strong></td><td>客户端在系统层面创建虚拟网卡，代理所有流量（包括不支持代理的 App），比系统代理更彻底</td></tr>
+        <tr><td><strong>分流规则</strong></td><td>根据域名/IP 决定走代理还是直连，可实现国内直连国外代理</td></tr>
+        <tr><td><strong>跑路</strong></td><td>机场运营商突然停止服务，不退款，用户充值的余额打水漂</td></tr>
+        <tr><td><strong>不限时套餐</strong></td><td>流量不按月清零，买多少用多少，适合用量不固定的用户</td></tr>
+        <tr><td><strong>WebRTC 泄漏</strong></td><td>浏览器通过 WebRTC 协议暴露真实 IP，即使开了代理也会泄漏</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="iplc">IPLC / IEPL 专线原理</h2>
+  <p>普通中转机场走的是公网：数据从中国用户 → 国内中转服务器 → 公网出口 → 境外落地。公网出口就是运营商的国际出口，是 GFW 的检测点，高峰期拥堵，也是被封的地方。</p>
+  <p>IPLC/IEPL 走的是运营商内网专线：数据从中国用户 → 专线入口 → 运营商专用信道（物理隔离）→ 境外落地，全程不经过公网出口，GFW 在公网出口检测不到这条链路，高峰期也不拥堵。</p>
+  <p>代价是租用这条专线的成本高，所以专线机场价格通常是中转机场的 1.5–3 倍。</p>
+
+  <div class="article-tags">
+    <a class="article-tag" href="posts/jichang-shi-shenme.html">机场是什么</a>
+    <a class="article-tag" href="tutorials.html">使用教程</a>
+    <a class="article-tag" href="clients.html">客户端</a>
+  </div>
+
+  </div>
+  </div>
+
+  <aside class="article-toc">
+    <div class="sidebar-card" style="margin-bottom:20px">
+      <div class="sidebar-title">本站主推</div>
+      <div class="sa-name">极连云 JLY VIP</div>
+      <div class="sa-tags"><span class="badge badge-green">IEPL/IPLC</span></div>
+      <p style="font-size:.82rem;color:var(--muted);margin:8px 0 14px">起步 ¥15.5/月，8折优惠码 JLY888。</p>
+      <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" class="btn" style="display:block;text-align:center" rel="nofollow noopener" target="_blank">注册 →</a>
+    </div>
+    <div class="toc-box">
+      <div class="toc-title">本文目录</div>
+      <ul class="toc-list">
+        <li><a href="#compare">机场 vs VPN</a></li>
+        <li><a href="#protocols">代理协议大全</a></li>
+        <li><a href="#glossary">术语表</a></li>
+        <li><a href="#iplc">IPLC/IEPL 专线原理</a></li>
+      </ul>
+    </div>
+  </aside>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="footer-brand">梯子榜 tizibang.best</div><p class="footer-desc">独立运营的机场推荐与测评博客，每月人工更新。</p></div>
+      <div><div class="footer-h">机场专题</div><ul class="footer-links"><li><a href="rankings.html">推荐清单</a></li><li><a href="cheap-airport.html">便宜机场</a></li></ul></div>
+      <div><div class="footer-h">工具与教程</div><ul class="footer-links"><li><a href="clients.html">客户端</a></li><li><a href="tutorials.html">教程</a></li><li><a href="tools.html">工具</a></li><li><a href="ai-online.html">AI上网</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 tizibang.best</span><span>内容仅供学习研究</span></div>
+  </div>
+</footer>
+</body>
+</html>
