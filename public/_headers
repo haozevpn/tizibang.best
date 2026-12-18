@@ -1,0 +1,36 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/rankings/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/coupons/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/tools/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/faq/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/archives/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/posts/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/categories/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/tags/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
