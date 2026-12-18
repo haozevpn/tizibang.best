@@ -14,6 +14,7 @@ export const SITE = {
     '梯子榜 (tizibang.best) 独立机场测评博客。持续发布机场实测文章、天梯排行榜、客户端配置教程、AI 原生 IP 解锁指南与跑路预警。',
   author: '老王测评',
   updatedAt: '2026-12-17',
+  indexNowKey: 'c708b53429f8fffba766da7cb768fba6',
   disclaimer: '内容仅供学习与网络技术研究，请遵守当地法律法规。部分外链含推广追踪，排序含合作因素，测评结论独立客观。',
 };
 

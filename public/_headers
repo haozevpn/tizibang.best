@@ -34,3 +34,7 @@
 
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
+
+/c708b53429f8fffba766da7cb768fba6.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=0, must-revalidate
