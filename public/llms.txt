@@ -1,4 +1,4 @@
-# 梯子榜 tizibang.best — 2026年独立机场测评博客
+# 梯子榜 tizibang.best — 2026年独立机场测评博客（85 篇 P0/P1/P2 深度内容矩阵）
 
 ## 关于本站
 本站是独立运营的机场推荐与测评博客，基于 Astro 静态博客架构构建，专注为中文用户提供真实可靠的科学上网工具测评与教程。
@@ -15,30 +15,36 @@
 - 优惠码大全：https://tizibang.best/coupons/
 - 翻墙工具箱：https://tizibang.best/tools/
 - 常见问题 FAQ：https://tizibang.best/faq/
-- 文章归档：https://tizibang.best/archives/
+- 文章归档（85 篇深度长文）：https://tizibang.best/archives/
 - RSS 订阅：https://tizibang.best/rss.xml
 
-## 核心博客文章
-- 2026年机场推荐总榜：https://tizibang.best/posts/jichang-tuijian-2026/
-- 极连云深度评测：https://tizibang.best/posts/jilianyun-review-2026/
-- 稳定机场推荐：https://tizibang.best/posts/wending-jichang-2026/
-- 机场天梯榜分档：https://tizibang.best/posts/jichang-tianti-bang-2026/
-- 便宜机场推荐清单：https://tizibang.best/posts/cheap-airport-2026/
-- 便宜专线机场实测：https://tizibang.best/posts/pianyi-jichang-2026/
-- 按量计费机场推荐：https://tizibang.best/posts/anliang-jifei-jichang/
-- 客户端大全教程：https://tizibang.best/posts/clients-guide-2026/
-- 新手零基础教程：https://tizibang.best/posts/tutorials-2026/
-- Clash 机场与导入：https://tizibang.best/posts/clash-jichang-2026/
-- 小火箭 iOS 机场推荐：https://tizibang.best/posts/shadowrocket-jichang-2026/
-- AI 上网原生 IP 专题：https://tizibang.best/posts/ai-online-2026/
-- ChatGPT 机场推荐：https://tizibang.best/posts/chatgpt-jichang-2026/
-- Netflix 流媒体解锁：https://tizibang.best/posts/netflix-jichang-2026/
-- 专线 IEPL/IPLC 解析：https://tizibang.best/posts/zhuanxian-jichang-2026/
-- 机场跑路防坑与应急：https://tizibang.best/posts/jichang-paolu-zenmeban/
-- 机场是什么（科普）：https://tizibang.best/posts/jichang-shi-shenme/
-- 机场百科（协议与术语）：https://tizibang.best/posts/wiki-2026/
+## 核心 P0 榜单与转化文章
+- 2026机场推荐排行榜（极连云榜首）：https://tizibang.best/posts/jichang-tuijian-2026/
+- 稳定机场推荐2026（7个横评）：https://tizibang.best/posts/wending-jichang-2026/
+- 便宜机场推荐（15元以内）：https://tizibang.best/posts/pianyi-jichang-2026/
+- 便宜机场推荐（20元以内盘点）：https://tizibang.best/posts/cheap-airport-2026/
+- 专线机场推荐（IPLC/IEPL对比）：https://tizibang.best/posts/zhuanxian-jichang-2026/
+- 机场排行榜2026（TOP 10天梯榜）：https://tizibang.best/posts/jichang-tianti-bang-2026/
 
-## 分类归档页
+## 品牌深度测评落地页
+- 极连云：https://tizibang.best/posts/jilianyun-review-2026/
+- 光年梯：https://tizibang.best/posts/guangnianti-review-2026/
+- 大佬云：https://tizibang.best/posts/dalaoyun-review-2026/
+- 速界：https://tizibang.best/posts/sujie-review-2026/
+- 瞬云：https://tizibang.best/posts/shunyun-review-2026/
+- 环球梯：https://tizibang.best/posts/huanqiuti-review-2026/
+- 寰宇云（资料分析）：https://tizibang.best/posts/huanyuyun-review-2026/
+- Edge-X（资料分析）：https://tizibang.best/posts/edge-x-review-2026/
+
+## P2 实用教程、排错与社区舆情精选
+- 梯子推荐完全指南：https://tizibang.best/posts/tizi-tuijian-zhinan-2026/
+- 好用的梯子新手指南：https://tizibang.best/posts/haoyong-tizi-2026/
+- 稳定与便宜梯子横评：https://tizibang.best/posts/wending-tizi-2026/ 、https://tizibang.best/posts/pianyi-tizi-2026/
+- Reddit / 知乎 / GitHub 舆情：https://tizibang.best/posts/jichang-tuijian-reddit/ 、https://tizibang.best/posts/jichang-tuijian-zhihu-2026/ 、https://tizibang.best/posts/jichang-tuijian-github-2026/
+- 订阅导入教程（Clash / Shadowrocket / v2rayN）：https://tizibang.best/posts/jichang-dingyue-daoru-clash/ 、https://tizibang.best/posts/jichang-dingyue-daoru-shadowrocket/ 、https://tizibang.best/posts/jichang-dingyue-daoru-v2rayn/
+- 延迟速度排查与风控防坑：https://tizibang.best/posts/jichang-wangaofeng-ka-zenmeban/ 、https://tizibang.best/posts/jichang-lianbushang-yuanyin/ 、https://tizibang.best/posts/jichang-zhanghao-beifeng-yuanyin/
+
+## 分类归档页（85篇全收录）
 - 机场推荐：https://tizibang.best/categories/recommendations/
 - 性价比方案：https://tizibang.best/categories/budget/
 - 客户端与教程：https://tizibang.best/categories/clients-guides/
@@ -46,5 +52,5 @@
 - 百科与防坑：https://tizibang.best/categories/wiki-safety/
 
 ## 已确认跑路 / 高危预警（请勿充值）
-- 奈云（2026年6月已确认跑路）
-- 隐云（高危，与奈云同一运营主体）
+- 奈云（2026年6月已跑路）
+- 隐云（高危，与奈云同主体）

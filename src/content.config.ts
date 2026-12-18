@@ -6,8 +6,10 @@ const posts = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/posts' }),
   schema: z.object({
     title: z.string(),
+    seoTitle: z.string().optional(),
     description: z.string(),
     keywords: z.string().optional(),
+    priority: z.enum(['P0', 'P1', 'P2']).default('P1'),
     category: z.enum([
       'recommendations',
       'budget',

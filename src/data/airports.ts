@@ -66,6 +66,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['110GB/月起', '不限设备', 'SS', '解锁 Netflix/Disney+/ChatGPT', '港/台/日/新/美 多地区'],
     tags: ['dedicated', 'ai', 'unlimited-devices', 'streaming'],
     url: 'https://gnt001.gntvipaff.cc/#/?code=j1ufpE44',
+    reviewUrl: '/posts/guangnianti-review-2026/',
   },
   {
     rank: 3,
@@ -99,6 +100,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月起', '不限设备', 'SS · Trojan · VLESS', '解锁 Netflix/Disney+/ChatGPT/TikTok', '港/台/日/韩/新/美 60+节点'],
     tags: ['dedicated', 'ai', 'unlimited-devices', 'streaming'],
     url: 'https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY',
+    reviewUrl: '/posts/dalaoyun-review-2026/',
   },
   {
     rank: 5,
@@ -116,6 +118,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['120GB/月起', '不限设备', '自研客户端', '解锁流媒体/AI', '港/日/美/新 多地区'],
     tags: ['budget', 'unlimited-devices', 'streaming'],
     url: 'https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7',
+    reviewUrl: '/posts/sujie-review-2026/',
   },
   {
     rank: 6,
@@ -132,6 +135,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['120GB/月起', '不限设备', '多协议', '解锁 ChatGPT/Netflix', 'Anycast 多入口'],
     tags: ['budget', 'ai', 'unlimited-devices', 'streaming'],
     url: 'https://ddd.jichang.best/#/register?code=o4I4kToe',
+    reviewUrl: '/posts/shunyun-review-2026/',
   },
   {
     rank: 7,
@@ -148,6 +152,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['110GB/月起', '不限设备', '多协议', '解锁流媒体/AI/TikTok', '港/日/美/新/台 多地区'],
     tags: ['ai', 'unlimited-devices', 'streaming'],
     url: 'https://haozevpn01.huanqiutiaff.com/#/?code=2xpedcFa',
+    reviewUrl: '/posts/huanqiuti-review-2026/',
   },
   {
     rank: 8,

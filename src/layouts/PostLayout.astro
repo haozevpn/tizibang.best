@@ -14,7 +14,7 @@ interface Props {
 }
 
 const { post, headings, prevPost, nextPost, relatedPosts = [] } = Astro.props;
-const { title, description, keywords, category, badgeLabel, tags, pubDate, updatedDate, author, readingTime, wordCount } = post.data;
+const { title, seoTitle, description, keywords, category, badgeLabel, tags, pubDate, updatedDate, author, readingTime, wordCount } = post.data;
 const catMeta = CATEGORIES[category];
 const pubStr = pubDate.toISOString().slice(0, 10);
 const updStr = (updatedDate ?? pubDate).toISOString().slice(0, 10);
@@ -43,7 +43,7 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title={`${title} | ${SITE.name}`}
+  title={seoTitle ?? `${title} | ${SITE.name}`}
   description={description}
   keywords={keywords}
   ogType="article"

@@ -5,9 +5,13 @@ import PostCard from '../components/PostCard.astro';
 import Sidebar from '../components/Sidebar.astro';
 import { CATEGORIES, SITE } from '../data/site';
 
-const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
-  (a, b) => (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime()
-);
+const priorityRank: Record<string, number> = { P0: 0, P1: 1, P2: 2 };
+const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort((a, b) => {
+  const pa = priorityRank[a.data.priority ?? 'P1'] ?? 1;
+  const pb = priorityRank[b.data.priority ?? 'P1'] ?? 1;
+  if (pa !== pb) return pa - pb;
+  return (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime();
+});
 
 const featuredPosts = allPosts.filter((p) => p.data.featured).slice(0, 4);
 
