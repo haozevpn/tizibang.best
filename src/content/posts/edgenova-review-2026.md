@@ -1,9 +1,9 @@
 ---
 title: "边缘节点EdgeNova评测 | 3天退款与不限设备解析"
-seoTitle: "边缘节点 EdgeNova 怎么样 2026｜3天无理由退款、BGP/IPLC与自研客户端分析"
-description: "2026边缘节点(EdgeNova)档案分析：拆解¥16/月100GB（¥0.16/GB）定价逻辑、BGP中转+IPLC/IEPL优化与自研客户端体验，重点评估3天无理由退款与不限设备数在试错中的价值。"
+seoTitle: "边缘节点 EdgeNova 怎么样 2026-2027｜3天无理由退款、BGP/IPLC与自研客户端分析"
+description: "2026-2027边缘节点(EdgeNova)档案分析：拆解¥16/月100GB（¥0.16/GB）定价逻辑、BGP中转+IPLC/IEPL优化与自研客户端体验，重点评估3天无理由退款与不限设备数在试错中的价值。"
 quickAnswer: "边缘节点（EdgeNova）位列资料收录区#18，¥16/月含100GB（¥0.160/GB），结合BGP边缘接入、IPLC/IEPL优化与自研客户端，核心优势是支持新手3天无理由退款且不限设备数，试错门槛较低。"
-keywords: "边缘节点,EdgeNova,3天无理由退款机场,自研客户端机场"
+keywords: "边缘节点,EdgeNova,3天无理由退款机场,自研客户端机场,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"

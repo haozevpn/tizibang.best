@@ -1,9 +1,9 @@
 ---
 title: "可信云评测 | IEPL全专线与原生住宅IP风控解读"
-seoTitle: "可信云机场怎么样 2026｜IEPL 60+节点、住宅IP与8折码kxy80价格拆解"
-description: "2026可信云档案评测：基于官方规格与用户反馈解析IEPL 60+节点与原生住宅IP出口机制，核算¥16/月120GB叠加8折码kxy80后约¥12.8/月性价比，附AI防风控自检方法与竞品对照。"
+seoTitle: "可信云机场怎么样 2026-2027｜IEPL 60+节点、住宅IP与8折码kxy80价格拆解"
+description: "2026-2027可信云档案评测：基于官方规格与用户反馈解析IEPL 60+节点与原生住宅IP出口机制，核算¥16/月120GB叠加8折码kxy80后约¥12.8/月性价比，附AI防风控自检方法与竞品对照。"
 quickAnswer: "可信云位居资料收录区#17，月付¥16含120GB（填8折码 kxy80 实付约¥12.8/月，折合¥0.107/GB），主打IEPL 60+节点与原生住宅IP级出口，适合需降低ChatGPT与Claude风控的用户先月付验证。"
-keywords: "可信云,可信云机场,kxy80,原生住宅IP机场"
+keywords: "可信云,可信云机场,kxy80,原生住宅IP机场,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"

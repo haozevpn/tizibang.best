@@ -1,9 +1,9 @@
 ---
 title: "锦云机场档案评测 | 免Clash自研端与老牌IEPL/IPLC专线"
-seoTitle: "锦云机场评测 2026｜¥19.9/月自研定制客户端免Clash与试用分析"
-description: "2026年锦云机场档案评测：客观拆解老牌IEPL/IPLC专线与免Clash自研定制客户端体验优劣，剖析¥19.90/月100GB定位与低价免费试用验收步骤，对照快狸、大佬云、极连云。"
+seoTitle: "锦云机场评测 2026-2027｜¥19.9/月自研定制客户端免Clash与试用分析"
+description: "2026-2027年锦云机场档案评测：客观拆解老牌IEPL/IPLC专线与免Clash自研定制客户端体验优劣，剖析¥19.90/月100GB定位与低价免费试用验收步骤，对照快狸、大佬云、极连云。"
 quickAnswer: "锦云位列梯子榜收录档案#33，¥19.90/月含100GB流量，主打老牌IEPL/IPLC专线、免Clash自研定制客户端与免费/低价试用，适合怕折腾配置的新手先行试机。"
-keywords: "锦云,锦云机场,自研客户端机场,免Clash梯子,IEPL专线"
+keywords: "锦云,锦云机场,自研客户端机场,免Clash梯子,IEPL专线,2027梯子推荐,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"

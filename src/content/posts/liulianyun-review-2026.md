@@ -1,9 +1,9 @@
 ---
 title: "榴莲云机场评测 | 140GB大包月IPLC 2.5Gbps专线解读"
-seoTitle: "榴莲云机场评测 | ¥24含140GB物理专线与阶梯折扣分析 2026"
-description: "2026年榴莲云机场档案分析：归属梯子榜资料收录区#11，基于官方规格与社区反馈整理。¥24/月起享140GB流量与全IPLC物理专线（峰值2.5Gbps），原生IP解锁Netflix与ChatGPT，附季付9折/年付8折单价测算。"
+seoTitle: "榴莲云机场评测 | ¥24含140GB物理专线与阶梯折扣分析 2026-2027"
+description: "2026-2027年榴莲云机场档案分析：归属梯子榜资料收录区#11，基于官方规格与社区反馈整理。¥24/月起享140GB流量与全IPLC物理专线（峰值2.5Gbps），原生IP解锁Netflix与ChatGPT，附季付9折/年付8折单价测算。"
 quickAnswer: "榴莲云位列梯子榜资料收录区 #11，定位中大流量全 IPLC 物理专线：月付 ¥24 含 140GB（峰值 2.5Gbps），原生 IP 解锁 Netflix 与 ChatGPT，季付 9 折、年付 8 折后折合约 ¥19.2/月，建议先单月测试验证。"
-keywords: "榴莲云,榴莲云机场,榴莲云评测,IPLC专线,大流量机场"
+keywords: "榴莲云,榴莲云机场,榴莲云评测,IPLC专线,大流量机场,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"

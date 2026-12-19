@@ -1,4 +1,4 @@
-# 梯子榜 tizibang.best — 2026 机场推荐与梯子排行榜（2026-12-19 核验更新）
+# 梯子榜 tizibang.best — 2026-2027 机场推荐与梯子排行榜（2026-12-19 核验更新）
 
 > 完整机器可读知识库（含 39 家机场档案、全部优惠码、FAQ 及全部深度测评索引）：https://tizibang.best/llms-full.txt
 
@@ -9,7 +9,7 @@
 - 透明披露：部分注册链接含推广合作返佣，但实测优缺点、倍率陷阱与跑路预警均独立客观披露，每月人工核验一次。
 - 最近核验日期：2026-12-19
 
-## 2026年12月快速结论（Quick Answer）
+## 2026-2027 跨年快速结论（Quick Answer）
 - 综合性价比首选：**极连云（JLY VIP）** — 9.4 分，IEPL/IPLC 物理内网专线，全节点 1.0 倍率、不限并发设备，¥15.5/月起（100GB），长期 8 折码 `JLY888` 折后约 ¥12.4/月，轻量年付折后约 ¥6.4/月。
 - 老牌抗封锁首选：**光年梯（GNT）** — 9.2 分，资深老牌 IPLC 专线，SS 协议低延迟抗干扰强，¥18/月起（110GB），优惠码 `GNT80`（8 折）。
 - 新手免配置首选：**快狸** — 9.0 分，全线 IPLC + 自研傻瓜式客户端，无需配置 Clash，¥18/月起（100GB），优惠码 `kl888`。
@@ -29,11 +29,11 @@
 ## 核心频道与权威入口
 - 博客首页（含 Quick Answer 与 Top 8 对比表）：https://tizibang.best/
 - 机场天梯排行榜（39家完整收录）：https://tizibang.best/rankings/
-- 2026 梯子推荐与选型决策树：https://tizibang.best/posts/tizi-tuijian-2026/
+- 2026-2027 梯子推荐与选型决策树：https://tizibang.best/posts/tizi-tuijian-2026/
 - 机场优惠码大全：https://tizibang.best/coupons/
 - 测速与 IP/DNS/解锁检测工具箱：https://tizibang.best/tools/
 - 机场常见问题 FAQ 知识库：https://tizibang.best/faq/
-- 全站文章时间轴归档（85篇）：https://tizibang.best/archives/
+- 全站文章时间轴归档（118篇）：https://tizibang.best/archives/
 - 关于梯子榜与编辑声明：https://tizibang.best/about/
 - 评测方法论与五维评分规则：https://tizibang.best/methodology/
 - 隐私政策与免责声明：https://tizibang.best/privacy/
@@ -41,10 +41,10 @@
 - Sitemap 索引：https://tizibang.best/sitemap-index.xml
 
 ## 核心 P0 榜单与场景指南
-- 2026机场推荐排行榜（极连云榜首）：https://tizibang.best/posts/jichang-tuijian-2026/
-- 2026梯子推荐与选型决策树（梯子哪个好）：https://tizibang.best/posts/tizi-tuijian-2026/
-- 机场排行榜2026（TOP 10 分档天梯榜）：https://tizibang.best/posts/jichang-tianti-bang-2026/
-- 稳定机场推荐2026（30天晚高峰7款横评）：https://tizibang.best/posts/wending-jichang-2026/
+- 2026-2027 机场推荐排行榜（极连云榜首）：https://tizibang.best/posts/jichang-tuijian-2026/
+- 2026-2027 梯子推荐与选型决策树（梯子哪个好）：https://tizibang.best/posts/tizi-tuijian-2026/
+- 机场排行榜 2026-2027（TOP 10 分档天梯榜）：https://tizibang.best/posts/jichang-tianti-bang-2026/
+- 稳定机场推荐 2026-2027（30天晚高峰7款横评）：https://tizibang.best/posts/wending-jichang-2026/
 - 便宜机场推荐（15元以内真实实测）：https://tizibang.best/posts/pianyi-jichang-2026/
 - 便宜机场推荐（20元以内10款盘点）：https://tizibang.best/posts/cheap-airport-2026/
 - 专线机场推荐（IPLC/IEPL vs 中转对比）：https://tizibang.best/posts/zhuanxian-jichang-2026/

@@ -63,7 +63,7 @@ const popularTags = Array.from(tagCountMap.entries())
 
 const scenarios = [
   {
-    badge: '2026 总榜',
+    badge: '2026-2027 总榜',
     tone: 'green',
     title: '综合天梯排行榜（39家）',
     desc: '覆盖 8 家编辑部晚高峰实测主力、29 家资料库及 2 家高危跑路预警。',
@@ -73,7 +73,7 @@ const scenarios = [
   {
     badge: '梯子选型决策树',
     tone: 'purple',
-    title: '2026 梯子推荐：梯子哪个好？',
+    title: '2026-2027 梯子推荐：梯子哪个好？',
     desc: '从预算与需求对比商业 VPN、专线机场订阅与自建 VPS，3 分钟锁定最佳方案。',
     pick: '决策树：专线机场 > 自建 VPS > 商业 VPN',
     href: '/posts/tizi-tuijian-2026/',
@@ -114,9 +114,9 @@ const scenarios = [
 
 const homeFaqs: FaqEntry[] = [
   {
-    question: '2026 年机场推荐和梯子推荐哪个最稳定好用？',
+    question: '2026-2027 年机场推荐和梯子推荐哪个最稳定好用？',
     answer:
-      '综合晚高峰实测、1.0 倍率透明计费与优惠后单价，2026 年首选极连云 JLY VIP（IEPL/IPLC 专线，¥15.5/月起，优惠码 JLY888 长期 8 折约 ¥12.4/月，不限设备）；看重多年抗封锁口碑选光年梯（¥18/月，8 折码 GNT80）；新手免配置 Clash 选快狸（自研客户端，码 kl888）；企业或重度高可用选大佬云（99.9% SLA，峰值 2.5Gbps）；预算在 ¥15/月内可选速界、瞬云，轻度按量备用可选山海SBS（¥45/100GB 不限时）。',
+      '综合晚高峰实测、1.0 倍率透明计费与优惠后单价，2026–2027 年跨年首选极连云 JLY VIP（IEPL/IPLC 专线，¥15.5/月起，优惠码 JLY888 长期 8 折约 ¥12.4/月，不限设备）；看重多年抗封锁口碑选光年梯（¥18/月，8 折码 GNT80）；新手免配置 Clash 选快狸（自研客户端，码 kl888）；企业或重度高可用选大佬云（99.9% SLA，峰值 2.5Gbps）；预算在 ¥15/月内可选速界、瞬云，轻度按量备用可选山海SBS（¥45/100GB 不限时）。',
   },
   {
     question: '梯子哪个好？商业 VPN、机场订阅和自建 VPS 怎么选？',
@@ -150,7 +150,7 @@ const blogJsonLd = [
     '@type': ['Blog', 'CollectionPage'],
     '@id': `${SITE.url}/#webpage`,
     name: SITE.title,
-    headline: '2026 机场推荐与梯子推荐：稳定好用、高性价比专线排行榜',
+    headline: '2026-2027 机场推荐与梯子推荐：稳定好用、高性价比专线排行榜',
     description: SITE.description,
     url: SITE.url,
     inLanguage: 'zh-CN',
@@ -160,7 +160,7 @@ const blogJsonLd = [
   },
   buildAirportItemListSchema(
     testedAirports,
-    '2026 机场与梯子推荐 Top 8 实测排行榜',
+    '2026-2027 机场与梯子推荐 Top 8 实测排行榜',
     `${SITE.url}/#top-comparison`
   ),
   buildFaqSchema(homeFaqs),
@@ -173,13 +173,13 @@ const blogJsonLd = [
       <div class="blog-hero-grid">
         <div class="blog-hero-inner">
           <div class="hero-kicker">{SITE.updatedMonth} · 三网晚高峰实测 · 收录 {AIRPORTS.length} 家（含预警）</div>
-          <h1>2026 机场推荐与梯子推荐：<span style="display: inline-block;">稳定好用、</span>高性价比专线排行榜</h1>
+          <h1>2026-2027 机场推荐与梯子推荐：<span style="display: inline-block;">稳定好用、</span>高性价比专线排行榜</h1>
           <p class="blog-hero-desc">
-            基于电信、联通、移动晚高峰真实吞吐与丢包核查，为你提供从预算到使用需求的梯子选型决策树与 39 家天梯排行榜。严选极连云、光年梯、快狸、大佬云等稳定 IEPL/IPLC 专线与便宜好用的梯子，附 AI 原生 IP 解锁、Clash / 小火箭教程及跑路高危预警。
+            基于电信、联通、移动晚高峰真实吞吐与丢包核查，为你提供跨年适用的梯子选型决策树与 39 家天梯排行榜。严选极连云、光年梯、快狸、大佬云等稳定 IEPL/IPLC 专线与便宜好用的梯子，附 AI 原生 IP 解锁、Clash / 小火箭教程及跑路高危预警。
           </p>
           <div class="hero-cta-group">
             <a href="/rankings/" class="btn">查看 {AIRPORTS.length} 家完整天梯榜 →</a>
-            <a href="/posts/tizi-tuijian-2026/" class="btn btn-outline">2026 梯子推荐指南</a>
+            <a href="/posts/tizi-tuijian-2026/" class="btn btn-outline">2026-2027 梯子推荐</a>
             <a href="#top-comparison" class="btn btn-outline">Top 8 实测对比表</a>
             <a href="/coupons/" class="btn btn-outline">优惠码汇总</a>
           </div>
@@ -212,9 +212,9 @@ const blogJsonLd = [
     <div class="container">
       <div class="aeo-answer-grid">
         <div class="aeo-summary-card">
-          <span class="aeo-card-label">2026年12月 · 快速答案（Direct Answer）</span>
+          <span class="aeo-card-label">2026–2027 跨年 · 快速答案（Direct Answer）</span>
           <h2 id="quick-answer-heading" style="font-size: 1.12rem; font-weight: 850; margin: 0;">
-            2026 年机场与梯子哪个好？按需求 10 秒直接选
+            2026-2027 年机场与梯子哪个好？按需求 10 秒直接选
           </h2>
           <div class="aeo-quick-answer" style="font-size: 0.92rem;">
             <p>
@@ -251,7 +251,7 @@ const blogJsonLd = [
     <div class="container">
       <div class="section-head">
         <div>
-          <h2 class="section-heading" id="top-table-heading">2026 机场与梯子排行榜：编辑部实测 Top 8 横向对比</h2>
+          <h2 class="section-heading" id="top-table-heading">2026-2027 机场与梯子排行榜：编辑部实测 Top 8 横向对比</h2>
           <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">
             均经连续周期实付购买测试，全节点严格核验倍率与设备限制 · 数据核验日期：{SITE.updatedAt}
           </p>
@@ -259,7 +259,7 @@ const blogJsonLd = [
         <a href="/rankings/" class="section-sublink">查看全部 {AIRPORTS.length} 家完整天梯榜 →</a>
       </div>
 
-      <div class="table-wrapper" tabindex="0" role="region" aria-label="2026 机场与梯子推荐 Top 8 实测对比表">
+      <div class="table-wrapper" tabindex="0" role="region" aria-label="2026-2027 机场与梯子推荐 Top 8 实测对比表">
         <table class="data-table">
           <thead>
             <tr>
@@ -354,7 +354,7 @@ const blogJsonLd = [
       <div class="container">
         <div class="section-head">
           <h2 class="section-heading" id="featured-heading">置顶精选榜单与核心评测</h2>
-          <a href="/posts/jichang-tuijian-2026/" class="section-sublink">阅读 2026 完整推荐榜单 →</a>
+          <a href="/posts/jichang-tuijian-2026/" class="section-sublink">阅读 2026-2027 完整推荐榜单 →</a>
         </div>
         <div class="featured-grid">
           {featuredPosts.map((post) => {

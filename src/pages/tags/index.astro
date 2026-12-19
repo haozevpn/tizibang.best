@@ -16,7 +16,7 @@ const sortedTags = Array.from(tagMap.entries())
   .sort((a, b) => b[1] - a[1]);
 
 const latestDate = getLatestPostDate(posts, SITE.updatedAt);
-const tagsTitle = `2026 机场测评核心专题标签索引（${sortedTags.length}个核心专题）- ${SITE.name}`;
+const tagsTitle = `2026-2027 机场测评核心专题标签索引（${sortedTags.length}个核心专题）- ${SITE.name}`;
 const tagsDesc = `按核心专题标签浏览梯子榜 ${posts.length} 篇深度机场推荐测评、专线对比、AI原生IP解锁与客户端教程（仅收录 ≥${TAG_MIN_POSTS} 篇文章的完整专题）。`;
 
 const tagsJsonLd = [

@@ -1,9 +1,9 @@
 ---
 title: "机场推荐GitHub | GitHub开源项目推荐"
-seoTitle: "机场推荐GitHub | GitHub开源项目推荐 - 2026客户端/规则集与开源工具清单"
-description: "2026年GitHub开源代理项目权威整理：深度解析Clash Verge Rev、sing-box、v2rayN、v2rayNG客户端，Loyalsoldier与blackmatrix7 Clash规则集及subconverter实操排错，揭露假免费节点库钓鱼风险，并附实测高分专线机场搭配推荐。"
+seoTitle: "机场推荐GitHub | GitHub开源项目推荐 - 2026-2027客户端/规则集与开源工具清单"
+description: "2026-2027年GitHub开源代理项目权威整理：深度解析Clash Verge Rev、sing-box、v2rayN、v2rayNG客户端，Loyalsoldier与blackmatrix7 Clash规则集及subconverter实操排错，揭露假免费节点库钓鱼风险，并附实测高分专线机场搭配推荐。"
 quickAnswer: "GitHub 开源项目的真正价值在于客户端与分流规则，切勿依赖免费公开节点池；装机推荐 Clash Verge Rev、sing-box、v2rayN/v2rayNG 搭配 Loyalsoldier 或 blackmatrix7 开源规则集。"
-keywords: "机场推荐GitHub,GitHub翻墙项目,开源代理客户端,Clash规则集"
+keywords: "机场推荐GitHub,GitHub翻墙项目,开源代理客户端,Clash规则集,2027机场推荐"
 priority: "P2"
 category: "clients-guides"
 badgeLabel: "P2 开源汇总"
@@ -20,7 +20,7 @@ wordCount: "约10000字"
 
 ## 一、GitHub 活跃开源代理项目全景对比
 
-在经历了早期原版 Clash 停更风波后，2026 年的开源代理生态已经完成了向 Mihomo（Clash Meta）与 sing-box 双主流内核的迁移。以下 7 个项目均保持高频率维护，是当前装机与分流配置的事实标准：
+在经历了早期原版 Clash 停更风波后，2026-2027 年的开源代理生态已经完成了向 Mihomo（Clash Meta）与 sing-box 双主流内核的迁移。以下 7 个项目均保持高频率维护，是当前装机与分流配置的事实标准：
 
 | 项目名称 | 核心定位 | 适用平台 | 支持协议 / 内核特性 | 官方发布页 / 仓库直链 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -133,7 +133,7 @@ rule-providers:
 
 完成上述核验后，建议直接打开本站的[在线测速与 IP/DNS 检测工具](/tools/)做一次完整环境体检。
 
-## 五、搭配开源客户端的正规专线机场实测推荐（2026）
+## 五、搭配开源客户端的正规专线机场实测推荐（2026-2027）
 
 开源客户端只是高效的“方向盘与仪表盘”，决定晚高峰 4K 流畅度、AI 解锁率与长周期稳定性的核心，依然是底层的 IEPL/IPLC 跨境专线。以下 8 家主力机场均原生兼容 Clash Verge Rev（Mihomo）、sing-box 与 v2rayN/NG 标准订阅，且经我们长期实测验证：
 
@@ -175,4 +175,4 @@ Clash Verge Rev、v2rayN、sing-box 本质上是本地“协议解析器与路�
 部分复杂规则集如果未将 `DIRECT`（直连）与 `cncidr` 规则置于高位，或者开启了全局模式（Global）而非规则模式（Rule），会导致国内视频与 CDN 流量绕道海外。请确保客户端处于 **Rule（规则）模式**，并在遇到个别国内 App 异常时，查阅[新手完全入门与排错教程](/posts/tutorials-2026/)或直接在客户端日志中查看该域名的实际命中规则。
 
 ### 5. 如何确认开源客户端搭配机场已经安全生效，且不存在隐私泄露？
-配置完成后，打开本站的[测速与 IP/DNS 检测工具](/tools/)检查 DNS 解析服务器归属地与 WebRTC 状态；若本地处于规则模式下，国内站点应显示本地运营商 IP，而访问 <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google</a> 等境外服务时，DNS 出口应与你所选机场节点的地区完全一致。更多主流高分线路对比，欢迎继续浏览[2026 机场推荐总榜单](/posts/jichang-tuijian-2026/)。
+配置完成后，打开本站的[测速与 IP/DNS 检测工具](/tools/)检查 DNS 解析服务器归属地与 WebRTC 状态；若本地处于规则模式下，国内站点应显示本地运营商 IP，而访问 <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google</a> 等境外服务时，DNS 出口应与你所选机场节点的地区完全一致。更多主流高分线路对比，欢迎继续浏览[2026-2027 机场推荐总榜单](/posts/jichang-tuijian-2026/)。

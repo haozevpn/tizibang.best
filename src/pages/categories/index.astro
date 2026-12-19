@@ -9,8 +9,8 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
 );
 const latestCatDate = getLatestPostDate(posts, SITE.updatedAt);
 
-const categoriesTitle = `机场推荐与教程分类目录 2026｜按场景筛选全部文章 - ${SITE.name}`;
-const categoriesDesc = `2026梯子榜全站文章分类目录：机场推荐与评测、便宜性价比方案、Clash/小火箭客户端教程、IEPL/IPLC专线与AI解锁、百科防跑路指南，共${posts.length}篇深度内容。`;
+const categoriesTitle = `机场推荐与教程分类目录 2026-2027｜按场景筛选全部文章 - ${SITE.name}`;
+const categoriesDesc = `2026-2027梯子榜全站文章分类目录：机场推荐与评测、便宜性价比方案、Clash/小火箭客户端教程、IEPL/IPLC专线与AI解锁、百科防跑路指南，共${posts.length}篇深度内容。`;
 
 const categoriesJsonLd = [
   {

@@ -1,9 +1,9 @@
 ---
 title: "小火箭订阅推荐 | Shadowrocket订阅导入详解"
-seoTitle: "小火箭订阅推荐 | Shadowrocket订阅导入详解 - 2026图文步骤与避坑"
-description: "2026最新小火箭订阅推荐与Shadowrocket订阅导入全流程攻略，手把手讲解安全获取订阅链接、本地扫码与手动配置、按需连接设置及定时自动更新，深度排查小火箭更新失败常见报错，并附远程分流规则与兼容iOS代理专线机场实测横向对比，助你轻松搭建高速稳定的科学上网环境。"
+seoTitle: "小火箭订阅推荐 | Shadowrocket订阅导入详解 - 2026-2027图文步骤与避坑"
+description: "2026-2027最新小火箭订阅推荐与Shadowrocket订阅导入全流程攻略，手把手讲解安全获取订阅链接、本地扫码与手动配置、按需连接设置及定时自动更新，深度排查小火箭更新失败常见报错，并附远程分流规则与兼容iOS代理专线机场实测横向对比，助你轻松搭建高速稳定的科学上网环境。"
 quickAnswer: "小火箭订阅更新失败多因面板域名被 DNS 污染或未切换「配置」分流；选自带备用域名与标准 iOS 托管的极连云、光年梯或大佬云，并设置 24 小时自动后台更新即可稳连。"
-keywords: "小火箭订阅推荐,Shadowrocket订阅导入,小火箭更新失败,iOS代理"
+keywords: "小火箭订阅推荐,Shadowrocket订阅导入,小火箭更新失败,iOS代理,2027机场推荐"
 priority: "P1"
 category: "clients-guides"
 badgeLabel: "P1 客户端绑定"
@@ -99,7 +99,7 @@ FINAL,PROXY,dns-failed
 <strong>iOS 内存上限提示：</strong>苹果系统对 Network Extension 网络扩展进程设有严格的 50MB 内存硬限制（Jetsam 机制）。切忌在配置文件中一次性塞入几十万条全量去广告规则或超大型域名列表，否则小火箭在后台极易被系统强杀闪退，日常选用 <code>AdvertisingLite</code> 轻量版规则即可兼顾屏蔽效果与全天稳定运行。
 </div>
 
-## 五、2026 兼容小火箭的优质机场实测与横向对比
+## 五、2026-2027 兼容小火箭的优质机场实测与横向对比
 
 近期我在 iPhone 16 Pro（电信 5G 与联通千兆宽带双环境）上使用 Shadowrocket 2.2.x，针对各家订阅同步耗时、SS/Trojan/VLESS/Hysteria2 握手延迟、UDP 转发以及流媒体/AI 解锁稳定性进行了多轮对比测试，整理出以下高兼容方案：
 

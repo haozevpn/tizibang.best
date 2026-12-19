@@ -13,8 +13,8 @@ const testedAirports = AIRPORTS.filter((a) => a.tier === 'tested');
 const listedAirports = AIRPORTS.filter((a) => a.tier === 'listed');
 const warningAirports = AIRPORTS.filter((a) => a.tier === 'warning');
 
-const rankingsTitle = `机场与梯子排行榜 2026｜${AIRPORTS.length} 家机场天梯榜与五维实测评分（12月更新）- ${SITE.name}`;
-const rankingsDesc = `2026年12月机场排行榜与梯子推荐清单更新：完整收录${AIRPORTS.length}家在售及预警机场（8家编辑部晚高峰实测+29家资料库+2家跑路预警），按五维评分模型对比价格、流量、IEPL/IPLC专线、AI解锁与优惠码。`;
+const rankingsTitle = `机场与梯子排行榜 2026-2027｜${AIRPORTS.length} 家机场天梯榜与五维实测评分 - ${SITE.name}`;
+const rankingsDesc = `2026-2027跨年机场排行榜与梯子推荐清单更新：完整收录${AIRPORTS.length}家在售及预警机场（8家编辑部晚高峰实测+29家资料库+2家跑路预警），按五维评分模型对比价格、流量、IEPL/IPLC专线、AI解锁与优惠码。`;
 
 const rankingsJsonLd = [
   {
@@ -33,7 +33,7 @@ const rankingsJsonLd = [
   ]),
   buildAirportItemListSchema(
     testedAirports,
-    '2026 机场与梯子排行榜（编辑部实测 Top 8）',
+    '2026-2027 机场与梯子排行榜（编辑部实测 Top 8）',
     `${SITE.url}/rankings/#tested-section`
   ),
 ];
@@ -42,7 +42,7 @@ const rankingsJsonLd = [
 <BaseLayout
   title={rankingsTitle}
   description={rankingsDesc}
-  keywords="机场排行榜,梯子排行榜,机场排行榜2026,机场推荐2026,梯子推荐2026,稳定机场排行,极连云,光年梯,快狸,大佬云"
+  keywords="机场排行榜,梯子排行榜,2027机场排行榜,2027机场推荐,2027梯子推荐,机场推荐2026-2027,稳定机场排行,极连云,光年梯,快狸,大佬云"
   jsonLd={rankingsJsonLd}
 >
   <section class="blog-hero" style="padding-block: 36px 28px;">
@@ -54,7 +54,7 @@ const rankingsJsonLd = [
       </nav>
       <span class="badge badge-green" style="margin-bottom: 10px;">{SITE.updatedMonth} · 五维实测榜单</span>
       <h1 style="font-size: clamp(1.5rem, 3.1vw, 2.15rem); font-weight: 900; margin-bottom: 8px;">
-        2026 机场与梯子天梯排行榜（{AIRPORTS.length} 家实测与资料收录）
+        2026-2027 机场与梯子天梯排行榜（{AIRPORTS.length} 家实测与资料收录）
       </h1>
       <p style="color: var(--muted); max-inline-size: 68ch;">
         收录 <strong>{AIRPORTS.length}</strong> 家机场梯子服务商（{testedAirports.length} 家实测推荐 + {listedAirports.length} 家资料收录 + {warningAirports.length} 家高危跑路预警）。选梯子看三件事：用途、预算、晚高峰表现；先看实测区，预警名单务必避开，亦可先看 <a href="/posts/tizi-tuijian-2026/">梯子选型决策树</a>。
@@ -69,7 +69,7 @@ const rankingsJsonLd = [
         <a href="#disclosure">推广披露说明</a>
       </div>
       <div class="aeo-quick-answer info-box" style="margin-top: 16px; margin-bottom: 0; max-inline-size: 76ch;" role="note" aria-label="排行榜核心结论">
-        <strong>榜单快速结论：</strong>2026年12月编辑部实测榜首为<strong>极连云</strong>（9.4分，IEPL/IPLC 专线 ¥15.5/月，码 <code>JLY888</code> 8折），其次为老牌抗封的<strong>光年梯</strong>（9.2分）、免配置新手首选<strong>快狸</strong>（9.0分）与 99.9% SLA 旗舰<strong>大佬云</strong>（9.3分）；¥15 内性价比看<strong>速界 / 瞬云</strong>，¥6–10 备用看<strong>山海SBS / 青云梯</strong>。避开跑路名单：奈云、隐云。
+        <strong>榜单快速结论：</strong>2026–2027 年跨年核验编辑部实测榜首为<strong>极连云</strong>（9.4分，IEPL/IPLC 专线 ¥15.5/月，码 <code>JLY888</code> 8折），其次为老牌抗封的<strong>光年梯</strong>（9.2分）、免配置新手首选<strong>快狸</strong>（9.0分）与 99.9% SLA 旗舰<strong>大佬云</strong>（9.3分）；¥15 内性价比看<strong>速界 / 瞬云</strong>，¥6–10 备用看<strong>山海SBS / 青云梯</strong>。避开跑路名单：奈云、隐云。
       </div>
     </div>
   </section>

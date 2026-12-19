@@ -1,9 +1,9 @@
 ---
 title: "机场订阅链接怎么导入Shadowrocket"
-seoTitle: "机场订阅链接怎么导入Shadowrocket - 2026 iPhone小火箭详细导入步骤"
-description: "2026最新iOS代理教程，手把手详解机场订阅链接怎么导入Shadowrocket：涵盖Subscribe添加、扫码导入、VPN权限弹窗允许、后台自动更新开关与分流规则切换，并附实测小火箭订阅导入最兼容的IEPL/IPLC专线机场对比清单与常见403/超时报错排查。"
+seoTitle: "机场订阅链接怎么导入Shadowrocket - 2026-2027 iPhone小火箭详细导入步骤"
+description: "2026-2027最新iOS代理教程，手把手详解机场订阅链接怎么导入Shadowrocket：涵盖Subscribe添加、扫码导入、VPN权限弹窗允许、后台自动更新开关与分流规则切换，并附实测小火箭订阅导入最兼容的IEPL/IPLC专线机场对比清单与常见403/超时报错排查。"
 quickAnswer: "iPhone/iPad 导入小火箭共 3 步：复制订阅 URL → 打开 Shadowrocket 点右上角「+」类型选 Subscribe 粘贴保存 → 首次开启允许添加 VPN 配置，并切换全局路由为「配置（Config）」。"
-keywords: "机场订阅链接怎么导入Shadowrocket,小火箭订阅导入,iOS代理教程"
+keywords: "机场订阅链接怎么导入Shadowrocket,小火箭订阅导入,iOS代理教程,2027机场推荐"
 priority: "P2"
 category: "clients-guides"
 badgeLabel: "P2 操作教程"
@@ -18,7 +18,7 @@ wordCount: "约8800字"
 
 在 iPhone 或 iPad 上安装好 Shadowrocket（俗称“小火箭”）后，多数用户会在第一步卡壳：从机场复制了一串订阅地址，却不清楚**机场订阅链接怎么导入Shadowrocket**，或是导入后列表空白、点击开关弹出全英文授权提示不知如何处理，甚至连上节点后微信等国内应用也开始转圈卡顿。
 
-结合 2026 年主流机场面板与 iOS 系统环境实测，完成**小火箭订阅导入**只需理清“格式校验 → 添加 Subscribe 或扫码 → 授予 VPN 权限 → 自动更新与分流切换”四个环节。若你尚未选定适配苹果端低功耗协议的线路，可先参考[Shadowrocket 机场推荐指南](/posts/shadowrocket-jichang-2026/)与[小火箭订阅购买与配置全解](/posts/xiaohuojian-dingyue-2026/)，下文直接进入实操与排障。
+结合 2026-2027 年主流机场面板与 iOS 系统环境实测，完成**小火箭订阅导入**只需理清“格式校验 → 添加 Subscribe 或扫码 → 授予 VPN 权限 → 自动更新与分流切换”四个环节。若你尚未选定适配苹果端低功耗协议的线路，可先参考[Shadowrocket 机场推荐指南](/posts/shadowrocket-jichang-2026/)与[小火箭订阅购买与配置全解](/posts/xiaohuojian-dingyue-2026/)，下文直接进入实操与排障。
 
 ## 订阅导入底层原理：为什么 Clash 链接不能直接塞进小火箭
 
@@ -40,7 +40,7 @@ https://your-converter-domain/sub?target=shadowrocket&url=URL编码后的原链�
 ```
 
 <div class="info-box">
-<p><strong>协议自适应提示：</strong>2026 年主流机场普遍部署了智能 UA（User-Agent）识别。Shadowrocket 发起拉取时会携带 <code>Shadowrocket/2.2.x</code> 请求头，服务端据此直接下发原生兼容节点；若用浏览器直接打开同一链接看到网页或 YAML，属正常现象，直接按下方步骤导入即可。</p>
+<p><strong>协议自适应提示：</strong>2026-2027 年主流机场普遍部署了智能 UA（User-Agent）识别。Shadowrocket 发起拉取时会携带 <code>Shadowrocket/2.2.x</code> 请求头，服务端据此直接下发原生兼容节点；若用浏览器直接打开同一链接看到网页或 YAML，属正常现象，直接按下方步骤导入即可。</p>
 </div>
 
 ## iOS 端 Shadowrocket 导入订阅全流程实操
@@ -105,9 +105,9 @@ https://your-converter-domain/sub?target=shadowrocket&url=URL编码后的原链�
 
 如不幸遇到机场失联，可按照[机场跑路应急止损指南](/posts/jichang-paolu-zenmeban/)及时排查备用线路。
 
-## 2026 与 Shadowrocket 最兼容的实测机场清单
+## 2026-2027 与 Shadowrocket 最兼容的实测机场清单
 
-结合「梯子榜」2026 年长期拨测，与小火箭最兼容的机场需满足三点：原生支持 `Subscribe` 流量回显、配备低功耗 `SS`/`Trojan` 专线以降低 iPhone 发热、以及晚高峰（20:00–23:00）低丢包。以下为实测 Top 8 兼容专线对比：
+结合「梯子榜」2026-2027 年长期拨测，与小火箭最兼容的机场需满足三点：原生支持 `Subscribe` 流量回显、配备低功耗 `SS`/`Trojan` 专线以降低 iPhone 发热、以及晚高峰（20:00–23:00）低丢包。以下为实测 Top 8 兼容专线对比：
 
 | 机场名称 | 传输架构与协议 | 起步价格与主力套餐 | 并发与倍率 | 流媒体与 AI 解锁 | 优惠码与评分 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -143,7 +143,7 @@ https://your-converter-domain/sub?target=shadowrocket&url=URL编码后的原链�
 iOS 系统对后台任务限制较严。请先在手机「设置 → 通用 → 后台 App 刷新」中为 Shadowrocket 开启权限，并确认未启用「低电量模式」（低电量会暂停后台网络拉取）。同时保持「打开时更新」开启，每次打开主界面即可实时同步。
 
 ### 订阅里的 VLESS Reality 或 Hysteria2 节点全部超时怎么办？
-首先确保 Shadowrocket 已升级至 2025～2026 年新版以支持新协议握手参数；其次，部分校园网或企业内网会针对 UDP 443 端口限速，导致基于 UDP 的 Hysteria2 建连失败，此时直接在节点列表切换为同机场的 `Trojan` 或 `Shadowsocks` TCP 专线即可恢复。
+首先确保 Shadowrocket 已升级至 2025～2026-2027 年新版以支持新协议握手参数；其次，部分校园网或企业内网会针对 UDP 443 端口限速，导致基于 UDP 的 Hysteria2 建连失败，此时直接在节点列表切换为同机场的 `Trojan` 或 `Shadowsocks` TCP 专线即可恢复。
 
 ### iPhone 锁屏后代理自动断开，微信或 Telegram 收不到推送怎么处理？
 进入 Shadowrocket「设置 → 按需连接（On Demand）」，开启开关并勾选 Wi-Fi 与蜂窝网络自动重连规则，避免开启激进的省电断连选项。这样设备在切换网络或亮屏时会在 1 秒内无感重建 VPN 隧道，保障即时通讯推送不断线。

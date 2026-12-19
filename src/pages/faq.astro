@@ -6,8 +6,8 @@ import { SITE } from '../data/site';
 import { buildBreadcrumbSchema, buildFaqSchema, buildSpeakableSchema } from '../utils/seo';
 
 const allFaqItems = FAQ_SECTIONS.flatMap((sec) => sec.items);
-const faqTitle = `机场推荐常见问题 FAQ 2026｜机场是什么、怎么选、怎么用与防跑路 - ${SITE.name}`;
-const faqDesc = `2026机场使用与选购全攻略FAQ：系统解答机场是什么、和VPN区别、怎么选稳定专线机场、Clash/小火箭订阅导入、节点倍率计算与机场跑路防范。`;
+const faqTitle = `机场推荐常见问题 FAQ 2026-2027｜怎么选、怎么用与防跑路 - ${SITE.name}`;
+const faqDesc = `2026-2027机场与梯子使用选购全攻略FAQ：系统解答机场是什么、和VPN区别、怎么选稳定专线机场、Clash/小火箭订阅导入、节点倍率计算与机场跑路防范。`;
 
 const faqJsonLd = [
   {
@@ -30,7 +30,7 @@ const faqJsonLd = [
 <BaseLayout
   title={faqTitle}
   description={faqDesc}
-  keywords="机场常见问题,机场FAQ,机场是什么,机场怎么选,订阅链接怎么导入,机场跑路怎么办"
+  keywords="机场常见问题,2027机场FAQ,机场是什么,机场怎么选,订阅链接怎么导入,机场跑路怎么办"
   jsonLd={faqJsonLd}
 >
   <section class="blog-hero" style="padding-block: 36px 28px;">
@@ -41,7 +41,7 @@ const faqJsonLd = [
         <span aria-current="page" style="color: var(--text);">常见问题 FAQ</span>
       </nav>
       <span class="badge badge-blue" style="margin-bottom: 10px;">{SITE.updatedMonth} · 知识库 · 故障排查</span>
-      <h1 style="font-size: clamp(1.5rem, 3.1vw, 2.15rem); font-weight: 900; margin-bottom: 8px;">机场推荐常见问题解答 FAQ（2026）</h1>
+      <h1 style="font-size: clamp(1.5rem, 3.1vw, 2.15rem); font-weight: 900; margin-bottom: 8px;">机场推荐常见问题解答 FAQ（2026-2027）</h1>
       <p style="color: var(--muted);">从「机场是什么」到「晚高峰为什么慢」，按章节整理 {allFaqItems.length} 项高频实操解答。</p>
       <div class="aeo-quick-answer info-box" style="margin-top: 16px; margin-bottom: 0; max-inline-size: 76ch;" role="note" aria-label="高频核心解答">
         <strong>快速核心结论（Answer-First）：</strong>选稳定梯子记住三原则——① 日常与 AI 优先选 <strong>IEPL/IPLC 专线机场</strong>（优于易断流海外 VPN）；② 核对全节点 <strong>1.0 倍率</strong>避免流量虚标；③ 首单先买<strong>单月试水</strong>，实测 3 天晚高峰再考虑年付。

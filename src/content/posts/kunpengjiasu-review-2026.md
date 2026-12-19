@@ -1,9 +1,9 @@
 ---
 title: "鲲鹏加速机场评测 | ¥12月付99GB企业IPLC与原生住宅IP解读"
-seoTitle: "鲲鹏加速机场评测 | ¥12入门IPLC与原生住宅IP边界分析 2026"
-description: "2026年鲲鹏加速档案分析：属梯子榜资料收录区#14，基于官方规格与行业成本拆解。¥12/月享99GB企业级IPLC专线，主打原生住宅IP级出口解锁Netflix与ChatGPT，客观解析低价住宅IP边界并附验真教程。"
+seoTitle: "鲲鹏加速机场评测 | ¥12入门IPLC与原生住宅IP边界分析 2026-2027"
+description: "2026-2027年鲲鹏加速档案分析：属梯子榜资料收录区#14，基于官方规格与行业成本拆解。¥12/月享99GB企业级IPLC专线，主打原生住宅IP级出口解锁Netflix与ChatGPT，客观解析低价住宅IP边界并附验真教程。"
 quickAnswer: "鲲鹏加速位列梯子榜资料收录区 #14，¥12/月含 99GB（约 ¥0.121/GB），主打企业级 IPLC 与原生住宅 IP 级出口以解锁 Netflix 与 ChatGPT；虽非物理独享静态家宽，但作为百元内高性价比 AI/影音入门备选门槛很低，建议先单月验真。"
-keywords: "鲲鹏加速,鲲鹏加速机场,鲲鹏加速评测,原生住宅IP,便宜IPLC机场"
+keywords: "鲲鹏加速,鲲鹏加速机场,鲲鹏加速评测,原生住宅IP,便宜IPLC机场,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"

@@ -1,9 +1,9 @@
 ---
 title: "yakit机场评测 | Hysteria2+AnyTLS 1Gbps解析"
-seoTitle: "yakit机场评测 2026｜¥10/月200GB、Hysteria2+AnyTLS协议与性价比边界"
-description: "2026 yakit机场资料档案评测：深度拆解¥10/月200GB（约¥0.05/GB）高容量背后Hysteria2与AnyTLS双协议的弱网抢速机制、客户端版本门槛及「企业专线」宣传核验要点，对比光速云与极连云。"
+seoTitle: "yakit机场评测 2026-2027｜¥10/月200GB、Hysteria2+AnyTLS协议与性价比边界"
+description: "2026-2027 yakit机场资料档案评测：深度拆解¥10/月200GB（约¥0.05/GB）高容量背后Hysteria2与AnyTLS双协议的弱网抢速机制、客户端版本门槛及「企业专线」宣传核验要点，对比光速云与极连云。"
 quickAnswer: "yakit位列资料收录区#28，以¥10/月200GB（¥0.05/GB）搭配Hysteria2+AnyTLS协议提供1Gbps峰值与流媒体/ChatGPT解锁；需使用Mihomo或sing-box等新核客户端，务必单月实测跨网UDP质量后再长续。"
-keywords: "yakit,yakit机场,yakit评测,Hysteria2,AnyTLS,10元200GB机场"
+keywords: "yakit,yakit机场,yakit评测,Hysteria2,AnyTLS,10元200GB机场,2027机场推荐"
 priority: "P2"
 category: "budget"
 badgeLabel: "品牌档案评测"

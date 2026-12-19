@@ -1,9 +1,9 @@
 ---
 title: "Lizione机场档案评测 | ¥10/月BGP专线与流媒体解锁"
-seoTitle: "Lizione机场评测 2026｜¥10/月BGP专线流媒体专项配置与多端导入"
-description: "2026年Lizione机场档案评测：拆解¥10/月100GB BGP专线架构、Netflix与Disney+流媒体解锁专项配置及多端一键导入实操，对照极连云、速界、山海SBS等低预算备选方案。"
+seoTitle: "Lizione机场评测 2026-2027｜¥10/月BGP专线流媒体专项配置与多端导入"
+description: "2026-2027年Lizione机场档案评测：拆解¥10/月100GB BGP专线架构、Netflix与Disney+流媒体解锁专项配置及多端一键导入实操，对照极连云、速界、山海SBS等低预算备选方案。"
 quickAnswer: "Lizione归属梯子榜收录档案#31，主打¥10/月100GB BGP专线与流媒体专项配置，支持多端一键导入，适合轻度追剧月付试水；重度AI与低抖动需求可对照极连云。"
-keywords: "Lizione,Lizione机场,BGP专线机场,流媒体解锁机场,十元机场"
+keywords: "Lizione,Lizione机场,BGP专线机场,流媒体解锁机场,十元机场,2027机场推荐"
 priority: "P2"
 category: "budget"
 badgeLabel: "品牌档案评测"

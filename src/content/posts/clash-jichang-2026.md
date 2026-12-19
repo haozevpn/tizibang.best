@@ -1,9 +1,9 @@
 ---
-title: "Clash机场推荐 | 2026年最好用的5款Clash机场"
-seoTitle: "Clash机场推荐 | 2026年最好用的5款Clash机场 - 开箱即用YAML配置"
-description: "2026年Clash机场推荐与YAML订阅实测：深度对比极连云、光年梯、大佬云、神行加速、速界在Mihomo内核协议、Rule-Providers规则集分流及晚高峰节点分组延迟上的真实表现，附Clash Verge订阅导入教程、避坑指南与专属优惠码。"
+title: "Clash机场推荐 | 2026-2027年最好用的5款Clash机场"
+seoTitle: "Clash机场推荐 | 2026-2027年最好用的5款Clash机场 - 开箱即用YAML配置"
+description: "2026-2027年Clash机场推荐与YAML订阅实测：深度对比极连云、光年梯、大佬云、神行加速、速界在Mihomo内核协议、Rule-Providers规则集分流及晚高峰节点分组延迟上的真实表现，附Clash Verge订阅导入教程、避坑指南与专属优惠码。"
 quickAnswer: "优质 Clash 机场需原生下发 Mihomo 兼容 YAML（支持 VLESS/Trojan/SS 与 Rule-Providers）。实测极连云、大佬云、光年梯、神行加速与速界订阅即贴即用，延迟测速稳定且无需手动改写。"
-keywords: "Clash机场推荐,Clash订阅,Mihomo机场,Clash节点推荐"
+keywords: "Clash机场推荐,Clash订阅,Mihomo机场,Clash节点推荐,2027机场推荐"
 priority: "P1"
 category: "clients-guides"
 badgeLabel: "P1 客户端绑定"
@@ -31,7 +31,7 @@ legacyPath: "/posts/clash-jichang-2026.html"
 
 ### 2. 协议栈与内核版本兼容性
 
-原版 Clash 内核停止维护后，2026 年的节点协议已分化为两派：一派是以 Shadowsocks（SS）、Trojan 为代表的经典全兼容协议，无论是早期 Clash for Windows 还是新版 Mihomo 客户端都能稳定握手；另一派是以 VLESS、Hysteria2 为代表的新兴协议，**必须依赖 Mihomo 内核**才能解析运行。若机场主推 VLESS 却未在后台注明内核门槛，旧版内核用户就会遇到节点全灰或直接导入失败。
+原版 Clash 内核停止维护后，2026-2027 年的节点协议已分化为两派：一派是以 Shadowsocks（SS）、Trojan 为代表的经典全兼容协议，无论是早期 Clash for Windows 还是新版 Mihomo 客户端都能稳定握手；另一派是以 VLESS、Hysteria2 为代表的新兴协议，**必须依赖 Mihomo 内核**才能解析运行。若机场主推 VLESS 却未在后台注明内核门槛，旧版内核用户就会遇到节点全灰或直接导入失败。
 
 ### 3. Rule-Providers 规则集与分流精度
 
@@ -41,7 +41,7 @@ legacyPath: "/posts/clash-jichang-2026.html"
 
 在 `proxy-groups` 中，机场预设的 `url-test`（自动测速择优）和 `fallback`（故障转移）参数直接决定使用手感。按香港、日本、新加坡、美国等地区建立独立分组，并配合 300 秒检测间隔与合理容差值，能在晚高峰单线抖动时实现无感切换；反之如果测速间隔设得过短且全量并发探测，反而会引发本地连接数飙升与短暂卡顿。
 
-## 二、2026 年 5 款高兼容 Clash 机场实测横评表
+## 二、2026-2027 年 5 款高兼容 Clash 机场实测横评表
 
 以下数据均于晚间 20:00 至 23:00 高峰时段，在 Clash Verge Rev 环境下连续抓包测速整理，直观反映 5 家机场在协议、YAML 完整度与分组延迟上的真实差异：
 

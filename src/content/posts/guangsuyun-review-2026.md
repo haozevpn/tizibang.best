@@ -1,9 +1,9 @@
 ---
 title: "光速云评测 | Hysteria2与AnyTLS千兆架构分析"
-seoTitle: "光速云怎么样 2026｜¥15/120GB Hysteria2+AnyTLS抗干扰与千兆带宽解析"
-description: "2026光速云客观档案分析：拆解¥15/月120GB（¥0.125/GB）的BGP+港日新专线混合架构，对比Hysteria2弱网QUIC拥塞控制与AnyTLS抗干扰填充机制，附客户端版本兼容提示。"
+seoTitle: "光速云怎么样 2026-2027｜¥15/120GB Hysteria2+AnyTLS抗干扰与千兆带宽解析"
+description: "2026-2027光速云客观档案分析：拆解¥15/月120GB（¥0.125/GB）的BGP+港日新专线混合架构，对比Hysteria2弱网QUIC拥塞控制与AnyTLS抗干扰填充机制，附客户端版本兼容提示。"
 quickAnswer: "光速云位列资料收录区#20，月付¥15含120GB（¥0.125/GB），采用Hysteria2+AnyTLS混合协议及港日新优化专线，标称1000Mbps大带宽且抗干扰强；使用前需确认客户端支持新协议并先买单月自测UDP表现。"
-keywords: "光速云,光速云机场,Hysteria2机场,AnyTLS协议"
+keywords: "光速云,光速云机场,Hysteria2机场,AnyTLS协议,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"
