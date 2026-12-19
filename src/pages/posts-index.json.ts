@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { CATEGORIES } from '../data/site';
+import { getActiveTagSet } from '../utils/seo';
 
 export const GET: APIRoute = async () => {
   const priorityRank: Record<string, number> = { P0: 0, P1: 1, P2: 2 };
@@ -10,6 +11,8 @@ export const GET: APIRoute = async () => {
     if (pa !== pb) return pa - pb;
     return (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime();
   });
+
+  const activeTags = getActiveTagSet(posts);
 
   const payload = posts.map((post) => {
     const cat = CATEGORIES[post.data.category];
@@ -21,7 +24,7 @@ export const GET: APIRoute = async () => {
       categoryName: cat?.name ?? post.data.category,
       badgeTone: cat?.badgeTone ?? 'green',
       badgeLabel: post.data.badgeLabel ?? cat?.name ?? post.data.category,
-      tags: post.data.tags.slice(0, 4),
+      tags: post.data.tags.slice(0, 4).map((t) => ({ name: t, linked: activeTags.has(t) })),
       date: (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 10),
       readingTime: post.data.readingTime ?? '',
       wordCount: post.data.wordCount ?? '',

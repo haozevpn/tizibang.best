@@ -2,6 +2,7 @@
 title: "Shadowrocket节点推荐 | 小火箭节点如何选"
 seoTitle: "Shadowrocket节点推荐 | 小火箭节点如何选 - iOS低耗电与场景分组技巧"
 description: "2026年Shadowrocket节点推荐与小火箭节点选择深度指南。针对iPhone/iPad后台断流、发烫耗电、YouTube 4K卡顿及微信直连痛点，详解iOS节点测速、小火箭低耗电配置与策略组划分，并横向实测极连云、大佬云、瞬云等高口碑专线机场及跑路避坑预警。"
+quickAnswer: "解决小火箭锁屏断流与发烫，需开启「按需连接」并采用轻量分流规则过滤国内直连；节点优先选晚高峰丢包 <1% 的 IEPL/IPLC 港日新节点，避免高频切换大量高延迟节点。"
 keywords: "Shadowrocket节点推荐,小火箭节点选择,iOS节点测速,小火箭配置"
 priority: "P1"
 category: "clients-guides"

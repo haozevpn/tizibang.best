@@ -4,9 +4,10 @@ import { CATEGORIES } from '../data/site';
 
 interface Props {
   post: CollectionEntry<'posts'>;
+  activeTags?: Set<string>;
 }
 
-const { post } = Astro.props;
+const { post, activeTags } = Astro.props;
 const { title, description, category, badgeLabel, tags, pubDate, updatedDate, readingTime, wordCount } = post.data;
 const catMeta = CATEGORIES[category];
 const displayDate = (updatedDate ?? pubDate).toISOString().slice(0, 10);
@@ -30,9 +31,13 @@ const displayDate = (updatedDate ?? pubDate).toISOString().slice(0, 10);
 
   <div class="post-card-foot">
     <div class="post-card-tags">
-      {tags.slice(0, 4).map((tag) => (
-        <a href={`/tags/${encodeURIComponent(tag)}/`} class="tag-chip">#{tag}</a>
-      ))}
+      {tags.slice(0, 4).map((tag) =>
+        !activeTags || activeTags.has(tag) ? (
+          <a href={`/tags/${encodeURIComponent(tag)}/`} class="tag-chip">#{tag}</a>
+        ) : (
+          <span class="tag-chip">#{tag}</span>
+        )
+      )}
     </div>
     <a href={`/posts/${post.id}/`} style="font-weight: 700; white-space: nowrap;">阅读全文 →</a>
   </div>

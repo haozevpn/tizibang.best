@@ -6,11 +6,13 @@ export interface CategoryMeta {
   badgeTone: 'green' | 'orange' | 'blue' | 'purple' | 'amber' | 'rose';
 }
 
+export const TAG_MIN_POSTS = 3;
+
 export const SITE = {
   name: '梯子榜',
   domain: 'tizibang.best',
   url: 'https://tizibang.best',
-  title: '机场推荐与梯子推荐 2026｜稳定好用、便宜性价比梯子排行榜（12月更新）- 梯子榜',
+  title: '机场推荐与梯子推荐 2026｜稳定好用、便宜性价比专线实测榜（12月更新）- 梯子榜',
   description:
     '2026年12月机场推荐与梯子推荐更新：梯子榜基于电信、联通、移动三网晚高峰实测，提供从预算到使用需求的梯子选型决策树与39家机场天梯排行榜。严选极连云、光年梯、快狸、大佬云等稳定IEPL/IPLC专线与便宜性价比梯子，附Clash/小火箭教程及跑路避坑。',
   keywords:
@@ -20,6 +22,7 @@ export const SITE = {
   updatedMonth: '2026年12月更新',
   ogImage: '/og-cover.png',
   indexNowKey: 'c708b53429f8fffba766da7cb768fba6',
+  bingSiteVerification: (import.meta.env.PUBLIC_BING_VERIFICATION as string | undefined) ?? '',
   disclaimer: '内容仅供学习与网络技术研究，请遵守当地法律法规。部分外链含推广追踪，排序含合作因素，测评结论独立客观。',
 };
 

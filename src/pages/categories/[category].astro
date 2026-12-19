@@ -4,7 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import Sidebar from '../../components/Sidebar.astro';
 import { CATEGORIES, SITE } from '../../data/site';
-import { buildBreadcrumbSchema } from '../../utils/seo';
+import { buildBreadcrumbSchema, getActiveTagSet, getLatestPostDate } from '../../utils/seo';
 
 export async function getStaticPaths() {
   return Object.values(CATEGORIES).map((cat) => ({
@@ -18,6 +18,43 @@ const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
   (a, b) => (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime()
 );
 const catPosts = allPosts.filter((p) => p.data.category === cat.slug);
+const activeTags = getActiveTagSet(allPosts);
+const catLastmod = getLatestPostDate(catPosts, SITE.updatedAt);
+
+const categoryHighlights: Record<string, { label: string; summary: string; link: string; linkText: string }> = {
+  recommendations: {
+    label: '专栏速览（Answer-First）',
+    summary: '2026年三网晚高峰实测榜首为极连云 JLY VIP（9.4 分 · IEPL/IPLC ¥15.5/月起），稳健抗封选光年梯（¥18/月），旗舰高可用选大佬云（99.9% SLA）。',
+    link: '/rankings/',
+    linkText: '查看 39 家完整天梯榜 →',
+  },
+  budget: {
+    label: '性价比选型结论',
+    summary: '¥15/月内优选速界（年付约 ¥7.5/月）与瞬云（年付约 ¥8.25/月），轻度备用优选山海SBS（¥45/100GB 不限时）与青云梯（¥68/150GB 不限时）。',
+    link: '/posts/pianyi-jichang-2026/',
+    linkText: '阅读 15 元内便宜机场实测 →',
+  },
+  'clients-guides': {
+    label: '客户端配端结论',
+    summary: '桌面端首选 Clash Verge Rev（Mihomo 内核），iPhone/iPad 首选 Shadowrocket（小火箭），进阶规则与多平台统一内核可选 sing-box 或 Surge；默认启用规则（Rule）分流。',
+    link: '/posts/clients-guide-2026/',
+    linkText: '查看全平台客户端横向对比 →',
+  },
+  'tech-unlock': {
+    label: '专线与解锁结论',
+    summary: 'ChatGPT / Claude / Gemini 与 Netflix 4K 建议选用具备干净原生出口 IP 的 IEPL/IPLC 专线（如极连云、大佬云、环球梯），并用工具箱自检 IP 纯净度。',
+    link: '/tools/',
+    linkText: '打开 IP 与解锁在线检测工具 →',
+  },
+  'wiki-safety': {
+    label: '梯子选型与防坑要点',
+    summary: '选型遵循「专线机场 > 自建 VPS > 传统商业 VPN」，首单先买月付并核对 1.0 倍率；切勿购买已跑路的「奈云」及高危预警「隐云」。',
+    link: '/posts/tizi-tuijian-2026/',
+    linkText: '查看 2026 梯子选型决策树 →',
+  },
+};
+
+const highlight = categoryHighlights[cat.slug];
 
 const categoryJsonLd = [
   {
@@ -26,7 +63,7 @@ const categoryJsonLd = [
     description: cat.description,
     url: `${SITE.url}/categories/${cat.slug}/`,
     inLanguage: 'zh-CN',
-    dateModified: SITE.updatedAt,
+    dateModified: catLastmod,
   },
   buildBreadcrumbSchema([
     { name: '首页', url: '/' },
@@ -43,16 +80,21 @@ const categoryJsonLd = [
 >
   <section class="blog-hero" style="padding-block: 36px 28px;">
     <div class="container">
-      <div class="breadcrumbs">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
         <a href="/">首页</a>
-        <span>/</span>
-        <a href="/categories/">分类</a>
-        <span>/</span>
-        <span style="color: var(--text);">{cat.name}</span>
-      </div>
-      <span class={`badge badge-${cat.badgeTone}`} style="margin-bottom: 10px;">博客分类</span>
+        <span aria-hidden="true">/</span>
+        <a href="/categories/">文章分类</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" style="color: var(--text);">{cat.name}</span>
+      </nav>
+      <span class={`badge badge-${cat.badgeTone}`} style="margin-bottom: 10px;">博客分类 · {catPosts.length} 篇</span>
       <h1 style="font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; margin-bottom: 8px;">{cat.name}</h1>
-      <p style="color: var(--muted);">{cat.description}（共 {catPosts.length} 篇文章）</p>
+      <p style="color: var(--muted);">{cat.description}（共 {catPosts.length} 篇文章，最近更新：<time datetime={catLastmod}>{catLastmod}</time>）</p>
+      {highlight && (
+        <div class="aeo-quick-answer info-box" style="margin-top: 14px; margin-bottom: 0; max-inline-size: 76ch;" role="note" aria-label={highlight.label}>
+          <strong>{highlight.label}：</strong>{highlight.summary} <a href={highlight.link} style="font-weight: 700;">{highlight.linkText}</a>
+        </div>
+      )}
     </div>
   </section>
 
@@ -60,7 +102,7 @@ const categoryJsonLd = [
     <div class="blog-grid">
       <div class="post-feed">
         {catPosts.map((post) => (
-          <PostCard post={post} />
+          <PostCard post={post} activeTags={activeTags} />
         ))}
       </div>
       <Sidebar posts={allPosts} />

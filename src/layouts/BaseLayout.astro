@@ -75,6 +75,9 @@ const fullGraphJsonLd = {
     <meta name="author" content={author} />
     <meta name="robots" content={robotsContent} />
     <meta name="bingbot" content={noindex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-image-preview:large'} />
+    {SITE.bingSiteVerification && (
+      <meta name="msvalidate.01" content={SITE.bingSiteVerification} />
+    )}
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
@@ -136,15 +139,11 @@ const fullGraphJsonLd = {
             if (m.type === 'childList') {
               m.addedNodes.forEach((node) => {
                 if (node instanceof Element) {
-                  if (node.matches('a[href]')) {
-                    enforceAffiliateAttributes(node.parentElement ?? document);
-                  } else {
-                    enforceAffiliateAttributes(node);
-                  }
+                  enforceAffiliateAttributes(node);
                 }
               });
             } else if (m.type === 'attributes' && m.target instanceof HTMLAnchorElement) {
-              enforceAffiliateAttributes(m.target.parentElement ?? document);
+              enforceAffiliateAttributes(m.target);
             }
           }
         });

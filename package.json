@@ -8,7 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "indexnow": "node scripts/submit-indexnow.mjs"
+    "indexnow": "node scripts/submit-indexnow.mjs",
+    "verify:seo": "node scripts/verify-bing-seo.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",

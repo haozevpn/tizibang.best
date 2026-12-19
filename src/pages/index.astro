@@ -4,12 +4,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import Sidebar from '../components/Sidebar.astro';
 import AffiliateLink from '../components/AffiliateLink.astro';
+import HeroRouteSummary from '../components/HeroRouteSummary.astro';
 import { AIRPORTS } from '../data/airports';
 import { CATEGORIES, SITE } from '../data/site';
 import {
   buildAirportItemListSchema,
   buildFaqSchema,
   buildSpeakableSchema,
+  getActiveTagSet,
+  getLatestPostDate,
   type FaqEntry,
 } from '../utils/seo';
 
@@ -20,6 +23,9 @@ const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
   if (pa !== pb) return pa - pb;
   return (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime();
 });
+
+const activeTags = getActiveTagSet(allPosts);
+const homeLastmod = getLatestPostDate(allPosts, SITE.updatedAt);
 
 const curatedFeedPosts = allPosts.slice(0, 14);
 const searchIndexPayload = allPosts.map((post) => {
@@ -32,7 +38,7 @@ const searchIndexPayload = allPosts.map((post) => {
     categoryName: cat?.name ?? post.data.category,
     badgeTone: cat?.badgeTone ?? 'green',
     badgeLabel: post.data.badgeLabel ?? cat?.name ?? post.data.category,
-    tags: post.data.tags.slice(0, 4),
+    tags: post.data.tags.slice(0, 4).map((t) => ({ name: t, linked: activeTags.has(t) })),
     date: (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 10),
     readingTime: post.data.readingTime ?? '',
     wordCount: post.data.wordCount ?? '',
@@ -51,6 +57,7 @@ for (const p of allPosts) {
   }
 }
 const popularTags = Array.from(tagCountMap.entries())
+  .filter(([, count]) => count >= 3)
   .sort((a, b) => b[1] - a[1])
   .slice(0, 12);
 
@@ -147,7 +154,7 @@ const blogJsonLd = [
     description: SITE.description,
     url: SITE.url,
     inLanguage: 'zh-CN',
-    dateModified: SITE.updatedAt,
+    dateModified: homeLastmod,
     isPartOf: { '@id': `${SITE.url}/#website` },
     speakable: buildSpeakableSchema(['h1', '.aeo-quick-answer', '.blog-hero-desc']),
   },
@@ -163,25 +170,39 @@ const blogJsonLd = [
 <BaseLayout jsonLd={blogJsonLd}>
   <section class="blog-hero">
     <div class="container">
-      <div class="blog-hero-inner">
-        <div class="hero-kicker">{SITE.updatedMonth} · 三网晚高峰实测 · 收录 {AIRPORTS.length} 家（含预警）</div>
-        <h1>2026 机场推荐与梯子推荐：稳定好用、高性价比专线排行榜</h1>
-        <p class="blog-hero-desc">
-          基于电信、联通、移动晚高峰真实吞吐与丢包核查，为你提供从预算到使用需求的梯子选型决策树与 39 家天梯排行榜。严选极连云、光年梯、快狸、大佬云等稳定 IEPL/IPLC 专线与便宜好用的梯子，附 AI 原生 IP 解锁、Clash / 小火箭教程及跑路高危预警。
-        </p>
-        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px;">
-          <a href="/rankings/" class="btn">查看 {AIRPORTS.length} 家完整天梯榜 →</a>
-          <a href="/posts/tizi-tuijian-2026/" class="btn btn-outline">2026 梯子推荐指南</a>
-          <a href="#top-comparison" class="btn btn-outline">Top 8 实测对比表</a>
-          <a href="/coupons/" class="btn btn-outline">优惠码汇总</a>
+      <div class="blog-hero-grid">
+        <div class="blog-hero-inner">
+          <div class="hero-kicker">{SITE.updatedMonth} · 三网晚高峰实测 · 收录 {AIRPORTS.length} 家（含预警）</div>
+          <h1>2026 机场推荐与梯子推荐：<span style="display: inline-block;">稳定好用、</span>高性价比专线排行榜</h1>
+          <p class="blog-hero-desc">
+            基于电信、联通、移动晚高峰真实吞吐与丢包核查，为你提供从预算到使用需求的梯子选型决策树与 39 家天梯排行榜。严选极连云、光年梯、快狸、大佬云等稳定 IEPL/IPLC 专线与便宜好用的梯子，附 AI 原生 IP 解锁、Clash / 小火箭教程及跑路高危预警。
+          </p>
+          <div class="hero-cta-group">
+            <a href="/rankings/" class="btn">查看 {AIRPORTS.length} 家完整天梯榜 →</a>
+            <a href="/posts/tizi-tuijian-2026/" class="btn btn-outline">2026 梯子推荐指南</a>
+            <a href="#top-comparison" class="btn btn-outline">Top 8 实测对比表</a>
+            <a href="/coupons/" class="btn btn-outline">优惠码汇总</a>
+          </div>
+          <div class="hero-meta-bar">
+            <span>测评文章 <strong>{allPosts.length}</strong> 篇</span>
+            <span>·</span>
+            <span>实测主力 <strong>{testedAirports.length}</strong> 家 / 资料收录 <strong>{listedAirports.length}</strong> 家 / 预警 <strong>{warningAirports.length}</strong> 家</span>
+            <span>·</span>
+            <span>最近核验 <time datetime={SITE.updatedAt}><strong>{SITE.updatedAt}</strong></time></span>
+          </div>
         </div>
-        <div class="hero-meta-bar">
-          <span>测评文章 <strong>{allPosts.length}</strong> 篇</span>
-          <span>·</span>
-          <span>实测主力 <strong>{testedAirports.length}</strong> 家 / 资料收录 <strong>{listedAirports.length}</strong> 家 / 预警 <strong>{warningAirports.length}</strong> 家</span>
-          <span>·</span>
-          <span>最近核验 <time datetime={SITE.updatedAt}><strong>{SITE.updatedAt}</strong></time></span>
-        </div>
+
+        <HeroRouteSummary
+          totalAirports={AIRPORTS.length}
+          testedCount={testedAirports.length}
+          listedCount={listedAirports.length}
+          warningCount={warningAirports.length}
+          totalPosts={allPosts.length}
+          topAirportName={testedAirports[0].name}
+          topAirportScore={testedAirports[0].score ?? 9.4}
+          topAirportPrice={testedAirports[0].price}
+          topAirportCode={testedAirports[0].couponCode}
+        />
       </div>
     </div>
   </section>
@@ -418,7 +439,7 @@ const blogJsonLd = [
             })}
           </div>
           <div class="search-input-wrap">
-            <label for="post-search" class="sr-only">搜索全站 85 篇文章</label>
+            <label for="post-search" class="sr-only">搜索全站 {allPosts.length} 篇文章</label>
             <input
               id="post-search"
               type="search"
@@ -430,7 +451,7 @@ const blogJsonLd = [
 
         <div class="post-feed" id="post-feed">
           {curatedFeedPosts.map((post) => (
-            <PostCard post={post} />
+            <PostCard post={post} activeTags={activeTags} />
           ))}
         </div>
 
@@ -472,6 +493,10 @@ const blogJsonLd = [
   <script type="application/json" id="posts-index-data" set:html={JSON.stringify(searchIndexPayload)} />
 
   <script>
+    interface TagItem {
+      name: string;
+      linked: boolean;
+    }
     interface PostIndexEntry {
       id: string;
       title: string;
@@ -480,7 +505,7 @@ const blogJsonLd = [
       categoryName: string;
       badgeTone: string;
       badgeLabel: string;
-      tags: string[];
+      tags: (TagItem | string)[];
       date: string;
       readingTime: string;
       wordCount: string;
@@ -506,7 +531,13 @@ const blogJsonLd = [
 
     function renderPostCard(item: PostIndexEntry): string {
       const tagsHtml = item.tags
-        .map((t) => `<a href="/tags/${encodeURIComponent(t)}/" class="tag-chip">#${escapeHtml(t)}</a>`)
+        .map((t) => {
+          const name = typeof t === 'string' ? t : t.name;
+          const linked = typeof t === 'string' ? false : t.linked;
+          return linked
+            ? `<a href="/tags/${encodeURIComponent(name)}/" class="tag-chip">#${escapeHtml(name)}</a>`
+            : `<span class="tag-chip">#${escapeHtml(name)}</span>`;
+        })
         .join('');
       const metaRead = item.readingTime ? `<span>· ${escapeHtml(item.readingTime)}</span>` : '';
       const metaWords = item.wordCount ? `<span>· ${escapeHtml(item.wordCount)}</span>` : '';

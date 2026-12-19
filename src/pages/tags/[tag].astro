@@ -3,27 +3,31 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import Sidebar from '../../components/Sidebar.astro';
-import { SITE } from '../../data/site';
-import { buildBreadcrumbSchema } from '../../utils/seo';
+import { SITE, TAG_MIN_POSTS } from '../../data/site';
+import { buildBreadcrumbSchema, getActiveTagSet, getLatestPostDate } from '../../utils/seo';
 
 export async function getStaticPaths() {
   const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
     (a, b) => (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime()
   );
 
-  const uniqueTags = Array.from(new Set(posts.flatMap((p) => p.data.tags)));
+  const activeTags = getActiveTagSet(posts, TAG_MIN_POSTS);
 
-  return uniqueTags.map((tag) => ({
+  return Array.from(activeTags).map((tag) => ({
     params: { tag },
     props: {
       tag,
       tagPosts: posts.filter((p) => p.data.tags.includes(tag)),
       allPosts: posts,
+      activeTagList: Array.from(activeTags),
     },
   }));
 }
 
-const { tag, tagPosts, allPosts } = Astro.props;
+const { tag, tagPosts, allPosts, activeTagList } = Astro.props;
+const activeTags = new Set<string>(activeTagList);
+const tagLastmod = getLatestPostDate(tagPosts, SITE.updatedAt);
+const topPost = tagPosts[0];
 const tagTitle = `${tag} 相关机场推荐与测评文章（${tagPosts.length}篇） - ${SITE.name}`;
 const tagDesc = `2026梯子榜关于「${tag}」的全部机场实测推荐、专线对比、工具与客户端教程文章（共 ${tagPosts.length} 篇）。`;
 
@@ -34,7 +38,7 @@ const tagJsonLd = [
     description: tagDesc,
     url: `${SITE.url}/tags/${encodeURIComponent(tag)}/`,
     inLanguage: 'zh-CN',
-    dateModified: SITE.updatedAt,
+    dateModified: tagLastmod,
   },
   buildBreadcrumbSchema([
     { name: '首页', url: '/' },
@@ -47,21 +51,25 @@ const tagJsonLd = [
 <BaseLayout
   title={tagTitle}
   description={tagDesc}
-  noindex={tagPosts.length < 3}
   jsonLd={tagJsonLd}
 >
   <section class="blog-hero" style="padding-block: 36px 28px;">
     <div class="container">
-      <div class="breadcrumbs">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
         <a href="/">首页</a>
-        <span>/</span>
-        <a href="/tags/">标签</a>
-        <span>/</span>
-        <span style="color: var(--text);">#{tag}</span>
-      </div>
-      <span class="badge badge-green" style="margin-bottom: 10px;">专题标签</span>
-      <h1 style="font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; margin-bottom: 8px;">#{tag}</h1>
-      <p style="color: var(--muted);">共找到 {tagPosts.length} 篇相关文章</p>
+        <span aria-hidden="true">/</span>
+        <a href="/tags/">标签索引</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" style="color: var(--text);">#{tag}</span>
+      </nav>
+      <span class="badge badge-green" style="margin-bottom: 10px;">专题标签 · 收录 {tagPosts.length} 篇</span>
+      <h1 style="font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 900; margin-bottom: 8px;">#{tag} 专题实测与指南</h1>
+      <p style="color: var(--muted);">共整理 {tagPosts.length} 篇围绕「{tag}」的实测测评与教程，最近更新：<time datetime={tagLastmod}>{tagLastmod}</time>。</p>
+      {topPost && (
+        <div class="aeo-quick-answer info-box" style="margin-top: 14px; margin-bottom: 0; max-inline-size: 76ch;" role="note" aria-label="专题导读">
+          <strong>专题优先阅读：</strong>当前「{tag}」专题推荐优先阅读 <a href={`/posts/${topPost.id}/`}>{topPost.data.title}</a>，也可直接查看 <a href="/rankings/">39 家机场综合天梯榜</a>。
+        </div>
+      )}
     </div>
   </section>
 
@@ -69,7 +77,7 @@ const tagJsonLd = [
     <div class="blog-grid">
       <div class="post-feed">
         {tagPosts.map((post) => (
-          <PostCard post={post} />
+          <PostCard post={post} activeTags={activeTags} />
         ))}
       </div>
       <Sidebar posts={allPosts} />

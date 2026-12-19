@@ -1,6 +1,6 @@
 # 梯子榜 tizibang.best — 2026 机场推荐与梯子排行榜（2026-12-19 核验更新）
 
-> 完整机器可读知识库（含 39 家机场档案、全部优惠码、FAQ 及 85 篇文章索引）：https://tizibang.best/llms-full.txt
+> 完整机器可读知识库（含 39 家机场档案、全部优惠码、FAQ 及全部深度测评索引）：https://tizibang.best/llms-full.txt
 
 ## 关于本站（E-E-A-T 与评测口径）
 - 站点定位：独立运营的中文机场推荐、测速排行榜与网络技术博客（Astro 静态架构）。
@@ -52,10 +52,12 @@
 ## 品牌深度测评与场景枢纽（P1）
 - 极连云：https://tizibang.best/posts/jilianyun-review-2026/
 - 光年梯：https://tizibang.best/posts/guangnianti-review-2026/
+- 快狸：https://tizibang.best/posts/kuaili-review-2026/
 - 大佬云：https://tizibang.best/posts/dalaoyun-review-2026/
 - 速界：https://tizibang.best/posts/sujie-review-2026/
 - 瞬云：https://tizibang.best/posts/shunyun-review-2026/
 - 环球梯：https://tizibang.best/posts/huanqiuti-review-2026/
+- 神行加速：https://tizibang.best/posts/shenxing-review-2026/
 - 寰宇云（资料分析）：https://tizibang.best/posts/huanyuyun-review-2026/
 - Edge-X（资料分析）：https://tizibang.best/posts/edge-x-review-2026/
 - AI 上网与 ChatGPT/Claude 原生 IP：https://tizibang.best/posts/ai-online-2026/
@@ -63,7 +65,7 @@
 - 全平台客户端软件对比：https://tizibang.best/posts/clients-guide-2026/
 - 机场是什么科普全解：https://tizibang.best/posts/jichang-shi-shenme/
 
-## 分类归档页（85篇全收录）
+## 分类归档页（全站收录，含 39 家机场独立深度评测档案）
 - 机场推荐：https://tizibang.best/categories/recommendations/
 - 性价比方案：https://tizibang.best/categories/budget/
 - 客户端与教程：https://tizibang.best/categories/clients-guides/
@@ -71,6 +73,6 @@
 - 百科与防坑：https://tizibang.best/categories/wiki-safety/
 
 ## 已确认跑路 / 高危预警（严禁充值）
-- 奈云：2026年6月确认跑路失联，官网与节点全灭。
-- 隐云：与奈云同一运营主体，官网与支付通道异常，高危预警。
+- 奈云：2026年6月确认跑路失联，官网与节点全灭。预警档案：https://tizibang.best/posts/naiyun-warning-2026/
+- 隐云：与奈云同一运营主体，官网与支付通道异常，高危预警。预警档案：https://tizibang.best/posts/yinyun-warning-2026/
 - 跑路识别与止损指南：https://tizibang.best/posts/jichang-paolu-zenmeban/

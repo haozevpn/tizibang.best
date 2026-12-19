@@ -2,6 +2,7 @@
 title: "机场订阅链接怎么导入v2rayN"
 seoTitle: "机场订阅链接怎么导入v2rayN - 2026 Windows更新全部订阅与内核选择教程"
 description: "2026最新v2rayN教程：详解机场订阅链接怎么导入v2rayN，包含订阅分组设置添加URL、更新全部订阅（不通过代理）与通过代理更新的区别、403与TLS超时报错排查、Xray与sing-box双内核选择，以及Windows右下角系统代理和路由模式完整配置。"
+quickAnswer: "Windows 端 v2rayN 导入需在「订阅分组设置」粘贴地址后点击「更新全部订阅（不通过代理）」，全选节点 `Ctrl+R` 测试真连接延迟，再开启左下角「自动配置系统代理」与绕过大陆路由。"
 keywords: "机场订阅链接怎么导入v2rayN,v2rayN教程,Windows代理配置"
 priority: "P2"
 category: "clients-guides"
@@ -69,7 +70,7 @@ curl.exe -I -m 10 -x http://127.0.0.1:10808 "https://你的订阅域名/api/v1/c
 | 更新成功但节点数为 `0` | 套餐过期、流量耗尽或返回了 HTML 验证页 | 检查账户剩余流量；深度排错见[订阅失效完整排查指南](/posts/jichang-dingyue-shixiao-zenmeban/) |
 
 <div class="notice">
-<strong>失联风险提示：</strong>若直连与代理均无法打开机场官网且全节点失联，可能是服务商域名被全面阻断或已停止服务。请先参考[机场跑路应急与自救指南](/posts/jichang-paolu-zenmeban/)核验情况，切勿在来路不明的镜像站盲目续费。
+<strong>失联风险提示：</strong>若直连与代理均无法打开机场官网且全节点失联，可能是服务商域名被全面阻断或已停止服务。请先参考<a href="/posts/jichang-paolu-zenmeban/">机场跑路应急与自救指南</a>核验情况，切勿在来路不明的镜像站盲目续费。
 </div>
 
 ## 四、设为活动服务器与右下角「系统代理 / 路由模式」配置

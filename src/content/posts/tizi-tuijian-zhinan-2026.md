@@ -79,7 +79,7 @@ wordCount: "约10100字"
 * **退款保障与住宅IP**：<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点(EdgeNova)</a>（¥16/月起 100GB，支持3天无理由退款）；<a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云</a>（¥16/月起 120GB，IEPL全专线+原生住宅IP，优惠码 `kxy80` 8折）。
 
 <div class="notice">
-<strong>高危避坑预警：</strong>经核实，<strong>奈云</strong>已于 2026 年 6 月跑路失联；其同主体关联项目<strong>隐云</strong>处于高危预警状态。请切勿轻信“永久VIP”噱头，<strong>严禁向这两家平台充值或续费</strong>！遇异常可查阅 [机场跑路应急指南](/posts/jichang-paolu-zenmeban/)。
+<strong>高危避坑预警：</strong>经核实，<strong>奈云</strong>已于 2026 年 6 月跑路失联；其同主体关联项目<strong>隐云</strong>处于高危预警状态。请切勿轻信“永久VIP”噱头，<strong>严禁向这两家平台充值或续费</strong>！遇异常可查阅 <a href="/posts/jichang-paolu-zenmeban/">机场跑路应急指南</a>。
 </div>
 
 ## 四、 全平台客户端匹配与分流规则配置清单

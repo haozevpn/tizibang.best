@@ -1,16 +1,36 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { execFileSync } from 'node:child_process';
 import fsSync from 'node:fs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LEGACY_REDIRECTS } from './src/data/site.ts';
+import { LEGACY_REDIRECTS, TAG_MIN_POSTS } from './src/data/site.ts';
 import { AFFILIATE_REL, AFFILIATE_TARGET, isAffiliateUrl } from './src/utils/affiliate.ts';
 
+const PROJECT_ROOT = path.dirname(fileURLToPath(import.meta.url));
+
+function getGitLastMod(relPaths, fallbackStr) {
+  try {
+    const out = execFileSync('git', ['log', '-1', '--format=%cs', '--', ...relPaths], {
+      cwd: PROJECT_ROOT,
+      encoding: 'utf-8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(out)) {
+      return new Date(out);
+    }
+  } catch {}
+  return new Date(fallbackStr);
+}
+
 function buildPostMetaForSitemap() {
-  const postsDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'src/content/posts');
+  const postsDir = path.resolve(PROJECT_ROOT, 'src/content/posts');
   const postLastmodMap = new Map();
+  const categoryLastmodMap = new Map();
+  const tagLastmodMap = new Map();
   const tagCounts = new Map();
+  let latestPostMs = 0;
 
   for (const filename of fsSync.readdirSync(postsDir)) {
     if (!filename.endsWith('.md') && !filename.endsWith('.mdx')) continue;
@@ -23,8 +43,19 @@ function buildPostMetaForSitemap() {
     const updMatch = fm.match(/^updatedDate:\s*["']?(\d{4}-\d{2}-\d{2})["']?/m);
     const pubMatch = fm.match(/^pubDate:\s*["']?(\d{4}-\d{2}-\d{2})["']?/m);
     const dateStr = updMatch?.[1] ?? pubMatch?.[1];
-    if (dateStr) {
-      postLastmodMap.set(`/posts/${slug}/`, new Date(dateStr));
+    const postDate = dateStr ? new Date(dateStr) : null;
+    if (postDate) {
+      postLastmodMap.set(`/posts/${slug}/`, postDate);
+      if (postDate.getTime() > latestPostMs) latestPostMs = postDate.getTime();
+    }
+
+    const catMatch = fm.match(/^category:\s*["']?([^"'\n]+)["']?/m);
+    if (catMatch && postDate) {
+      const cat = catMatch[1].trim();
+      const prev = categoryLastmodMap.get(cat);
+      if (!prev || postDate.getTime() > prev.getTime()) {
+        categoryLastmodMap.set(cat, postDate);
+      }
     }
 
     const tagsMatch = fm.match(/^tags:\s*\[(.*?)\]/m);
@@ -32,14 +63,26 @@ function buildPostMetaForSitemap() {
       for (const m of tagsMatch[1].matchAll(/["']([^"']+)["']/g)) {
         const tag = m[1];
         tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
+        if (postDate) {
+          const prev = tagLastmodMap.get(tag);
+          if (!prev || postDate.getTime() > prev.getTime()) {
+            tagLastmodMap.set(tag, postDate);
+          }
+        }
       }
     }
   }
 
-  return { postLastmodMap, tagCounts };
+  return {
+    postLastmodMap,
+    categoryLastmodMap,
+    tagLastmodMap,
+    tagCounts,
+    latestPostDate: latestPostMs > 0 ? new Date(latestPostMs) : new Date('2026-12-19'),
+  };
 }
 
-const { postLastmodMap, tagCounts } = buildPostMetaForSitemap();
+const { postLastmodMap, categoryLastmodMap, tagLastmodMap, tagCounts, latestPostDate } = buildPostMetaForSitemap();
 
 async function collectHtmlFiles(dirPath) {
   const entries = await fs.readdir(dirPath, { withFileTypes: true });
@@ -189,34 +232,102 @@ export default defineConfig({
         if (pathname.startsWith('/tags/') && pathname !== '/tags/') {
           const encodedTag = pathname.slice('/tags/'.length).replace(/\/$/, '');
           const tag = decodeURIComponent(encodedTag);
-          return (tagCounts.get(tag) ?? 0) >= 3;
+          return (tagCounts.get(tag) ?? 0) >= TAG_MIN_POSTS;
         }
         return true;
       },
       serialize(item) {
         const pathname = new URL(item.url).pathname;
         const postLastmod = postLastmodMap.get(pathname);
-        const authenticLastmod = postLastmod ?? new Date('2026-12-19');
 
         if (pathname === '/') {
-          return { ...item, priority: 1.0, changefreq: 'daily', lastmod: new Date('2026-12-19') };
+          return {
+            ...item,
+            priority: 1.0,
+            changefreq: 'daily',
+            lastmod: new Date(Math.max(latestPostDate.getTime(), getGitLastMod(['src/pages/index.astro', 'src/data/airports.ts', 'src/data/site.ts'], '2026-12-19').getTime())),
+          };
         }
         if (pathname === '/rankings/') {
-          return { ...item, priority: 0.95, changefreq: 'daily', lastmod: new Date('2026-12-19') };
+          return {
+            ...item,
+            priority: 0.95,
+            changefreq: 'daily',
+            lastmod: getGitLastMod(['src/pages/rankings.astro', 'src/data/airports.ts'], '2026-12-19'),
+          };
         }
-        if (P0_POST_PATHS.has(pathname)) {
-          return { ...item, priority: 0.9, changefreq: 'weekly', lastmod: authenticLastmod };
+        if (pathname === '/coupons/') {
+          return {
+            ...item,
+            priority: 0.85,
+            changefreq: 'weekly',
+            lastmod: getGitLastMod(['src/pages/coupons.astro', 'src/data/airports.ts'], '2026-12-19'),
+          };
         }
-        if (HIGH_VALUE_PATHS.has(pathname) || pathname.startsWith('/categories/')) {
-          return { ...item, priority: 0.85, changefreq: 'weekly', lastmod: authenticLastmod };
+        if (pathname === '/tools/') {
+          return {
+            ...item,
+            priority: 0.85,
+            changefreq: 'weekly',
+            lastmod: getGitLastMod(['src/pages/tools.astro', 'src/data/tools.ts'], '2026-12-19'),
+          };
         }
-        if (TRUST_PATHS.has(pathname)) {
-          return { ...item, priority: 0.7, changefreq: 'monthly', lastmod: new Date('2026-12-19') };
+        if (pathname === '/faq/') {
+          return {
+            ...item,
+            priority: 0.85,
+            changefreq: 'weekly',
+            lastmod: getGitLastMod(['src/pages/faq.astro', 'src/data/faq.ts'], '2026-12-19'),
+          };
+        }
+        if (pathname === '/archives/') {
+          return { ...item, priority: 0.75, changefreq: 'weekly', lastmod: latestPostDate };
+        }
+        if (pathname === '/categories/') {
+          return { ...item, priority: 0.85, changefreq: 'weekly', lastmod: latestPostDate };
+        }
+        if (pathname.startsWith('/categories/')) {
+          const catSlug = pathname.slice('/categories/'.length).replace(/\/$/, '');
+          return {
+            ...item,
+            priority: 0.85,
+            changefreq: 'weekly',
+            lastmod: categoryLastmodMap.get(catSlug) ?? latestPostDate,
+          };
+        }
+        if (pathname === '/tags/') {
+          return { ...item, priority: 0.6, changefreq: 'weekly', lastmod: latestPostDate };
         }
         if (pathname.startsWith('/tags/')) {
-          return { ...item, priority: 0.6, changefreq: 'monthly', lastmod: new Date('2026-12-19') };
+          const encodedTag = pathname.slice('/tags/'.length).replace(/\/$/, '');
+          const tag = decodeURIComponent(encodedTag);
+          return {
+            ...item,
+            priority: 0.6,
+            changefreq: 'monthly',
+            lastmod: tagLastmodMap.get(tag) ?? latestPostDate,
+          };
         }
-        return { ...item, priority: 0.75, changefreq: 'weekly', lastmod: authenticLastmod };
+        if (TRUST_PATHS.has(pathname)) {
+          const fileMap = {
+            '/about/': 'src/pages/about.astro',
+            '/methodology/': 'src/pages/methodology.astro',
+            '/privacy/': 'src/pages/privacy.astro',
+          };
+          return {
+            ...item,
+            priority: 0.7,
+            changefreq: 'monthly',
+            lastmod: getGitLastMod([fileMap[pathname]], '2026-12-19'),
+          };
+        }
+        if (P0_POST_PATHS.has(pathname)) {
+          return { ...item, priority: 0.9, changefreq: 'weekly', lastmod: postLastmod ?? latestPostDate };
+        }
+        if (HIGH_VALUE_PATHS.has(pathname)) {
+          return { ...item, priority: 0.85, changefreq: 'weekly', lastmod: postLastmod ?? latestPostDate };
+        }
+        return { ...item, priority: 0.75, changefreq: 'weekly', lastmod: postLastmod ?? latestPostDate };
       },
     }),
     legacyRedirectsAndAffiliateGuardIntegration(),

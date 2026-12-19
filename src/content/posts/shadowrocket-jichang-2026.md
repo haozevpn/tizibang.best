@@ -2,6 +2,7 @@
 title: "Shadowrocket机场推荐 | 小火箭最兼容的机场"
 seoTitle: "Shadowrocket机场推荐 | 小火箭最兼容的机场 - 2026 iOS一键导入指南"
 description: "2026年Shadowrocket机场推荐与iOS一键导入深度指南。实测对比极连云、光年梯、大佬云、瞬云、快狸、速界6款小火箭高兼容专线机场，详解外区Apple ID合规获取、订阅导入报错排查、分流模式配置与延迟测速，助iPhone/iPad用户稳定高速连接。"
+quickAnswer: "iPhone/iPad 使用 Shadowrocket 建议选下发标准 Base64/托管订阅的专线机场（极连云、光年梯、大佬云、瞬云均无缝兼容），导入后切换全局路由为「配置」以免国内软件误走代理耗电。"
 keywords: "Shadowrocket机场推荐,小火箭机场推荐,iOS机场,小火箭订阅"
 priority: "P1"
 category: "clients-guides"

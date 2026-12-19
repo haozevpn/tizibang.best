@@ -2,6 +2,7 @@
 title: "Clash导入订阅失败怎么办"
 seoTitle: "Clash导入订阅失败怎么办 - 2026 YAML格式错误、TUN拦截与UA屏蔽修复"
 description: "2026 Clash Verge Rev/Meta导入订阅失败排查指南：解决Failed to fetch、invalid yaml、unexpected end of JSON input与空节点列表报错，详解关闭TUN与旧代理防死循环、修改clash.meta UA绕过拦截及升级内核方法。"
+quickAnswer: "导入 Clash 订阅报 Failed to fetch 或 invalid yaml 时，先核对电脑系统时间误差、关闭系统代理/TUN 后重试下载，切忌连续狂点更新触发 WAF 临时封 IP，必要时去官网切换备用域名。"
 keywords: "Clash导入订阅失败怎么办,Failed to fetch订阅,YAML解析报错,UA拦截"
 priority: "P2"
 category: "clients-guides"

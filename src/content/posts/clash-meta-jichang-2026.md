@@ -2,6 +2,7 @@
 title: "Clash Meta机场推荐 | 新版Clash Meta支持机场"
 seoTitle: "Clash Meta机场推荐 | 新版Clash Meta支持机场 - Mihomo/VLESS/Hy2指南"
 description: "2026最新Clash Meta机场推荐与Mihomo内核配置指南！深度解析原版Clash停更后VLESS Reality、Hysteria2与AnyTLS协议优势，实测对比大佬云、神行加速、光速云、yakit与极连云的晚高峰延迟及流媒体/AI解锁表现，附YAML模板与避坑建议。"
+quickAnswer: "原版 Clash 停更后应切换至 Mihomo（Clash Meta）内核以支持 VLESS Reality、Hysteria2 与二进制 `.mrs` 规则集；极连云、大佬云、神行加速、光速云与 yakit 均完美兼容 Mihomo 配置。"
 keywords: "Clash Meta机场推荐,Mihomo内核,VLESS Reality,Hysteria2机场"
 priority: "P1"
 category: "clients-guides"

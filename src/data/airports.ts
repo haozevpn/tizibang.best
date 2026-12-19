@@ -84,6 +84,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月起', '不限设备', '自研协议', '解锁 ChatGPT/Netflix/Disney+', '港/日/美/新/英 60+节点'],
     tags: ['dedicated', 'unlimited-devices', 'streaming'],
     url: 'https://yyo649929.kuailiaff.com/#/register?code=G56QwHto',
+    reviewUrl: '/posts/kuaili-review-2026/',
   },
   {
     rank: 4,
@@ -169,6 +170,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月起', '不限设备', 'VLESS', '解锁 Netflix/Disney+/ChatGPT', '50+ 原生 IP 节点'],
     tags: ['dedicated', 'ai', 'unlimited-devices', 'streaming'],
     url: 'https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn',
+    reviewUrl: '/posts/shenxing-review-2026/',
   },
   // 资料收录区 #9-#37
   {
@@ -186,6 +188,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', '全专线 1.0倍率', '不限设备'],
     tags: ['dedicated', 'ai', 'unlimited-devices'],
     url: 'https://yiyige163.yunjiexianaff.com/#/?code=cTclFZc7',
+    reviewUrl: '/posts/yunjiexian-review-2026/',
   },
   {
     rank: 10,
@@ -200,6 +203,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', 'IPLC/IEPL 2.5Gbps', '原生IP解锁'],
     tags: ['dedicated', 'ai', 'streaming'],
     url: 'https://haozevpn.shandianshuaff.com/#/?code=htqQLwdu',
+    reviewUrl: '/posts/shandianshu-review-2026/',
   },
   {
     rank: 11,
@@ -215,6 +219,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['140GB/月', 'IPLC 2.5Gbps', '原生IP'],
     tags: ['dedicated', 'ai', 'streaming'],
     url: 'https://haibing01.liulianyunaff.com/#/?code=0lnqSPF9',
+    reviewUrl: '/posts/liulianyun-review-2026/',
   },
   {
     rank: 12,
@@ -229,6 +234,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['150GB/月', 'IPLC 2.5Gbps', '不限设备'],
     tags: ['dedicated', 'ai', 'unlimited-devices'],
     url: 'https://flycat.flycatvipaff.cc/#/?code=1arEKHqh',
+    reviewUrl: '/posts/feimaoyun-review-2026/',
   },
   {
     rank: 13,
@@ -245,6 +251,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['150GB/月', '金融级专线', '5台设备'],
     tags: ['dedicated', 'ai', 'streaming'],
     url: 'https://super.yuntujc.cc/#/register?code=qPHQtI9a',
+    reviewUrl: '/posts/yuntujc-review-2026/',
   },
   {
     rank: 14,
@@ -259,6 +266,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['99GB/月', '企业级IPLC', '原生住宅IP'],
     tags: ['dedicated', 'budget', 'ai', 'streaming'],
     url: 'https://kunpengjiasu.com/#/register?code=QAo8sMhc',
+    reviewUrl: '/posts/kunpengjiasu-review-2026/',
   },
   {
     rank: 15,
@@ -273,6 +281,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', '多线BGP', '流媒体/AI解锁'],
     tags: ['budget', 'under10', 'ai', 'streaming'],
     url: 'https://august.jsjc456789.com',
+    reviewUrl: '/posts/jisucloud-review-2026/',
   },
   {
     rank: 16,
@@ -287,6 +296,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['150GB/月', 'VLESS', '高性价比'],
     tags: ['dedicated', 'budget', 'under10'],
     url: 'https://daoyi.jiuyyq.com',
+    reviewUrl: '/posts/jiuyunjichang-review-2026/',
   },
   {
     rank: 17,
@@ -303,6 +313,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['120GB/月', 'IEPL 60+节点', '原生住宅IP'],
     tags: ['dedicated', 'ai'],
     url: 'https://haibing822.kosingaff.com/#/register?code=zcjBlIde',
+    reviewUrl: '/posts/kexinyun-review-2026/',
   },
   {
     rank: 18,
@@ -317,6 +328,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', 'BGP中转', '不限设备'],
     tags: ['dedicated', 'unlimited-devices'],
     url: 'https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ',
+    reviewUrl: '/posts/edgenova-review-2026/',
   },
   {
     rank: 19,
@@ -331,6 +343,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['150GB/月', '最高300Mbps', '6台设备', '住宅家宽IP'],
     tags: ['dedicated', 'ai'],
     url: 'https://www.dengta12.com/reg?ref=Fz0wIDwv',
+    reviewUrl: '/posts/dengta-review-2026/',
   },
   {
     rank: 20,
@@ -345,6 +358,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['120GB/月', 'Hysteria2+AnyTLS', '1000Mbps'],
     tags: ['budget', 'dedicated'],
     url: 'https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL',
+    reviewUrl: '/posts/guangsuyun-review-2026/',
   },
   {
     rank: 21,
@@ -359,6 +373,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['150GB/月', 'SS协议', '99台设备'],
     tags: ['dedicated', 'ai', 'unlimited-devices'],
     url: 'https://www.yingzi03.com/register?code=X7XPN1cS',
+    reviewUrl: '/posts/yingzivpn-review-2026/',
   },
   {
     rank: 22,
@@ -373,6 +388,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['120GB/月', 'IPLC/IEPL', '3天退款'],
     tags: ['dedicated'],
     url: 'https://www.bianjiecloud.com/r/6UQDZT',
+    reviewUrl: '/posts/bianjiecloud-review-2026/',
   },
   {
     rank: 23,
@@ -387,6 +403,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', 'IEPL住宅IP', 'AI专属'],
     tags: ['dedicated', 'ai'],
     url: 'https://yao.nicecc.cc/#/register?code=7nNS5xdG',
+    reviewUrl: '/posts/nicecc-review-2026/',
   },
   {
     rank: 24,
@@ -401,6 +418,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', 'IEPL/BGP多线', '大流量'],
     tags: ['budget'],
     url: 'https://wuyou202001.xdmvipaff.cc/#/?code=olWCiAhj',
+    reviewUrl: '/posts/wuyouyun-review-2026/',
   },
   {
     rank: 25,
@@ -415,6 +433,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['120GB/月', 'IEPL专线', '三网路由优化'],
     tags: ['dedicated'],
     url: 'https://haozevpn.gcvipaff.cc/#/?code=WRQJc2v4',
+    reviewUrl: '/posts/shuncloud-review-2026/',
   },
   {
     rank: 26,
@@ -429,6 +448,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['120GB/月', 'Anycast多入口', '不限设备'],
     tags: ['budget', 'unlimited-devices'],
     url: 'https://ddd.jichang.best/#/register?code=o4I4kToe',
+    reviewUrl: '/posts/jichangbest-review-2026/',
   },
   {
     rank: 27,
@@ -443,6 +463,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['120GB/月', 'IEPL住宅IP', '4K流媒体'],
     tags: ['dedicated', 'ai', 'streaming'],
     url: 'https://hyy.52kok.cn/#/register?code=K6h5VWw2',
+    reviewUrl: '/posts/52kok-review-2026/',
   },
   {
     rank: 28,
@@ -457,6 +478,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['200GB/月', '1Gbps全速', '全解锁'],
     tags: ['budget', 'under10', 'ai', 'streaming'],
     url: 'https://lumina.yakit.de5.net/#/register?code=dCgHyjFi',
+    reviewUrl: '/posts/yakit-review-2026/',
   },
   {
     rank: 29,
@@ -473,6 +495,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['150GB/月', 'SS', '99台设备'],
     tags: ['budget', 'unlimited-devices'],
     url: 'https://99ba.net/register?code=Uni7IOJh',
+    reviewUrl: '/posts/99ba-review-2026/',
   },
   {
     rank: 30,
@@ -487,6 +510,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['45GB/月', '全专线', '支持按量付费'],
     tags: ['dedicated', 'budget', 'under10'],
     url: 'https://shanhai.sbs/#/register?code=qVTbPfWP',
+    reviewUrl: '/posts/shanhai-review-2026/',
   },
   {
     rank: 31,
@@ -501,6 +525,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', 'BGP专线', '流媒体优化'],
     tags: ['budget', 'under10', 'streaming'],
     url: 'https://lizione.vip/#/register?code=Wmf3jYMy',
+    reviewUrl: '/posts/lizione-review-2026/',
   },
   {
     rank: 32,
@@ -515,6 +540,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', 'IEPL专线', '游戏低延迟'],
     tags: ['dedicated', 'budget', 'under10', 'ai'],
     url: 'https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k',
+    reviewUrl: '/posts/doraemon-review-2026/',
   },
   {
     rank: 33,
@@ -529,6 +555,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', 'IEPL/IPLC', '自研客户端'],
     tags: ['dedicated'],
     url: 'https://aff02.dgy02.com/#/register?code=T0q7hXMH',
+    reviewUrl: '/posts/jinyun-review-2026/',
   },
   {
     rank: 34,
@@ -543,6 +570,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['60GB/月', 'IPLC专线', '学生科研首选'],
     tags: ['dedicated', 'budget', 'under10'],
     url: 'https://inv05.lmaff01.cc/register?aff=fQgKL9YC',
+    reviewUrl: '/posts/qingyunti-review-2026/',
   },
   {
     rank: 35,
@@ -557,6 +585,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', 'IEPL物理专线', '4K流畅'],
     tags: ['dedicated', 'streaming'],
     url: 'https://fbinv02.fbaff.cc/auth/register?code=tKfsJoVl',
+    reviewUrl: '/posts/huayumao-review-2026/',
   },
   {
     rank: 36,
@@ -573,6 +602,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', 'IEPL/IPLC专线', '优惠码 xk808'],
     tags: ['dedicated'],
     url: 'https://edge-invite.net/#/register?code=73ienU2h',
+    reviewUrl: '/posts/qingyun-review-2026/',
   },
   {
     rank: 37,
@@ -587,6 +617,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['100GB/月', '金牌IEPL专线', '外贸办公'],
     tags: ['dedicated', 'budget', 'under10'],
     url: 'https://1.mkd997.com/#/register?code=JgTY5JiT',
+    reviewUrl: '/posts/mkd-review-2026/',
   },
   // 跑路 / 高危预警
   {
@@ -602,6 +633,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['2026-06 跑路失联'],
     tags: [],
     url: 'https://www.anyaff.cc?path=register&code=A612DB2z',
+    reviewUrl: '/posts/naiyun-warning-2026/',
   },
   {
     rank: 39,
@@ -616,6 +648,7 @@ export const AIRPORTS: Airport[] = [
     specs: ['与奈云同主体', '通道异常'],
     tags: [],
     url: 'https://wkacc.xyz/?code=711d7afb',
+    reviewUrl: '/posts/yinyun-warning-2026/',
   },
 ];
 
@@ -641,6 +674,7 @@ export const FEATURED_COUPONS: CouponItem[] = [
     note: '长期有效（另有 GNT2026 9折）',
     priceInfo: '起步 ¥18/月（8折后约 ¥14.4）· 110GB',
     url: 'https://gnt001.gntvipaff.cc/#/?code=j1ufpE44',
+    reviewUrl: '/posts/guangnianti-review-2026/',
     badges: ['IPLC专线', '老牌口碑'],
     description: '资深团队运营的老牌高品质 IPLC 专线，SS 协议低延迟，抗封锁能力强。',
   },
@@ -652,6 +686,7 @@ export const FEATURED_COUPONS: CouponItem[] = [
     note: '注册输入有效（或 KL20 8.5折）',
     priceInfo: '起步 ¥18/月 · 100GB · 免配置客户端',
     url: 'https://yyo649929.kuailiaff.com/#/register?code=G56QwHto',
+    reviewUrl: '/posts/kuaili-review-2026/',
     badges: ['自研客户端', '新手友好'],
     description: '专注自研傻瓜式客户端，一键导入使用，全线 IPLC 专线。',
   },
@@ -663,18 +698,19 @@ export const FEATURED_COUPONS: CouponItem[] = [
     note: '首单8折',
     priceInfo: '起步 ¥19.88/月 · 100GB · 不限设备',
     url: 'https://yiyige163.yunjiexianaff.com/#/?code=cTclFZc7',
+    reviewUrl: '/posts/yunjiexian-review-2026/',
     badges: ['全专线', '1.0倍率'],
     description: '高性价比全专线机场，晚高峰不限速、不限设备，流媒体与 AI 全解锁。',
   },
 ];
 
 export const MORE_COUPONS: CouponItem[] = [
-  { airport: '可信云', lineType: 'IEPL 全专线', code: 'kxy80', discount: '8折', note: '长期有效', priceInfo: '¥16/月起', url: 'https://haibing822.kosingaff.com/#/register?code=zcjBlIde' },
-  { airport: '云图机场', lineType: '金融级专线', code: 'yt88', discount: '8折', note: '长期有效', priceInfo: '¥20/月起', url: 'https://super.yuntujc.cc/#/register?code=qPHQtI9a' },
-  { airport: '青云', lineType: 'IEPL/IPLC专线', code: 'xk808', discount: '8折', note: '长期有效', priceInfo: '¥16.8/月起', url: 'https://edge-invite.net/#/register?code=73ienU2h' },
-  { airport: '速界', lineType: '高速大带宽', code: 'sujie888', discount: '注册折扣', note: '长期有效', priceInfo: '¥15/月起', url: 'https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7' },
-  { airport: '99吧', lineType: '轻量直连', code: '2026-99', discount: '专属优惠', note: '长期有效', priceInfo: '¥14.9/月起', url: 'https://99ba.net/register?code=Uni7IOJh' },
-  { airport: '大佬云', lineType: 'IPLC/IEPL旗舰', code: 'DLY666', discount: '9折', note: '以官网结算页为准', priceInfo: '¥19.99/月起', url: 'https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY' },
+  { airport: '可信云', lineType: 'IEPL 全专线', code: 'kxy80', discount: '8折', note: '长期有效', priceInfo: '¥16/月起', url: 'https://haibing822.kosingaff.com/#/register?code=zcjBlIde', reviewUrl: '/posts/kexinyun-review-2026/' },
+  { airport: '云图机场', lineType: '金融级专线', code: 'yt88', discount: '8折', note: '长期有效', priceInfo: '¥20/月起', url: 'https://super.yuntujc.cc/#/register?code=qPHQtI9a', reviewUrl: '/posts/yuntujc-review-2026/' },
+  { airport: '青云', lineType: 'IEPL/IPLC专线', code: 'xk808', discount: '8折', note: '长期有效', priceInfo: '¥16.8/月起', url: 'https://edge-invite.net/#/register?code=73ienU2h', reviewUrl: '/posts/qingyun-review-2026/' },
+  { airport: '速界', lineType: '高速大带宽', code: 'sujie888', discount: '注册折扣', note: '长期有效', priceInfo: '¥15/月起', url: 'https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7', reviewUrl: '/posts/sujie-review-2026/' },
+  { airport: '99吧', lineType: '轻量直连', code: '2026-99', discount: '专属优惠', note: '长期有效', priceInfo: '¥14.9/月起', url: 'https://99ba.net/register?code=Uni7IOJh', reviewUrl: '/posts/99ba-review-2026/' },
+  { airport: '大佬云', lineType: 'IPLC/IEPL旗舰', code: 'DLY666', discount: '9折', note: '以官网结算页为准', priceInfo: '¥19.99/月起', url: 'https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY', reviewUrl: '/posts/dalaoyun-review-2026/' },
   { airport: '狗狗加速', lineType: '大流量中转', code: 'GG10', discount: '9折', note: '长期有效', priceInfo: '¥15/月起', url: '/rankings/' },
   { airport: '星云加速', lineType: '中转', code: 'XY15', discount: '8.5折', note: '长期有效', priceInfo: '官网查看', url: '/rankings/' },
   { airport: '星岛梦', lineType: 'AI专属', code: 'XDM88', discount: '9折', note: '长期有效', priceInfo: '¥8/月起', url: '/rankings/' },

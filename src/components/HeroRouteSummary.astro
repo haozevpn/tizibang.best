@@ -1,0 +1,171 @@
+---
+import { SITE } from '../data/site';
+
+interface Props {
+  totalAirports: number;
+  testedCount: number;
+  listedCount: number;
+  warningCount: number;
+  totalPosts: number;
+  topAirportName: string;
+  topAirportScore: number;
+  topAirportPrice: string;
+  topAirportCode?: string;
+}
+
+const {
+  totalAirports,
+  testedCount,
+  listedCount,
+  warningCount,
+  totalPosts,
+  topAirportName,
+  topAirportScore,
+  topAirportPrice,
+  topAirportCode,
+} = Astro.props;
+---
+
+<aside class="hero-summary-panel" aria-labelledby="hero-summary-title">
+  <div class="hero-summary-head">
+    <div class="hero-summary-title-wrap">
+      <span class="hero-live-dot" aria-hidden="true"></span>
+      <h2 id="hero-summary-title" class="hero-summary-title">全站实测总结 · IEPL 专线路由动图</h2>
+    </div>
+    <span class="hero-summary-badge">{SITE.updatedMonth}核验</span>
+  </div>
+
+  <div class="hero-topology-stage">
+    <svg
+      class="hero-topology-svg"
+      viewBox="0 0 440 154"
+      role="img"
+      aria-label="机场 IEPL 与 IPLC 物理专线对比普通公网中转的三网加速路由动态示意图"
+    >
+      <defs>
+        <linearGradient id="hero-express-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.35" />
+          <stop offset="50%" stop-color="var(--accent)" stop-opacity="0.85" />
+          <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.55" />
+        </linearGradient>
+      </defs>
+
+      <!-- Subtle static comparison tracks -->
+      <path class="route-base" d="M 100 60 C 122 60, 134 60, 156 60" />
+      <path class="route-base" d="M 250 52 C 276 52, 286 25, 312 25" />
+      <path class="route-base" d="M 250 60 C 280 60, 284 62, 312 62" />
+      <path class="route-base" d="M 250 68 C 276 68, 286 99, 312 99" />
+
+      <!-- Animated express flow beams -->
+      <path class="route-flow route-flow-trunk" d="M 100 60 C 122 60, 134 60, 156 60" />
+      <path class="route-flow route-flow-b1" d="M 250 52 C 276 52, 286 25, 312 25" />
+      <path class="route-flow route-flow-b2" d="M 250 60 C 280 60, 284 62, 312 62" />
+      <path class="route-flow route-flow-b3" d="M 250 68 C 276 68, 286 99, 312 99" />
+
+      <!-- Public transit comparison bypass -->
+      <path class="route-public-base" d="M 54 88 C 54 134, 156 138, 312 134" />
+      <text class="route-public-caption" x="184" y="124" text-anchor="middle">
+        对比：普通公网跨境易受晚高峰 QoS 影响
+      </text>
+
+      <!-- Animated data packets along IEPL express lanes -->
+      <circle class="route-packet pkt-trunk" r="3.6" cx="0" cy="0" />
+      <circle class="route-packet pkt-b1" r="3.4" cx="0" cy="0" />
+      <circle class="route-packet pkt-b2" r="3.4" cx="0" cy="0" />
+      <circle class="route-packet pkt-b3" r="3.4" cx="0" cy="0" />
+      <circle class="route-packet-slow pkt-pub" r="2.8" cx="0" cy="0" />
+
+      <!-- Left Origin Node -->
+      <g>
+        <rect class="topo-node-box" x="8" y="34" width="92" height="52" rx="10" />
+        <text class="topo-node-title" x="54" y="54" text-anchor="middle" dominant-baseline="central">
+          本地设备分流
+        </text>
+        <text class="topo-node-sub" x="54" y="72" text-anchor="middle" dominant-baseline="central">
+          电信 · 联通 · 移动
+        </text>
+        <circle class="topo-port-ping" cx="100" cy="60" r="6" />
+        <circle class="topo-port-core" cx="100" cy="60" r="3.2" />
+      </g>
+
+      <!-- Center IEPL/IPLC Core Relay Node -->
+      <g>
+        <rect class="topo-relay-box" x="156" y="33" width="94" height="54" rx="11" />
+        <rect class="topo-relay-bar" x="168" y="33" width="70" height="3" rx="1.5" />
+        <text class="topo-relay-title" x="203" y="53" text-anchor="middle" dominant-baseline="central">
+          IEPL / IPLC
+        </text>
+        <text class="topo-relay-sub" x="203" y="71" text-anchor="middle" dominant-baseline="central">
+          内网专线 · 1.0 倍率
+        </text>
+      </g>
+
+      <!-- Right Destination Nodes -->
+      <g>
+        <rect class="topo-dest-box" x="312" y="10" width="120" height="30" rx="8" />
+        <text class="topo-dest-text" x="372" y="25" text-anchor="middle" dominant-baseline="central">
+          港 / 日 / 新 · 低延迟
+        </text>
+        <circle class="topo-dest-dot" cx="312" cy="25" r="2.6" />
+      </g>
+      <g>
+        <rect class="topo-dest-box" x="312" y="47" width="120" height="30" rx="8" />
+        <text class="topo-dest-text" x="372" y="62" text-anchor="middle" dominant-baseline="central">
+          AI 原生 IP · GPT
+        </text>
+        <circle class="topo-dest-dot" cx="312" cy="62" r="2.6" />
+      </g>
+      <g>
+        <rect class="topo-dest-box" x="312" y="84" width="120" height="30" rx="8" />
+        <text class="topo-dest-text" x="372" y="99" text-anchor="middle" dominant-baseline="central">
+          4K / 8K 流媒体全解
+        </text>
+        <circle class="topo-dest-dot" cx="312" cy="99" r="2.6" />
+      </g>
+      <g>
+        <rect class="topo-public-box" x="312" y="121" width="120" height="26" rx="7" />
+        <text class="topo-public-text" x="372" y="134" text-anchor="middle" dominant-baseline="central">
+          公网中转 · 高峰易堵
+        </text>
+      </g>
+    </svg>
+  </div>
+
+  <dl class="hero-summary-metrics">
+    <div class="hero-metric-cell">
+      <dt>榜单收录规模</dt>
+      <dd>
+        <strong>{totalAirports} 家品牌</strong>
+        <span>{testedCount} 家实测 · {listedCount} 家收录 · {warningCount} 家预警</span>
+      </dd>
+    </div>
+    <div class="hero-metric-cell">
+      <dt>站内深度评测</dt>
+      <dd>
+        <strong>{totalPosts} 篇实测指南</strong>
+        <span>39 家独立长评 + 选型/倍率避坑</span>
+      </dd>
+    </div>
+    <div class="hero-metric-cell">
+      <dt>2026 综合榜首</dt>
+      <dd>
+        <strong>{topAirportName} ({topAirportScore}分)</strong>
+        <span>{topAirportPrice}起{topAirportCode ? ` · 码 ${topAirportCode} 8 折` : ''}</span>
+      </dd>
+    </div>
+    <div class="hero-metric-cell">
+      <dt>核心选型准绳</dt>
+      <dd>
+        <strong>1.0 倍率 + 先月付</strong>
+        <span>严审隐性倍率 · 预警奈云 / 隐云</span>
+      </dd>
+    </div>
+  </dl>
+
+  <div class="hero-summary-foot">
+    <a href="/rankings/">完整天梯榜 →</a>
+    <a href="/posts/jilianyun-review-2026/">榜首实测 →</a>
+    <a href="/posts/ai-online-2026/">AI 原生 IP →</a>
+    <a href="/methodology/">评测方法 →</a>
+  </div>
+</aside>

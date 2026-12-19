@@ -17,7 +17,7 @@ const jsonLd = [
   },
   buildBreadcrumbSchema([
     { name: '首页', url: '/' },
-    { name: '评测方法论', url: '/methodology/' },
+    { name: '评测方法论与排序规则', url: '/methodology/' },
   ]),
 ];
 ---
@@ -25,14 +25,17 @@ const jsonLd = [
 <BaseLayout title={pageTitle} description={pageDesc} jsonLd={jsonLd}>
   <section class="blog-hero" style="padding-block: 36px 28px;">
     <div class="container">
-      <div class="breadcrumbs">
+      <nav class="breadcrumbs" aria-label="面包屑导航">
         <a href="/">首页</a>
-        <span>/</span>
-        <span style="color: var(--text);">评测方法论与排序规则</span>
-      </div>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" style="color: var(--text);">评测方法论与排序规则</span>
+      </nav>
       <span class="badge badge-blue" style="margin-bottom: 10px;">评测口径 · 公开可复核</span>
       <h1 style="font-size: clamp(1.5rem, 3.1vw, 2.15rem); font-weight: 900; margin-bottom: 8px;">2026 机场与梯子评测方法论与五维评分规则</h1>
       <p style="color: var(--muted); max-inline-size: 66ch;">拒绝凌晨“刷榜跑分图”。所有评分围绕晚高峰真实可用性、1.0 倍率透明计费与原生 IP 质量展开。</p>
+      <div class="aeo-quick-answer info-box" style="margin-top: 16px; margin-bottom: 0; max-inline-size: 76ch;" role="note" aria-label="评分公式速览">
+        <strong>五维评分核心口径：</strong>在每日 <strong>20:00–23:00</strong> 电信/联通/移动晚高峰下，按「晚高峰吞吐抖动 <strong>35%</strong> + 30 天连续可用率 <strong>30%</strong> + 价格倍率透明度 <strong>20%</strong> + AI/流媒体解锁与售后 <strong>15%</strong>」量化评分，实测区与资料区严格分栏展示。
+      </div>
     </div>
   </section>
 

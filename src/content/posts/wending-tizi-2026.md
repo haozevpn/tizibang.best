@@ -92,7 +92,7 @@ SSH、Git 长连接和实时 WebSocket 最怕中间网关静默断流。运营�
 
 <div class="info-box">
 
-**跑路避坑警告：**切勿贪图超低价充值风险机场。经核实，**奈云已于 2026 年 6 月跑路**，其同主体关联的**隐云处于高危预警状态**，请务必避开切勿充值！遭遇机场失联时的止损方法见[机场跑路应急处理指南](/posts/jichang-paolu-zenmeban/)。
+<strong>跑路避坑警告：</strong>切勿贪图超低价充值风险机场。经核实，<strong>奈云已于 2026 年 6 月跑路</strong>，其同主体关联的<strong>隐云处于高危预警状态</strong>，请务必避开切勿充值！遭遇机场失联时的止损方法见<a href="/posts/jichang-paolu-zenmeban/">机场跑路应急处理指南</a>。
 
 </div>
 
@@ -134,7 +134,7 @@ proxy-groups:
 ### 2. 终端 SSH 防踢与系统电源防冻结清单
 
 - **SSH 客户端配置**（写入 `~/.ssh/config`）：添加 `ServerAliveInterval 30`、`ServerAliveCountMax 3` 与 `TCPKeepAlive yes`，允许最长 90 秒瞬断无缝恢复。
-- **Windows / macOS**：Windows 需在“设备管理器 -> 网卡属性 -> 电源管理”取消勾选**“允许计算机关闭此设备以节约电源”**并开启 TUN 模式；macOS 唤醒若遇断流，在内核设置开启网络变动自动重置接口连接。
+- **Windows / macOS**：Windows 需在“设备管理器 -> 网卡属性 -> 电源管理”取消勾选<strong>“允许计算机关闭此设备以节约电源”</strong>并开启 TUN 模式；macOS 唤醒若遇断流，在内核设置开启网络变动自动重置接口连接。
 - **Android / iOS**：Android 务必将代理 App 电池策略设为“无限制”并锁定后台；iOS 开启客户端“按需连接（On Demand）”，切换 Wi-Fi 与蜂窝时自动重建隧道。
 
 ## 3 分钟掉线排障对照表

@@ -2,6 +2,7 @@
 title: "v2rayN机场推荐 | Windows用户必看的v2rayN机场"
 seoTitle: "v2rayN机场推荐 | Windows用户必看的v2rayN机场 - 2026安装与核心切换"
 description: "2026年Windows用户v2rayN机场推荐与实操指南。深度评测极连云、大佬云、光年梯等8家支持SS/Trojan/VLESS/Hysteria2的高稳专线机场，详解Xray与sing-box双核心切换、SHA256校验、Base64订阅导入、真连接测速与Tun模式避坑配置。"
+quickAnswer: "Windows 端 v2rayN 同时支持 Xray 与 sing-box 双核心，适合偏好极简开源界面与协议全兼容的开发者；导入极连云、大佬云、光年梯订阅后建议启用「绕过大陆」路由规则。"
 keywords: "v2rayN机场推荐,Windows翻墙客户端,v2rayN教程,Xray核心"
 priority: "P1"
 category: "clients-guides"

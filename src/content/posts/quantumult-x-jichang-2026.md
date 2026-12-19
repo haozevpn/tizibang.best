@@ -2,6 +2,7 @@
 title: "Quantumult X机场推荐 | 圈X最稳定的机场"
 seoTitle: "Quantumult X机场推荐 | 圈X最稳定的机场 - 2026 iOS高阶分流与去广告"
 description: "2026年Quantumult X机场推荐深度测评！针对iOS圈X用户的协议支持边界（SS/Trojan优先，避开纯VLESS/Hysteria2不兼容坑），实测极连云、光年梯、大佬云、瞬云等高稳IPLC专线表现，并附资源解析器、分流Strategy与Rewrite去广告完整配置指南。"
+quickAnswer: "Quantumult X 对 Shadowsocks 与 Trojan 协议支持最稳健，但对部分 VLESS Reality 与 Hysteria2 适配受限；圈X 用户购买前应确认机场原生支持 SS/Trojan，如极连云、光年梯或大佬云。"
 keywords: "Quantumult X机场推荐,圈X机场推荐,QX订阅,iOS高阶分流"
 priority: "P1"
 category: "clients-guides"

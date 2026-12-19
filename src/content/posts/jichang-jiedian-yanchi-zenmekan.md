@@ -2,6 +2,7 @@
 title: "机场节点延迟怎么看"
 seoTitle: "机场节点延迟怎么看 - 2026 TCPing/URL-Test真实延迟测试与误区解析"
 description: "机场节点延迟怎么看？本文从底层协议深度拆解ICMP Ping、TCPing与Clash URL-Test(HTTP 204)测速原理差异，揭秘为何100ms节点有时比30ms更快，附2026全球各地区正常RTT延迟基准区间、实测机场延迟数据及Mihomo排查实操指南。"
+quickAnswer: "Clash 列表数字常仅反映 TCP 握手或 HTTP 204 测速超时，受物理距离限制，香港 25–55ms、日新 55–95ms、美西 135–180ms 属正常；若遇“15ms 新加坡”多为本地回环假延迟。"
 keywords: "机场节点延迟怎么看,URL-Test延迟,TCPing测速,真实延迟"
 priority: "P2"
 category: "clients-guides"

@@ -2,6 +2,7 @@
 title: "机场订阅链接怎么导入Shadowrocket"
 seoTitle: "机场订阅链接怎么导入Shadowrocket - 2026 iPhone小火箭详细导入步骤"
 description: "2026最新iOS代理教程，手把手详解机场订阅链接怎么导入Shadowrocket：涵盖Subscribe添加、扫码导入、VPN权限弹窗允许、后台自动更新开关与分流规则切换，并附实测小火箭订阅导入最兼容的IEPL/IPLC专线机场对比清单与常见403/超时报错排查。"
+quickAnswer: "iPhone/iPad 导入小火箭共 3 步：复制订阅 URL → 打开 Shadowrocket 点右上角「+」类型选 Subscribe 粘贴保存 → 首次开启允许添加 VPN 配置，并切换全局路由为「配置（Config）」。"
 keywords: "机场订阅链接怎么导入Shadowrocket,小火箭订阅导入,iOS代理教程"
 priority: "P2"
 category: "clients-guides"

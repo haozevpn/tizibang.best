@@ -2,6 +2,7 @@
 title: "机场订阅链接怎么导入Clash"
 seoTitle: "机场订阅链接怎么导入Clash - 2026 Clash Verge/Mihomo图文实操与排错"
 description: "2026最新Clash订阅导入教程，详述Windows/macOS端Clash Verge Rev与Android端Clash Meta导入机场订阅全流程。深度解析一键导入机制、Rule规则模式与curl连通性验证，提供YAML报错排查对照表，并附高适配Clash专线机场实测榜单与避坑指南。"
+quickAnswer: "在 Clash Verge Rev 中点击左侧「订阅」→ 粘贴 URL →「导入」并开启「规则（Rule）」模式与系统代理即可完成；如遇无法拉取先临时关闭旧代理再重试。"
 keywords: "机场订阅链接怎么导入Clash,Clash订阅导入教程,Clash Verge配置"
 priority: "P2"
 category: "clients-guides"

@@ -64,9 +64,14 @@ export function isAffiliateUrl(rawHref: string | null | undefined): boolean {
   }
 }
 
-/** 对容器内动态生成的商业推广链接强制补充规范属性，绝不修改 href 或非商业链接 */
+/** 对容器或单个元素内动态生成的商业推广链接强制补充规范属性，绝不修改 href 或非商业链接 */
 export function enforceAffiliateAttributes(root: ParentNode = document): void {
-  const anchors = root.querySelectorAll('a[href]');
+  const anchors: Element[] = [];
+  if (root instanceof Element && root.matches('a[href]')) {
+    anchors.push(root);
+  }
+  anchors.push(...root.querySelectorAll('a[href]'));
+
   for (const anchor of anchors) {
     const href = anchor.getAttribute('href');
     if (!isAffiliateUrl(href)) continue;

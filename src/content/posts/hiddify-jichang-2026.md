@@ -2,6 +2,7 @@
 title: "Hiddify机场推荐 | Hiddify支持的机场有哪些"
 seoTitle: "Hiddify机场推荐 | Hiddify支持的机场有哪些 - 2026跨平台开源客户端指南"
 description: "2026年Hiddify（Hiddify Next）开源跨平台客户端深度评测与机场推荐指南。基于sing-box内核实测极连云、大佬云、瞬云、神行加速等主流机场的订阅兼容性、晚高峰延迟与AI流媒体解锁表现，附带订阅自动识别、地区分流及多端同步配置诀窍，助你避坑选出稳定高速代理方案。"
+quickAnswer: "Hiddify 基于开源 sing-box 内核且原生支持简体中文与全平台，极连云、大佬云、瞬云与神行加速等通用订阅均可直接导入；使用前建议将区域设为中国并开启分流规则。"
 keywords: "Hiddify机场推荐,Hiddify Next,开源翻墙客户端,跨平台代理"
 priority: "P1"
 category: "clients-guides"

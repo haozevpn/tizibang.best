@@ -2,6 +2,7 @@
 title: "Clash订阅机场推荐 | 如何导入Clash订阅链接"
 seoTitle: "Clash订阅机场推荐 | 如何导入Clash订阅链接 - 2026格式转换与排错"
 description: "2026年Clash订阅机场推荐与实操指南：深度解析Clash YAML订阅结构（proxies、proxy-groups、rules）、桌面与移动端导入教程、导入订阅失败5大排错方案、订阅转换安全红线，并附极连云等Top8专线机场实测对比。"
+quickAnswer: "Clash 订阅链接包含节点（proxies）、策略组（proxy-groups）与分流规则（rules）三部分；在 Clash Verge Rev 粘贴 URL 导入后默认选「规则（Rule）」模式，切勿使用来源不明的在线订阅转换。"
 keywords: "Clash订阅机场推荐,Clash订阅链接,导入订阅失败,订阅转换"
 priority: "P1"
 category: "clients-guides"

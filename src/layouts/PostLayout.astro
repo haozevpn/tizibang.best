@@ -17,9 +17,10 @@ interface Props {
   prevPost?: CollectionEntry<'posts'> | null;
   nextPost?: CollectionEntry<'posts'> | null;
   relatedPosts?: CollectionEntry<'posts'>[];
+  activeTags?: Set<string>;
 }
 
-const { post, headings, prevPost, nextPost, relatedPosts = [] } = Astro.props;
+const { post, headings, prevPost, nextPost, relatedPosts = [], activeTags } = Astro.props;
 const {
   title,
   seoTitle,
@@ -49,6 +50,9 @@ const pageTitle = seoTitle
   : `${title} | ${SITE.name}`;
 
 const extractedFaqs = extractFaqsFromMarkdown(post.body);
+const speakableSelectors = quickAnswer
+  ? ['.article-title', '.aeo-quick-answer', '.article-prose > p:first-of-type']
+  : ['.article-title', '.article-prose > p:first-of-type'];
 
 const articleSchema = {
   '@type': 'Article',
@@ -73,11 +77,7 @@ const articleSchema = {
     '@type': 'WebPage',
     '@id': postUrl,
   },
-  speakable: buildSpeakableSchema([
-    '.article-title',
-    '.aeo-quick-answer',
-    '.article-prose > p:first-of-type',
-  ]),
+  speakable: buildSpeakableSchema(speakableSelectors),
 };
 
 const breadcrumbSchema = buildBreadcrumbSchema([
@@ -87,7 +87,7 @@ const breadcrumbSchema = buildBreadcrumbSchema([
 ]);
 
 const jsonLdList: Record<string, unknown>[] = [articleSchema, breadcrumbSchema];
-if (extractedFaqs.length > 0) {
+if (extractedFaqs.length >= 2) {
   jsonLdList.push(buildFaqSchema(extractedFaqs));
 }
 ---
@@ -145,9 +145,13 @@ if (extractedFaqs.length > 0) {
           {tags.length > 0 && (
             <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border);">
               <span style="font-size: 0.82rem; color: var(--muted); align-self: center;">标签：</span>
-              {tags.map((tag) => (
-                <a href={`/tags/${encodeURIComponent(tag)}/`} class="tag-chip">#{tag}</a>
-              ))}
+              {tags.map((tag) =>
+                !activeTags || activeTags.has(tag) ? (
+                  <a href={`/tags/${encodeURIComponent(tag)}/`} class="tag-chip">#{tag}</a>
+                ) : (
+                  <span class="tag-chip">#{tag}</span>
+                )
+              )}
             </div>
           )}
 

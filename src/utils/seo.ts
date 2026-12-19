@@ -1,5 +1,38 @@
-import { SITE } from '../data/site';
+import { SITE, TAG_MIN_POSTS } from '../data/site';
 import type { Airport } from '../data/airports';
+
+export interface PostDateTagLike {
+  data: {
+    pubDate: Date;
+    updatedDate?: Date;
+    tags: string[];
+  };
+}
+
+/** 仅对达到专题门槛（>=3 篇）的标签生成实体页面与内链，避免批量低价值薄标签页浪费抓取预算 */
+export function getActiveTagSet(posts: PostDateTagLike[], minPosts = TAG_MIN_POSTS): Set<string> {
+  const counts = new Map<string, number>();
+  for (const post of posts) {
+    for (const t of post.data.tags) {
+      counts.set(t, (counts.get(t) ?? 0) + 1);
+    }
+  }
+  const active = new Set<string>();
+  for (const [tag, count] of counts.entries()) {
+    if (count >= minPosts) active.add(tag);
+  }
+  return active;
+}
+
+/** 计算文章集合中的真实最新更新日期（YYYY-MM-DD） */
+export function getLatestPostDate(posts: PostDateTagLike[], fallback = SITE.updatedAt): string {
+  let latestMs = 0;
+  for (const post of posts) {
+    const ms = (post.data.updatedDate ?? post.data.pubDate).getTime();
+    if (ms > latestMs) latestMs = ms;
+  }
+  return latestMs > 0 ? new Date(latestMs).toISOString().slice(0, 10) : fallback;
+}
 
 export interface BreadcrumbItem {
   name: string;
