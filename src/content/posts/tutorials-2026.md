@@ -1,14 +1,15 @@
 ---
 title: "机场新手完全入门指南 | 从小白到高手"
-seoTitle: "机场新手完全入门指南 | 从小白到高手 - 2026五步上手与进阶调优"
-description: "2026机场新手完全入门指南：解答新手怎么选择机场与机场适合新手使用吗，手把手演示月付选型避坑、客户端下载与订阅导入、Clash分流规则配置、TUN模式虚拟网卡调优及旁路由OpenClash部署，附高分专线机场实测对比与常见问题排查，五分钟零基础跑通全平台科学上网。"
-keywords: "新手怎么选择机场,机场适合新手使用吗,机场使用教程,分流规则,TUN模式"
+seoTitle: "机场怎么用？2026机场新手完全入门指南：选机场/导入订阅/Clash教程 - 梯子榜"
+description: "2026年12月机场新手完全入门指南：手把手演示月付选型避坑、客户端下载与订阅导入、Clash规则分流、TUN虚拟网卡与OpenClash旁路由部署，5分钟零基础跑通全平台科学上网。"
+quickAnswer: "新手使用机场只需 5 步：1) 选有口碑的支持月付专线机场（免折腾选快狸，高性价比选极连云）；2) 先买单月套餐试水；3) 按系统安装 Clash Verge Rev（电脑）或 Shadowrocket（iOS）；4) 复制订阅链接一键导入并更新；5) 开启 Rule 规则分流与系统代理/TUN 模式即可上网。"
+keywords: "新手怎么选择机场,机场怎么用,机场使用教程,分流规则,TUN模式"
 priority: "P1"
 category: "clients-guides"
 badgeLabel: "P1 内容枢纽"
 tags: ["新手入门", "机场教程", "分流规则", "TUN模式", "路由器"]
 pubDate: 2026-12-12
-updatedDate: 2026-12-17
+updatedDate: 2026-12-19
 author: "老王测评"
 featured: false
 readingTime: "阅读约9分钟"

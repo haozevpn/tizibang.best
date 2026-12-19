@@ -8,6 +8,7 @@ const posts = defineCollection({
     title: z.string(),
     seoTitle: z.string().optional(),
     description: z.string(),
+    quickAnswer: z.string().optional(),
     keywords: z.string().optional(),
     priority: z.enum(['P0', 'P1', 'P2']).default('P1'),
     category: z.enum([

@@ -1,10 +1,45 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import fsSync from 'node:fs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LEGACY_REDIRECTS } from './src/data/site.ts';
 import { AFFILIATE_REL, AFFILIATE_TARGET, isAffiliateUrl } from './src/utils/affiliate.ts';
+
+function buildPostMetaForSitemap() {
+  const postsDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'src/content/posts');
+  const postLastmodMap = new Map();
+  const tagCounts = new Map();
+
+  for (const filename of fsSync.readdirSync(postsDir)) {
+    if (!filename.endsWith('.md') && !filename.endsWith('.mdx')) continue;
+    const slug = filename.replace(/\.(md|mdx)$/, '');
+    const raw = fsSync.readFileSync(path.join(postsDir, filename), 'utf-8');
+    const fmMatch = raw.match(/^---\s*\n([\s\S]*?)\n---/);
+    if (!fmMatch) continue;
+    const fm = fmMatch[1];
+
+    const updMatch = fm.match(/^updatedDate:\s*["']?(\d{4}-\d{2}-\d{2})["']?/m);
+    const pubMatch = fm.match(/^pubDate:\s*["']?(\d{4}-\d{2}-\d{2})["']?/m);
+    const dateStr = updMatch?.[1] ?? pubMatch?.[1];
+    if (dateStr) {
+      postLastmodMap.set(`/posts/${slug}/`, new Date(dateStr));
+    }
+
+    const tagsMatch = fm.match(/^tags:\s*\[(.*?)\]/m);
+    if (tagsMatch) {
+      for (const m of tagsMatch[1].matchAll(/["']([^"']+)["']/g)) {
+        const tag = m[1];
+        tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
+      }
+    }
+  }
+
+  return { postLastmodMap, tagCounts };
+}
+
+const { postLastmodMap, tagCounts } = buildPostMetaForSitemap();
 
 async function collectHtmlFiles(dirPath) {
   const entries = await fs.readdir(dirPath, { withFileTypes: true });
@@ -116,6 +151,30 @@ function legacyRedirectsAndAffiliateGuardIntegration() {
   };
 }
 
+const P0_POST_PATHS = new Set([
+  '/posts/jichang-tuijian-2026/',
+  '/posts/tizi-tuijian-2026/',
+  '/posts/jichang-tianti-bang-2026/',
+  '/posts/wending-jichang-2026/',
+  '/posts/pianyi-jichang-2026/',
+  '/posts/cheap-airport-2026/',
+  '/posts/zhuanxian-jichang-2026/',
+]);
+
+const HIGH_VALUE_PATHS = new Set([
+  '/coupons/',
+  '/tools/',
+  '/faq/',
+  '/posts/jilianyun-review-2026/',
+  '/posts/youzhi-jichang-paihang-2026/',
+  '/posts/ai-online-2026/',
+  '/posts/tutorials-2026/',
+  '/posts/clients-guide-2026/',
+  '/posts/jichang-shi-shenme/',
+]);
+
+const TRUST_PATHS = new Set(['/about/', '/methodology/', '/privacy/']);
+
 export default defineConfig({
   site: 'https://tizibang.best',
   trailingSlash: 'always',
@@ -124,7 +183,41 @@ export default defineConfig({
     sitemap({
       changefreq: 'weekly',
       priority: 0.7,
-      lastmod: new Date('2026-12-17'),
+      filter(page) {
+        const pathname = new URL(page).pathname;
+        if (pathname === '/404/') return false;
+        if (pathname.startsWith('/tags/') && pathname !== '/tags/') {
+          const encodedTag = pathname.slice('/tags/'.length).replace(/\/$/, '');
+          const tag = decodeURIComponent(encodedTag);
+          return (tagCounts.get(tag) ?? 0) >= 3;
+        }
+        return true;
+      },
+      serialize(item) {
+        const pathname = new URL(item.url).pathname;
+        const postLastmod = postLastmodMap.get(pathname);
+        const authenticLastmod = postLastmod ?? new Date('2026-12-19');
+
+        if (pathname === '/') {
+          return { ...item, priority: 1.0, changefreq: 'daily', lastmod: new Date('2026-12-19') };
+        }
+        if (pathname === '/rankings/') {
+          return { ...item, priority: 0.95, changefreq: 'daily', lastmod: new Date('2026-12-19') };
+        }
+        if (P0_POST_PATHS.has(pathname)) {
+          return { ...item, priority: 0.9, changefreq: 'weekly', lastmod: authenticLastmod };
+        }
+        if (HIGH_VALUE_PATHS.has(pathname) || pathname.startsWith('/categories/')) {
+          return { ...item, priority: 0.85, changefreq: 'weekly', lastmod: authenticLastmod };
+        }
+        if (TRUST_PATHS.has(pathname)) {
+          return { ...item, priority: 0.7, changefreq: 'monthly', lastmod: new Date('2026-12-19') };
+        }
+        if (pathname.startsWith('/tags/')) {
+          return { ...item, priority: 0.6, changefreq: 'monthly', lastmod: new Date('2026-12-19') };
+        }
+        return { ...item, priority: 0.75, changefreq: 'weekly', lastmod: authenticLastmod };
+      },
     }),
     legacyRedirectsAndAffiliateGuardIntegration(),
   ],

@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+import { buildBreadcrumbSchema } from '../utils/seo';
+
+const pageTitle = `2026 评测方法论与五维评分规则｜晚高峰实测口径 - ${SITE.name}`;
+const pageDesc = `公开梯子榜 (${SITE.domain}) 2026 年机场与梯子评测方法论：电信/联通/移动三网晚高峰拨测口径、五维加权评分公式、倍率核查及跑路预警判定标准。`;
+
+const jsonLd = [
+  {
+    '@type': 'WebPage',
+    name: pageTitle,
+    description: pageDesc,
+    url: `${SITE.url}/methodology/`,
+    inLanguage: 'zh-CN',
+    dateModified: SITE.updatedAt,
+  },
+  buildBreadcrumbSchema([
+    { name: '首页', url: '/' },
+    { name: '评测方法论', url: '/methodology/' },
+  ]),
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={jsonLd}>
+  <section class="blog-hero" style="padding-block: 36px 28px;">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">首页</a>
+        <span>/</span>
+        <span style="color: var(--text);">评测方法论与排序规则</span>
+      </div>
+      <span class="badge badge-blue" style="margin-bottom: 10px;">评测口径 · 公开可复核</span>
+      <h1 style="font-size: clamp(1.5rem, 3.1vw, 2.15rem); font-weight: 900; margin-bottom: 8px;">2026 机场与梯子评测方法论与五维评分规则</h1>
+      <p style="color: var(--muted); max-inline-size: 66ch;">拒绝凌晨“刷榜跑分图”。所有评分围绕晚高峰真实可用性、1.0 倍率透明计费与原生 IP 质量展开。</p>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="container" style="max-inline-size: 820px;">
+      <div class="article-prose" style="max-inline-size: 100%;">
+        <h2>一、三网晚高峰测试环境与采样口径</h2>
+        <p>
+          国内代理体验在白天非高峰与晚间高峰差异巨大。为避免单一宽带或时段造成偏差，梯子榜采用以下基准环境采样：
+        </p>
+        <ul>
+          <li><strong>测试时间窗口：</strong>聚焦每日 <strong>20:00 – 23:00</strong> 跨境出口拥塞高峰期，记录工作日晚间连续波动情况；</li>
+          <li><strong>运营商网络覆盖：</strong>覆盖中国电信（含 163/CN2 常规家庭宽带）、中国联通及中国移动三网环境；</li>
+          <li><strong>测试协议与工具：</strong>在 Clash Verge Rev（Mihomo 内核）、Shadowrocket 与 sing-box 下进行 TCPing 往返延迟、单线程 4K 视频起播缓冲、多线程下载速率与 <code>scamalytics</code> / ChatGPT / Netflix 原生解锁校验（详见<a href="/tools/">站内测速与检测工具箱</a>）。</li>
+        </ul>
+
+        <h2>二、五维量化评分权重（满分 10.0 分）</h2>
+        <div class="table-wrapper" tabindex="0" role="region" aria-label="五维评分权重表">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>考核维度</th>
+                <th>权重占比</th>
+                <th>核心考察指标</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>晚高峰实际吞吐与抖动</strong></td>
+                <td><strong>35%</strong></td>
+                <td>20:30–22:30 港/日/新主力节点单线程与多线程速率达成率、4K 播放是否缓冲、延迟抖动幅度</td>
+              </tr>
+              <tr>
+                <td><strong>连续周期可用率</strong></td>
+                <td><strong>30%</strong></td>
+                <td>30 天内日常在线率、敏感期抗封锁表现、单入口故障自动切换与运维修复时长</td>
+              </tr>
+              <tr>
+                <td><strong>价格与倍率透明度</strong></td>
+                <td><strong>20%</strong></td>
+                <td>是否执行全节点 1.0 倍率、实际每 GB 折后单价、是否限制设备数与支持真实月付试错</td>
+              </tr>
+              <tr>
+                <td><strong>AI/流媒体解锁与售后</strong></td>
+                <td><strong>15%</strong></td>
+                <td>ChatGPT、Claude、Gemini、Netflix 与 Disney+ 解锁率，客户端易用度及工单响应口碑</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>三、实测区、资料收录区与预警名单划分规则</h2>
+        <ul>
+          <li><strong>编辑实测区（Top 8）：</strong>均经实付购买并跑满订阅周期，附上独立优缺点分析与适用场景，适合作为主力梯子参考。</li>
+          <li><strong>资料收录区（#9 – #37）：</strong>基于公开套餐规格、技术文档与读者反馈建立档案，方便按价格、地区或协议检索。建议先买单月套餐自测本地网络匹配度。</li>
+          <li><strong>高危 / 跑路预警名单（#38 – #39）：</strong>一旦确认官网失联、节点全灭超 72 小时无公告或被溯源为同主体关联高危盘，即刻移出推荐并置顶标红预警。</li>
+        </ul>
+
+        <h2>四、商业披露与独立性原则</h2>
+        <p>
+          本站部分官网直达链接带有合作推广参数（页面中已统一标记 <code>sponsored</code>）。商业合作可能影响部分推荐位的展示顺序，但不会改变实测延迟数据、倍率揭露以及高危预警判断。购买前请结合个人所在地区运营商与预算，遵循“先月付、后长付”原则自行验证。
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

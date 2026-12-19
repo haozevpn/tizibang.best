@@ -4,6 +4,12 @@ import type { MarkdownHeading } from 'astro';
 import BaseLayout from './BaseLayout.astro';
 import AffiliateLink from '../components/AffiliateLink.astro';
 import { CATEGORIES, SITE } from '../data/site';
+import {
+  buildBreadcrumbSchema,
+  buildFaqSchema,
+  buildSpeakableSchema,
+  extractFaqsFromMarkdown,
+} from '../utils/seo';
 
 interface Props {
   post: CollectionEntry<'posts'>;
@@ -14,40 +20,89 @@ interface Props {
 }
 
 const { post, headings, prevPost, nextPost, relatedPosts = [] } = Astro.props;
-const { title, seoTitle, description, keywords, category, badgeLabel, tags, pubDate, updatedDate, author, readingTime, wordCount } = post.data;
+const {
+  title,
+  seoTitle,
+  description,
+  quickAnswer,
+  keywords,
+  category,
+  badgeLabel,
+  tags,
+  pubDate,
+  updatedDate,
+  author,
+  readingTime,
+  wordCount,
+} = post.data;
+
 const catMeta = CATEGORIES[category];
 const pubStr = pubDate.toISOString().slice(0, 10);
 const updStr = (updatedDate ?? pubDate).toISOString().slice(0, 10);
+const postUrl = `${SITE.url}/posts/${post.id}/`;
 const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
-const jsonLd = {
-  '@context': 'https://schema.org',
+const pageTitle = seoTitle
+  ? seoTitle.includes(SITE.name)
+    ? seoTitle
+    : `${seoTitle} - ${SITE.name}`
+  : `${title} | ${SITE.name}`;
+
+const extractedFaqs = extractFaqsFromMarkdown(post.body);
+
+const articleSchema = {
   '@type': 'Article',
+  '@id': `${postUrl}#article`,
   headline: title,
+  alternativeHeadline: pageTitle,
   description,
+  keywords: keywords ?? tags.join(','),
+  articleSection: catMeta?.name ?? category,
+  inLanguage: 'zh-CN',
   datePublished: pubStr,
   dateModified: updStr,
+  image: `${SITE.url}${SITE.ogImage}`,
   author: {
     '@type': 'Person',
     name: author,
   },
   publisher: {
-    '@type': 'Organization',
-    name: SITE.name,
+    '@id': `${SITE.url}/#organization`,
   },
   mainEntityOfPage: {
     '@type': 'WebPage',
-    '@id': `${SITE.url}/posts/${post.id}/`,
+    '@id': postUrl,
   },
+  speakable: buildSpeakableSchema([
+    '.article-title',
+    '.aeo-quick-answer',
+    '.article-prose > p:first-of-type',
+  ]),
 };
+
+const breadcrumbSchema = buildBreadcrumbSchema([
+  { name: '首页', url: '/' },
+  { name: catMeta?.name ?? category, url: `/categories/${category}/` },
+  { name: title, url: `/posts/${post.id}/` },
+]);
+
+const jsonLdList: Record<string, unknown>[] = [articleSchema, breadcrumbSchema];
+if (extractedFaqs.length > 0) {
+  jsonLdList.push(buildFaqSchema(extractedFaqs));
+}
 ---
 
 <BaseLayout
-  title={seoTitle ?? `${title} | ${SITE.name}`}
+  title={pageTitle}
   description={description}
-  keywords={keywords}
+  keywords={keywords ?? tags.join(',')}
   ogType="article"
-  jsonLd={jsonLd}
+  publishedTime={pubStr}
+  modifiedTime={updStr}
+  articleSection={catMeta?.name}
+  articleTags={tags}
+  author={author}
+  jsonLd={jsonLdList}
 >
   <div class="container">
     <div class="article-layout">
@@ -71,11 +126,17 @@ const jsonLd = {
             <div class="article-meta">
               <span>作者：{author}</span>
               <span>发布：<time datetime={pubStr}>{pubStr}</time></span>
-              {updStr !== pubStr && <span>更新：<time datetime={updStr}>{updStr}</time></span>}
+              <span>核验更新：<time datetime={updStr}>{updStr}</time></span>
               {readingTime && <span>{readingTime}</span>}
               {wordCount && <span>{wordCount}</span>}
             </div>
           </header>
+
+          {quickAnswer && (
+            <div class="aeo-quick-answer info-box" role="note" aria-label="快速结论">
+              <strong>核心结论（{updStr} 核验）：</strong>{quickAnswer}
+            </div>
+          )}
 
           <div class="article-prose">
             <slot />

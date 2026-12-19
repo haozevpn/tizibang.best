@@ -14,6 +14,7 @@ const DEFAULT_ENDPOINT = 'https://api.indexnow.org/indexnow';
  * 支持:
  *   --dry-run            仅检查密钥与待提交 URL，不发送网络请求
  *   --posts-only         仅提交首页、核心频道页与文章页 (/posts/)
+ *   --since=YYYY-MM-DD   仅提交 sitemap 中 lastmod >= 指定日期的 URL（强烈建议日常更新使用，避免全量刷屏触发 Bing 降权）
  *   --verify-only        仅校验线上密钥验证文件是否已部署就绪
  *   --url=<URL>          追加单个指定 URL（可多次传入，优先于 sitemap）
  *   --endpoint=<URL>     自定义 IndexNow 提交端点（默认 https://api.indexnow.org/indexnow）
@@ -24,6 +25,7 @@ function parseArgs(argv) {
     dryRun: false,
     postsOnly: false,
     verifyOnly: false,
+    since: null,
     urls: [],
     endpoints: [DEFAULT_ENDPOINT],
   };
@@ -32,7 +34,10 @@ function parseArgs(argv) {
     if (arg === '--dry-run') opts.dryRun = true;
     else if (arg === '--posts-only') opts.postsOnly = true;
     else if (arg === '--verify-only') opts.verifyOnly = true;
-    else if (arg === '--all-engines') {
+    else if (arg.startsWith('--since=')) {
+      const val = arg.slice('--since='.length).trim();
+      if (/^\d{4}-\d{2}-\d{2}$/.test(val)) opts.since = val;
+    } else if (arg === '--all-engines') {
       opts.endpoints = [
         'https://api.indexnow.org/indexnow',
         'https://www.bing.com/indexnow',
@@ -78,7 +83,7 @@ async function loadSiteConfig() {
 }
 
 /** 从 dist/sitemap-*.xml 提取全站规范 URL 列表 */
-async function collectUrlsFromDist(siteUrl, postsOnly) {
+async function collectUrlsFromDist(siteUrl, postsOnly, sinceDate) {
   const distDir = path.join(ROOT_DIR, 'dist');
   const entries = await fs.readdir(distDir).catch(() => null);
   if (!entries) {
@@ -96,14 +101,20 @@ async function collectUrlsFromDist(siteUrl, postsOnly) {
   const collected = new Set();
   for (const filename of sitemapFiles) {
     const xml = await fs.readFile(path.join(distDir, filename), 'utf-8');
-    for (const match of xml.matchAll(/<loc>(.*?)<\/loc>/g)) {
-      const loc = match[1].trim();
+    for (const block of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
+      const loc = block[1].match(/<loc>(.*?)<\/loc>/)?.[1]?.trim();
+      if (!loc) continue;
       if (!loc.startsWith(`${siteUrl}/`) && loc !== siteUrl) continue;
+      const rel = loc.slice(siteUrl.length);
+      if (rel.startsWith('/tags/')) continue;
+      if (sinceDate) {
+        const lastmod = block[1].match(/<lastmod>(.*?)<\/lastmod>/)?.[1]?.trim()?.slice(0, 10);
+        if (!lastmod || lastmod < sinceDate) continue;
+      }
       if (postsOnly) {
-        const rel = loc.slice(siteUrl.length);
         const keep =
           rel === '/' ||
-          ['/rankings/', '/coupons/', '/tools/', '/faq/', '/archives/'].includes(rel) ||
+          ['/rankings/', '/coupons/', '/tools/', '/faq/', '/archives/', '/about/', '/methodology/', '/privacy/'].includes(rel) ||
           rel.startsWith('/posts/');
         if (!keep) continue;
       }
@@ -196,7 +207,7 @@ async function main() {
   const urls =
     opts.urls.length > 0
       ? [...new Set(opts.urls)]
-      : await collectUrlsFromDist(config.siteUrl, opts.postsOnly);
+      : await collectUrlsFromDist(config.siteUrl, opts.postsOnly, opts.since);
 
   if (urls.length === 0) {
     throw new Error('待提交 URL 列表为空');

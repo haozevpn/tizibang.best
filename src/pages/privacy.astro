@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+import { buildBreadcrumbSchema } from '../utils/seo';
+
+const pageTitle = `隐私政策与合规免责声明 - ${SITE.name}`;
+const pageDesc = `梯子榜 (${SITE.domain}) 隐私政策、无追踪本地存储说明、商业推广外链披露以及合法合规使用免责声明。`;
+
+const jsonLd = [
+  {
+    '@type': 'WebPage',
+    name: pageTitle,
+    description: pageDesc,
+    url: `${SITE.url}/privacy/`,
+    inLanguage: 'zh-CN',
+    dateModified: SITE.updatedAt,
+  },
+  buildBreadcrumbSchema([
+    { name: '首页', url: '/' },
+    { name: '隐私政策与免责声明', url: '/privacy/' },
+  ]),
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={jsonLd}>
+  <section class="blog-hero" style="padding-block: 36px 28px;">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="/">首页</a>
+        <span>/</span>
+        <span style="color: var(--text);">隐私政策与免责声明</span>
+      </div>
+      <span class="badge badge-orange" style="margin-bottom: 10px;">隐私透明 · 合规声明</span>
+      <h1 style="font-size: clamp(1.5rem, 3.1vw, 2.15rem); font-weight: 900; margin-bottom: 8px;">隐私政策与合规免责声明</h1>
+      <p style="color: var(--muted);">最近更新：<time datetime={SITE.updatedAt}>{SITE.updatedAt}</time></p>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="container" style="max-inline-size: 820px;">
+      <div class="article-prose" style="max-inline-size: 100%;">
+        <h2>一、数据收集与本地存储说明</h2>
+        <p>
+          <strong>梯子榜（{SITE.domain}）</strong> 为纯静态内容博客，不提供用户注册、评论系统或后台账户体系，也不会主动收集、存储或出售访问者的个人身份信息（PII）。
+        </p>
+        <ul>
+          <li><strong>本地存储（localStorage）：</strong>仅用于在您的浏览器本地保存浅色/深色主题偏好（键名 <code>color-scheme</code>），不会上传至任何服务器。</li>
+          <li><strong>站内搜索与筛选：</strong>首页与排行榜页的关键词过滤、分类切换均在本地浏览器完成，不向服务端上报检索记录。</li>
+          <li><strong>外部链接跳转：</strong>本站收录的第三方服务商网站或测速工具拥有独立的隐私政策，跳转后的数据处理适用对应第三方网站规则。</li>
+        </ul>
+
+        <h2>二、推广链接披露（Affiliate Disclosure）</h2>
+        <p>
+          {SITE.disclaimer} 本站所有跳转至第三方商业服务的推广链接均已附加 <code>rel="sponsored nofollow noopener noreferrer"</code> 属性，点击此类链接购买套餐可能会为本站带来一定比例的推荐佣金，但不会增加您的任何购买成本。
+        </p>
+
+        <h2>三、合规使用与免责条款</h2>
+        <ul>
+          <li>本站所整理的网络协议科普、客户端配置教程与线路测速记录，均仅面向跨境科研文献查阅、跨国技术协作、外贸办公及网络工程学习研究场景，请严格遵守所在地法律法规。</li>
+          <li>所有第三方服务商的套餐定价、流量规则、解锁状态与长期运营稳定性均可能随时变化，购买前请务必以各服务商官网实时说明为准，切忌盲目大额年付。</li>
+          <li>本站不对任何第三方服务商的服务中断、账号变更或商业纠纷承担连带责任。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -619,9 +619,9 @@ img {
   font-weight: 700;
 }
 .blog-hero h1 {
-  font-size: clamp(1.7rem, 3.6vw, 2.55rem);
+  font-size: clamp(1.55rem, 3.15vw, 2.3rem);
   font-weight: 900;
-  line-height: 1.24;
+  line-height: 1.28;
   letter-spacing: -0.025em;
   text-wrap: balance;
 }
@@ -1241,7 +1241,10 @@ img {
   width: 100%;
   border-collapse: separate;
   border-spacing: 0;
-  font-size: 0.88rem;
+  font-size: 0.85rem;
+}
+.article-prose table {
+  font-size: 0.82rem;
 }
 .article-prose thead,
 .data-table thead {
@@ -1253,17 +1256,27 @@ img {
 .article-prose th,
 .data-table th {
   text-align: left;
-  padding: 11px 14px;
+  padding: 10px 12px;
   font-weight: 750;
   color: var(--text);
   border-bottom: 2px solid var(--accent);
   white-space: nowrap;
 }
+.article-prose th {
+  padding: 9px 10px;
+}
 .article-prose td,
 .data-table td {
-  padding: 11px 14px;
+  padding: 10px 12px;
   border-bottom: 1px solid var(--border);
   color: color-mix(in srgb, var(--text) 88%, var(--muted));
+}
+.article-prose td {
+  padding: 9px 10px;
+}
+.article-prose td:last-child,
+.data-table td:last-child {
+  white-space: nowrap;
 }
 .article-prose tbody tr:last-child td,
 .data-table tbody tr:last-child td {
@@ -1508,3 +1521,159 @@ img {
     border: 2px solid ButtonText;
   }
 }
+
+/* ===== AEO & GEO Sections (Quick Answer, Scenario Matrix, Methodology) ===== */
+.section-block-tight {
+  padding-block: 24px;
+}
+
+.aeo-quick-answer {
+  line-height: 1.75;
+}
+.aeo-quick-answer p {
+  margin: 0;
+  color: var(--text);
+}
+.aeo-quick-answer p + p {
+  margin-top: 8px;
+}
+
+.aeo-answer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+@media (max-width: 860px) {
+  .aeo-answer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.aeo-summary-card {
+  padding: 20px 22px;
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.aeo-summary-card.is-secondary {
+  border-color: var(--border);
+}
+.aeo-card-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.aeo-summary-list {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.aeo-summary-list strong {
+  color: var(--text);
+}
+
+.scenario-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+@media (max-width: 960px) {
+  .scenario-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .scenario-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.scenario-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.scenario-card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  text-decoration: none;
+}
+.scenario-card-title {
+  font-size: 1rem;
+  font-weight: 850;
+  color: var(--text);
+}
+.scenario-card-desc {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.scenario-card-pick {
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.methodology-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+@media (max-width: 960px) {
+  .methodology-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .methodology-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.methodology-card {
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.methodology-card-kicker {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.methodology-card-val {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.methodology-card-desc {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+

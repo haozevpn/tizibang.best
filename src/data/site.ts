@@ -1,6 +1,7 @@
 export interface CategoryMeta {
   slug: string;
   name: string;
+  seoTitle: string;
   description: string;
   badgeTone: 'green' | 'orange' | 'blue' | 'purple' | 'amber' | 'rose';
 }
@@ -9,11 +10,15 @@ export const SITE = {
   name: '梯子榜',
   domain: 'tizibang.best',
   url: 'https://tizibang.best',
-  title: '梯子榜 — 独立机场测评博客与科学上网指南',
+  title: '机场推荐与梯子推荐 2026｜稳定好用、便宜性价比梯子排行榜（12月更新）- 梯子榜',
   description:
-    '梯子榜 (tizibang.best) 独立机场测评博客。持续发布机场实测文章、天梯排行榜、客户端配置教程、AI 原生 IP 解锁指南与跑路预警。',
+    '2026年12月机场推荐与梯子推荐更新：梯子榜基于电信、联通、移动三网晚高峰实测，提供从预算到使用需求的梯子选型决策树与39家机场天梯排行榜。严选极连云、光年梯、快狸、大佬云等稳定IEPL/IPLC专线与便宜性价比梯子，附Clash/小火箭教程及跑路避坑。',
+  keywords:
+    '机场推荐,梯子推荐,2026机场推荐,2026梯子推荐,机场梯子排行榜,稳定梯子推荐,便宜机场推荐,专线机场推荐,极连云,梯子榜',
   author: '老王测评',
-  updatedAt: '2026-12-17',
+  updatedAt: '2026-12-19',
+  updatedMonth: '2026年12月更新',
+  ogImage: '/og-cover.png',
   indexNowKey: 'c708b53429f8fffba766da7cb768fba6',
   disclaimer: '内容仅供学习与网络技术研究，请遵守当地法律法规。部分外链含推广追踪，排序含合作因素，测评结论独立客观。',
 };
@@ -22,31 +27,36 @@ export const CATEGORIES: Record<string, CategoryMeta> = {
   recommendations: {
     slug: 'recommendations',
     name: '机场推荐',
-    description: '经长期实测筛选的稳定机场推荐、天梯榜单与深度单品评测。',
+    seoTitle: '机场推荐大全 2026｜稳定好用、专线与场景分类排行榜（12月更新）- 梯子榜',
+    description: '2026年经长期三网晚高峰实测筛选的稳定机场推荐、天梯榜单与深度单品评测，覆盖极连云、光年梯、大佬云、瞬云等主力服务商。',
     badgeTone: 'green',
   },
   budget: {
     slug: 'budget',
     name: '性价比方案',
-    description: '月付 ¥15 以内高性价比机场、学生党套餐与不限时按量计费方案。',
+    seoTitle: '便宜机场推荐 2026｜月付15元内高性价比与按量计费机场实测 - 梯子榜',
+    description: '月付 ¥6—¥15 高性价比便宜机场推荐、学生党年付套餐与不限时按量计费方案实测，拆解节点倍率与每 GB 真实单价。',
     badgeTone: 'orange',
   },
   'clients-guides': {
     slug: 'clients-guides',
     name: '客户端与教程',
-    description: 'Clash Verge、Shadowrocket 小火箭、sing-box、v2rayN 与路由器实战配置教程。',
+    seoTitle: '机场客户端与配置教程 2026｜Clash Verge/小火箭/sing-box指南 - 梯子榜',
+    description: 'Clash Verge、Shadowrocket 小火箭、sing-box、v2rayN 与软路由实战配置教程，含订阅导入与晚高峰卡顿排查。',
     badgeTone: 'blue',
   },
   'tech-unlock': {
     slug: 'tech-unlock',
     name: '专线与解锁',
-    description: 'IEPL/IPLC 专线解析、ChatGPT / Claude 原生 IP 与 Netflix 4K 流媒体解锁测评。',
+    seoTitle: '专线机场与解锁测评 2026｜IEPL/IPLC专线与ChatGPT/Netflix原生IP - 梯子榜',
+    description: 'IEPL/IPLC 物理内网专线解析、ChatGPT / Claude / Gemini 原生 IP 与 Netflix / Disney+ 4K 流媒体解锁实测。',
     badgeTone: 'purple',
   },
   'wiki-safety': {
     slug: 'wiki-safety',
     name: '百科与防坑',
-    description: '代理协议原理、术语百科、新手指引以及高危跑路机场预警识别。',
+    seoTitle: '梯子推荐与机场百科 2026｜梯子选型决策、协议原理与防跑路预警 - 梯子榜',
+    description: '梯子与代理协议原理科普、科学上网工具选型决策树、新手指引以及高危跑路机场预警识别（含奈云/隐云避雷名单）。',
     badgeTone: 'rose',
   },
 };
@@ -67,7 +77,7 @@ export const NAV_ITEMS: NavItem[] = [
       { label: '性价比与按量方案', href: '/categories/budget/' },
       { label: '客户端与配置教程', href: '/categories/clients-guides/' },
       { label: '专线与 AI/流媒体解锁', href: '/categories/tech-unlock/' },
-      { label: '百科科普与跑路预警', href: '/categories/wiki-safety/' },
+      { label: '梯子百科与跑路预警', href: '/categories/wiki-safety/' },
       { label: '时间轴归档', href: '/archives/', sepBefore: true },
       { label: '全站标签云', href: '/tags/' },
     ],
@@ -77,6 +87,7 @@ export const NAV_ITEMS: NavItem[] = [
     href: '/rankings/',
     children: [
       { label: '2026 完整排行榜（39家）', href: '/rankings/' },
+      { label: '2026 梯子推荐与选型决策', href: '/posts/tizi-tuijian-2026/' },
       { label: '极连云深度评测', href: '/posts/jilianyun-review-2026/' },
       { label: '高危 / 跑路预警', href: '/posts/jichang-paolu-zenmeban/' },
     ],
@@ -90,6 +101,7 @@ export const NAV_ITEMS: NavItem[] = [
       { label: '全平台客户端对比', href: '/posts/clients-guide-2026/' },
       { label: 'AI 上网与原生 IP', href: '/posts/ai-online-2026/' },
       { label: '协议与术语百科', href: '/posts/wiki-2026/' },
+      { label: '评测方法与关于我们', href: '/methodology/', sepBefore: true },
     ],
   },
   { label: '测速工具', href: '/tools/' },

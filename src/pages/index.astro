@@ -3,7 +3,15 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import Sidebar from '../components/Sidebar.astro';
+import AffiliateLink from '../components/AffiliateLink.astro';
+import { AIRPORTS } from '../data/airports';
 import { CATEGORIES, SITE } from '../data/site';
+import {
+  buildAirportItemListSchema,
+  buildFaqSchema,
+  buildSpeakableSchema,
+  type FaqEntry,
+} from '../utils/seo';
 
 const priorityRank: Record<string, number> = { P0: 0, P1: 1, P2: 2 };
 const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort((a, b) => {
@@ -13,7 +21,28 @@ const allPosts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
   return (b.data.updatedDate ?? b.data.pubDate).getTime() - (a.data.updatedDate ?? a.data.pubDate).getTime();
 });
 
+const curatedFeedPosts = allPosts.slice(0, 14);
+const searchIndexPayload = allPosts.map((post) => {
+  const cat = CATEGORIES[post.data.category];
+  return {
+    id: post.id,
+    title: post.data.title,
+    description: post.data.description,
+    category: post.data.category,
+    categoryName: cat?.name ?? post.data.category,
+    badgeTone: cat?.badgeTone ?? 'green',
+    badgeLabel: post.data.badgeLabel ?? cat?.name ?? post.data.category,
+    tags: post.data.tags.slice(0, 4),
+    date: (post.data.updatedDate ?? post.data.pubDate).toISOString().slice(0, 10),
+    readingTime: post.data.readingTime ?? '',
+    wordCount: post.data.wordCount ?? '',
+    search: `${post.data.title} ${post.data.description} ${post.data.tags.join(' ')}`.toLowerCase(),
+  };
+});
 const featuredPosts = allPosts.filter((p) => p.data.featured).slice(0, 4);
+const testedAirports = AIRPORTS.filter((a) => a.tier === 'tested');
+const listedAirports = AIRPORTS.filter((a) => a.tier === 'listed');
+const warningAirports = AIRPORTS.filter((a) => a.tier === 'warning');
 
 const tagCountMap = new Map<string, number>();
 for (const p of allPosts) {
@@ -25,36 +54,276 @@ const popularTags = Array.from(tagCountMap.entries())
   .sort((a, b) => b[1] - a[1])
   .slice(0, 12);
 
-const blogJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Blog',
-  name: SITE.name,
-  description: SITE.description,
-  url: SITE.url,
-};
+const scenarios = [
+  {
+    badge: '2026 总榜',
+    tone: 'green',
+    title: '综合天梯排行榜（39家）',
+    desc: '覆盖 8 家编辑部晚高峰实测主力、29 家资料库及 2 家高危跑路预警。',
+    pick: '榜首：极连云（9.4 分 · ¥15.5/月起）',
+    href: '/rankings/',
+  },
+  {
+    badge: '梯子选型决策树',
+    tone: 'purple',
+    title: '2026 梯子推荐：梯子哪个好？',
+    desc: '从预算与需求对比商业 VPN、专线机场订阅与自建 VPS，3 分钟锁定最佳方案。',
+    pick: '决策树：专线机场 > 自建 VPS > 商业 VPN',
+    href: '/posts/tizi-tuijian-2026/',
+  },
+  {
+    badge: '稳定不掉线',
+    tone: 'blue',
+    title: '晚高峰稳定机场实测横评',
+    desc: '针对 20:30–23:00 电信/联通/移动三网拥堵连续 30 天采样与丢包核查。',
+    pick: '稳健：极连云 · 光年梯 · 大佬云',
+    href: '/posts/wending-jichang-2026/',
+  },
+  {
+    badge: '便宜高性价比',
+    tone: 'orange',
+    title: '月付 ¥6–¥15 高性价比方案',
+    desc: '按每 GB 真实单价与 1.0 倍率实测筛选，含学生党年付与不限时按量包。',
+    pick: '高性价比：速界 · 瞬云 · 山海SBS',
+    href: '/posts/pianyi-jichang-2026/',
+  },
+  {
+    badge: 'AI 原生 IP',
+    tone: 'green',
+    title: 'ChatGPT / Claude / Gemini 解锁',
+    desc: '甄别干净住宅与原生出口 IP，减少人机验证、防降智与账号风控封号。',
+    pick: 'AI 优选：极连云 · 大佬云 · 可信云',
+    href: '/posts/ai-online-2026/',
+  },
+  {
+    badge: '新手 / 客户端',
+    tone: 'blue',
+    title: 'Clash / 小火箭 / 新手教程',
+    desc: '零基础 5 步上手科学上网、全平台客户端对比，以及订阅导入与排错教程。',
+    pick: '免配置：快狸自研端 / Clash Verge',
+    href: '/posts/tutorials-2026/',
+  },
+];
+
+const homeFaqs: FaqEntry[] = [
+  {
+    question: '2026 年机场推荐和梯子推荐哪个最稳定好用？',
+    answer:
+      '综合晚高峰实测、1.0 倍率透明计费与优惠后单价，2026 年首选极连云 JLY VIP（IEPL/IPLC 专线，¥15.5/月起，优惠码 JLY888 长期 8 折约 ¥12.4/月，不限设备）；看重多年抗封锁口碑选光年梯（¥18/月，8 折码 GNT80）；新手免配置 Clash 选快狸（自研客户端，码 kl888）；企业或重度高可用选大佬云（99.9% SLA，峰值 2.5Gbps）；预算在 ¥15/月内可选速界、瞬云，轻度按量备用可选山海SBS（¥45/100GB 不限时）。',
+  },
+  {
+    question: '梯子哪个好？商业 VPN、机场订阅和自建 VPS 怎么选？',
+    answer:
+      '按“梯子选型决策树”：90% 国内日常办公、追剧与 AI 用户首选 IEPL/IPLC 专线机场订阅（性价比最高、支持精细分流）；海外传统商业 VPN 因协议特征明显在国内极易断流且贵；自建 VPS 适合需要固定独享 IP 的开发者或配合不限时机场双持备用；免费公益梯子存在流量劫持与跑路风险，切勿主力使用。',
+  },
+  {
+    question: '便宜好用的梯子怎么选？如何避开倍率虚标陷阱？',
+    answer:
+      '月付 ¥15 以内高性价比推荐极连云年付轻量版（折后约 ¥6.4/月 60GB）、速界（¥15/月 120GB，年付 ¥90 ≈ ¥7.5/月）、瞬云（¥15/月 120GB，年付 ¥99 ≈ ¥8.25/月）以及入门 ¥6–¥10 档的山海SBS、青云梯、九云机场。买前务必核对节点倍率（优选全节点 1.0 倍率），并用“实付月费 ÷ (标称流量 ÷ 常用节点倍率)”核算真实每 GB 单价。',
+  },
+  {
+    question: 'IPLC / IEPL 专线机场和普通中转机场有什么区别？',
+    answer:
+      '普通公网中转在境内机房与境外落地之间仍走民用国际公网出口，晚高峰 20:00–23:00 易遇 QoS 限速与 5%–10% 丢包；IPLC/IEPL 物理内网专线走运营商点对点私有光缆跨境，绕开拥堵公网，港日节点晚高峰延迟常稳在 30–65ms 且极少丢包，更适合 ChatGPT/Claude、远程办公与 4K 流媒体。',
+  },
+  {
+    question: '新手买机场梯子先买月付还是年付？哪些千万别买？',
+    answer:
+      '首次接触任何新品牌都建议先买单月套餐或小额不限时按量包，连续观察 3 天晚高峰延迟及流媒体/AI 解锁后再决定是否年付。务必避开远低于带宽成本的超低价年付收割盘，并远离已确认跑路的「奈云」（2026 年 6 月失联）及其同主体高危平台「隐云」。',
+  },
+  {
+    question: '订阅链接怎么导入 Clash 或 Shadowrocket（小火箭）？',
+    answer:
+      '在官网后台点击「复制订阅链接」：Clash Verge Rev 用户打开左侧「订阅」→ 右上角「新建/导入」粘贴链接并更新即可；iPhone/iPad 小火箭用户点右上角「+」→ 类型选 Subscribe → 粘贴 URL 保存后刷新节点，建议默认使用 Rule（规则分流）模式而非全局代理。',
+  },
+];
+
+const blogJsonLd = [
+  {
+    '@type': ['Blog', 'CollectionPage'],
+    '@id': `${SITE.url}/#webpage`,
+    name: SITE.title,
+    headline: '2026 机场推荐与梯子推荐：稳定好用、高性价比专线排行榜',
+    description: SITE.description,
+    url: SITE.url,
+    inLanguage: 'zh-CN',
+    dateModified: SITE.updatedAt,
+    isPartOf: { '@id': `${SITE.url}/#website` },
+    speakable: buildSpeakableSchema(['h1', '.aeo-quick-answer', '.blog-hero-desc']),
+  },
+  buildAirportItemListSchema(
+    testedAirports,
+    '2026 机场与梯子推荐 Top 8 实测排行榜',
+    `${SITE.url}/#top-comparison`
+  ),
+  buildFaqSchema(homeFaqs),
+];
 ---
 
 <BaseLayout jsonLd={blogJsonLd}>
   <section class="blog-hero">
     <div class="container">
       <div class="blog-hero-inner">
-        <div class="hero-kicker">独立测评博客 · 真实自用 · 每月人工核查</div>
-        <h1>2026 机场测评、客户端教程与网络工具博客</h1>
+        <div class="hero-kicker">{SITE.updatedMonth} · 三网晚高峰实测 · 收录 {AIRPORTS.length} 家（含预警）</div>
+        <h1>2026 机场推荐与梯子推荐：稳定好用、高性价比专线排行榜</h1>
         <p class="blog-hero-desc">
-          专注中国用户科学上网体验的独立技术博客。记录实测速度、晚高峰稳定性、原生 IP 解锁、Clash / 小火箭 / sing-box 客户端教程，以及跑路高危预警。
+          基于电信、联通、移动晚高峰真实吞吐与丢包核查，为你提供从预算到使用需求的梯子选型决策树与 39 家天梯排行榜。严选极连云、光年梯、快狸、大佬云等稳定 IEPL/IPLC 专线与便宜好用的梯子，附 AI 原生 IP 解锁、Clash / 小火箭教程及跑路高危预警。
         </p>
         <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px;">
-          <a href="/rankings/" class="btn">查看 2026 天梯排行榜 →</a>
-          <a href="/posts/tutorials-2026/" class="btn btn-outline">新手入门教程</a>
-          <a href="/rss.xml" class="btn btn-outline">RSS 订阅</a>
+          <a href="/rankings/" class="btn">查看 {AIRPORTS.length} 家完整天梯榜 →</a>
+          <a href="/posts/tizi-tuijian-2026/" class="btn btn-outline">2026 梯子推荐指南</a>
+          <a href="#top-comparison" class="btn btn-outline">Top 8 实测对比表</a>
+          <a href="/coupons/" class="btn btn-outline">优惠码汇总</a>
         </div>
         <div class="hero-meta-bar">
-          <span>已发布 <strong>{allPosts.length}</strong> 篇深度文章</span>
+          <span>测评文章 <strong>{allPosts.length}</strong> 篇</span>
           <span>·</span>
-          <span>收录机场 <strong>39</strong> 家（含预警）</span>
+          <span>实测主力 <strong>{testedAirports.length}</strong> 家 / 资料收录 <strong>{listedAirports.length}</strong> 家 / 预警 <strong>{warningAirports.length}</strong> 家</span>
           <span>·</span>
-          <span>最近更新 <strong>{SITE.updatedAt}</strong></span>
+          <span>最近核验 <time datetime={SITE.updatedAt}><strong>{SITE.updatedAt}</strong></time></span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AEO Quick Answer & Decision Tree -->
+  <section class="section-block-tight" id="quick-answer" aria-labelledby="quick-answer-heading">
+    <div class="container">
+      <div class="aeo-answer-grid">
+        <div class="aeo-summary-card">
+          <span class="aeo-card-label">2026年12月 · 快速答案（Direct Answer）</span>
+          <h2 id="quick-answer-heading" style="font-size: 1.12rem; font-weight: 850; margin: 0;">
+            2026 年机场与梯子哪个好？按需求 10 秒直接选
+          </h2>
+          <div class="aeo-quick-answer" style="font-size: 0.92rem;">
+            <p>
+              <strong>综合性价比首选 <a href="/posts/jilianyun-review-2026/">极连云</a>（9.4分）</strong>：IEPL/IPLC 物理内网专线，全节点 <strong>1.0 倍率不限设备</strong>，¥15.5/月起（优惠码 <code class="cp-code">JLY888</code> 8 折约 ¥12.4/月），ChatGPT / Claude / Netflix 全解锁。
+            </p>
+            <p>
+              <strong>分场景优选：</strong>老牌抗封选 <a href="/posts/guangnianti-review-2026/">光年梯</a>（¥18/月，码 <code class="cp-code">GNT80</code>）；新手免配置 Clash 选 <strong>快狸</strong>（自研一键端，码 <code class="cp-code">kl888</code>）；旗舰 99.9% SLA 选 <a href="/posts/dalaoyun-review-2026/">大佬云</a>；¥15/月内高性价比选 <a href="/posts/sujie-review-2026/">速界</a> / <a href="/posts/shunyun-review-2026/">瞬云</a>；¥6–¥10 入门或按量备用选 <strong>山海SBS / 青云梯</strong>。
+            </p>
+            <p style="color: var(--danger); font-size: 0.86rem;">
+              <strong>跑路避雷：</strong>「奈云」已于 2026 年 6 月跑路失联，「隐云」为同主体高危预警，请绝对避免充值！
+            </p>
+          </div>
+        </div>
+
+        <div class="aeo-summary-card is-secondary">
+          <span class="aeo-card-label">预算 → 需求 · 梯子选型决策树</span>
+          <h2 style="font-size: 1.06rem; font-weight: 850; margin: 0;">三步选对不踩坑的稳定梯子</h2>
+          <ul class="aeo-summary-list">
+            <li><strong>1. 先看形态：</strong>日常/AI/追剧首选 <strong>专线机场订阅</strong>，优于易断流的传统海外 VPN；极客可用自建 VPS + 备用不限时包。</li>
+            <li><strong>2. 核对底线：</strong>确认全节点 <strong>1.0 倍率</strong>（不虚标），首单坚持 <strong>先月付试水</strong>，观察 3 晚 20:30–23:00 延迟再考虑年付。</li>
+            <li><strong>3. 一键配端：</strong>桌面推荐 <a href="/posts/clash-jichang-2026/">Clash Verge</a>，iOS 推荐 <a href="/posts/shadowrocket-jichang-2026/">小火箭</a>，默认用规则分流模式。</li>
+          </ul>
+          <div style="margin-top: auto; display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="/posts/tizi-tuijian-2026/" style="font-size: 0.84rem; font-weight: 700;">完整梯子选型决策树 →</a>
+            <a href="/posts/jichang-shi-shenme/" style="font-size: 0.84rem; font-weight: 700;">机场科普全解 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEO/AEO Top 8 Structured Comparison Table -->
+  <section class="section-block-tight" id="top-comparison" aria-labelledby="top-table-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-heading" id="top-table-heading">2026 机场与梯子排行榜：编辑部实测 Top 8 横向对比</h2>
+          <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">
+            均经连续周期实付购买测试，全节点严格核验倍率与设备限制 · 数据核验日期：{SITE.updatedAt}
+          </p>
+        </div>
+        <a href="/rankings/" class="section-sublink">查看全部 {AIRPORTS.length} 家完整天梯榜 →</a>
+      </div>
+
+      <div class="table-wrapper" tabindex="0" role="region" aria-label="2026 机场与梯子推荐 Top 8 实测对比表">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>排名</th>
+              <th>名称</th>
+              <th>线路与协议</th>
+              <th>起步价格 / 流量</th>
+              <th>专属优惠码</th>
+              <th>核心特色与适用人群</th>
+              <th>评分</th>
+              <th>官网直达</th>
+            </tr>
+          </thead>
+          <tbody>
+            {testedAirports.map((a) => (
+              <tr>
+                <td>
+                  <span class={`rank-badge ${a.rank <= 3 ? 'top' : ''}`}>#{a.rank}</span>
+                </td>
+                <td>
+                  <div style="font-weight: 850; color: var(--text);">{a.name}</div>
+                  {a.reviewUrl && (
+                    <a href={a.reviewUrl} style="font-size: 0.78rem; font-weight: 600;">深度评测 →</a>
+                  )}
+                </td>
+                <td>
+                  <div style="font-size: 0.84rem; font-weight: 600; color: var(--text);">{a.protocols}</div>
+                  <div style="font-size: 0.76rem; color: var(--muted);">{a.tagline.split('·')[0]}</div>
+                </td>
+                <td>
+                  <strong style="color: var(--orange);">{a.price}</strong>
+                  <div style="font-size: 0.78rem; color: var(--muted);">{a.traffic}</div>
+                </td>
+                <td>
+                  {a.couponCode ? (
+                    <div style="display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap;">
+                      <code class="cp-code">{a.couponCode}</code>
+                      <button type="button" class="copy-btn" data-copy={a.couponCode} aria-label={`复制 ${a.name} 优惠码 ${a.couponCode}`}>
+                        复制
+                      </button>
+                      {a.couponNote && <span style="font-size: 0.74rem; color: var(--muted);">{a.couponNote}</span>}
+                    </div>
+                  ) : (
+                    <span style="font-size: 0.8rem; color: var(--muted);">{a.couponNote ?? '官网直购'}</span>
+                  )}
+                </td>
+                <td style="min-inline-size: 210px; font-size: 0.84rem;">{a.description}</td>
+                <td>
+                  <strong style="color: var(--accent); font-size: 0.98rem;">{a.score}</strong>
+                </td>
+                <td>
+                  <AffiliateLink href={a.url} class="btn btn-sm">注册 ↗</AffiliateLink>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scenario-based Recommendation Directory -->
+  <section class="section-block-tight" id="scenarios" aria-labelledby="scenarios-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-heading" id="scenarios-heading">按预算与使用场景分类：精准直达对应榜单</h2>
+          <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">
+            涵盖综合排行、梯子选型决策树、晚高峰稳定专线、高性价比方案与 AI 原生 IP 专项
+          </p>
+        </div>
+        <a href="/categories/" class="section-sublink">浏览全部分类专栏 →</a>
+      </div>
+
+      <div class="scenario-grid">
+        {scenarios.map((sc) => (
+          <a href={sc.href} class="scenario-card">
+            <div>
+              <span class={`badge badge-${sc.tone}`}>{sc.badge}</span>
+            </div>
+            <div class="scenario-card-title">{sc.title}</div>
+            <p class="scenario-card-desc">{sc.desc}</p>
+            <div class="scenario-card-pick">{sc.pick} →</div>
+          </a>
+        ))}
       </div>
     </div>
   </section>
@@ -63,8 +332,8 @@ const blogJsonLd = {
     <section class="section-block" aria-labelledby="featured-heading">
       <div class="container">
         <div class="section-head">
-          <h2 class="section-heading" id="featured-heading">置顶精选文章</h2>
-          <a href="/rankings/" class="section-sublink">查看 39 家完整天梯榜 →</a>
+          <h2 class="section-heading" id="featured-heading">置顶精选榜单与核心评测</h2>
+          <a href="/posts/jichang-tuijian-2026/" class="section-sublink">阅读 2026 完整推荐榜单 →</a>
         </div>
         <div class="featured-grid">
           {featuredPosts.map((post) => {
@@ -91,18 +360,53 @@ const blogJsonLd = {
     </section>
   )}
 
-  <section class="container">
+  <!-- GEO E-E-A-T Methodology & Transparency Strip -->
+  <section class="section-block-tight" id="methodology" aria-labelledby="methodology-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-heading" id="methodology-heading">评测口径、核验机制与透明披露</h2>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="/methodology/" class="section-sublink">评测方法与评分规则 →</a>
+          <a href="/about/" class="section-sublink">关于我们与纠错 →</a>
+        </div>
+      </div>
+      <div class="methodology-grid">
+        <div class="methodology-card">
+          <div class="methodology-card-kicker">晚高峰三网采样</div>
+          <div class="methodology-card-val">电信 · 联通 · 移动</div>
+          <p class="methodology-card-desc">聚焦每晚 20:00–23:00 跨境高拥塞窗口，核查 TCPing 延迟、丢包率与 4K 实际吞吐。</p>
+        </div>
+        <div class="methodology-card">
+          <div class="methodology-card-kicker">五维加权评分</div>
+          <div class="methodology-card-val">速度 35% · 稳定 30%</div>
+          <p class="methodology-card-desc">叠加价格与 1.0 倍率透明度（20%）及 AI/流媒体解锁与工单响应（15%）综合评分。</p>
+        </div>
+        <div class="methodology-card">
+          <div class="methodology-card-kicker">数据更新记录</div>
+          <div class="methodology-card-val">核验于 {SITE.updatedAt}</div>
+          <p class="methodology-card-desc">核对 39 家机场最新价格、优惠码与官网状态，剔除跑路平台「奈云」及高危主体「隐云」。</p>
+        </div>
+        <div class="methodology-card">
+          <div class="methodology-card-kicker">独立与合规声明</div>
+          <div class="methodology-card-val">推广披露 · 真实数据</div>
+          <p class="methodology-card-desc">商业外链统一标明 sponsored，缺点与高危预警如实披露，详见<a href="/privacy/">隐私与免责</a>。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding-top: 16px;">
     <div class="blog-grid">
       <div>
         <div class="section-head">
-          <h2 class="section-heading" id="feed-heading">最新文章</h2>
-          <a href="/archives/" class="section-sublink">时间轴归档 ({allPosts.length}) →</a>
+          <h2 class="section-heading" id="feed-heading">核心深度文章精选（全站共 {allPosts.length} 篇）</h2>
+          <a href="/archives/" class="section-sublink">查看全部 {allPosts.length} 篇归档 →</a>
         </div>
 
         <div class="filter-toolbar" role="search">
           <div class="filter-pills" id="category-filter-pills">
             <button type="button" class="filter-pill" data-cat-filter="all" aria-pressed="true">
-              全部 ({allPosts.length})
+              精选 ({curatedFeedPosts.length}/{allPosts.length})
             </button>
             {Object.values(CATEGORIES).map((cat) => {
               const count = allPosts.filter((p) => p.data.category === cat.slug).length;
@@ -114,18 +418,18 @@ const blogJsonLd = {
             })}
           </div>
           <div class="search-input-wrap">
-            <label for="post-search" class="sr-only">搜索博客文章</label>
+            <label for="post-search" class="sr-only">搜索全站 85 篇文章</label>
             <input
               id="post-search"
               type="search"
               class="search-input"
-              placeholder="搜索关键词（如 Clash / AI / 专线）..."
+              placeholder="搜索全站文章（如 梯子 / Clash / AI）..."
             />
           </div>
         </div>
 
         <div class="post-feed" id="post-feed">
-          {allPosts.map((post) => (
+          {curatedFeedPosts.map((post) => (
             <PostCard post={post} />
           ))}
         </div>
@@ -136,42 +440,141 @@ const blogJsonLd = {
 
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; padding: 18px 22px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);">
           <div style="font-size: 0.9rem; color: var(--muted);">
-            想按时间顺序或标签浏览全部内容？
+            正在查看精选核心指南，全部 {allPosts.length} 篇文章已按时间轴与专题归档。
           </div>
           <div style="display: flex; gap: 10px;">
-            <a href="/archives/" class="btn btn-sm btn-outline">文章归档</a>
-            <a href="/tags/" class="btn btn-sm btn-outline">标签索引</a>
+            <a href="/archives/" class="btn btn-sm">浏览全部 {allPosts.length} 篇文章 →</a>
+            <a href="/categories/" class="btn btn-sm btn-outline">按分类浏览</a>
           </div>
         </div>
+
+        <!-- AEO Homepage FAQ Section -->
+        <section id="homepage-faq" style="margin-top: 44px;" aria-labelledby="home-faq-heading">
+          <div class="section-head">
+            <h2 class="section-heading" id="home-faq-heading">高频问题解答（FAQ）</h2>
+            <a href="/faq/" class="section-sublink">查看全部 19 篇问答库 →</a>
+          </div>
+          <div class="faq-accordion">
+            {homeFaqs.map((item, idx) => (
+              <details open={idx < 2}>
+                <summary>{item.question}</summary>
+                <div class="faq-answer">{item.answer}</div>
+              </details>
+            ))}
+          </div>
+        </section>
       </div>
 
       <Sidebar posts={allPosts} popularTags={popularTags} />
     </div>
   </section>
 
+  <script type="application/json" id="posts-index-data" set:html={JSON.stringify(searchIndexPayload)} />
+
   <script>
+    interface PostIndexEntry {
+      id: string;
+      title: string;
+      description: string;
+      category: string;
+      categoryName: string;
+      badgeTone: string;
+      badgeLabel: string;
+      tags: string[];
+      date: string;
+      readingTime: string;
+      wordCount: string;
+      search: string;
+    }
+
     const pills = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-cat-filter]'));
     const searchInput = document.getElementById('post-search') as HTMLInputElement | null;
-    const cards = Array.from(document.querySelectorAll<HTMLElement>('#post-feed .post-card'));
+    const feedEl = document.getElementById('post-feed');
     const emptyMsg = document.getElementById('empty-filter-msg');
+    const initialFeedHtml = feedEl?.innerHTML ?? '';
 
     let currentCat = 'all';
+    let cachedIndex: PostIndexEntry[] | null = null;
 
-    function applyFilter() {
+    function escapeHtml(str: string): string {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderPostCard(item: PostIndexEntry): string {
+      const tagsHtml = item.tags
+        .map((t) => `<a href="/tags/${encodeURIComponent(t)}/" class="tag-chip">#${escapeHtml(t)}</a>`)
+        .join('');
+      const metaRead = item.readingTime ? `<span>· ${escapeHtml(item.readingTime)}</span>` : '';
+      const metaWords = item.wordCount ? `<span>· ${escapeHtml(item.wordCount)}</span>` : '';
+      return `
+        <article class="post-card" data-category="${escapeHtml(item.category)}">
+          <div class="post-card-top">
+            <a href="/categories/${escapeHtml(item.category)}/" class="badge badge-${escapeHtml(item.badgeTone)}">${escapeHtml(item.badgeLabel)}</a>
+            <time datetime="${escapeHtml(item.date)}">${escapeHtml(item.date)}</time>
+            ${metaRead}
+            ${metaWords}
+          </div>
+          <h2 class="post-card-title">
+            <a href="/posts/${escapeHtml(item.id)}/">${escapeHtml(item.title)}</a>
+          </h2>
+          <p class="post-card-excerpt">${escapeHtml(item.description)}</p>
+          <div class="post-card-foot">
+            <div class="post-card-tags">${tagsHtml}</div>
+            <a href="/posts/${escapeHtml(item.id)}/" style="font-weight: 700; white-space: nowrap;">阅读全文 →</a>
+          </div>
+        </article>
+      `;
+    }
+
+    async function ensureIndex(): Promise<PostIndexEntry[]> {
+      if (cachedIndex) return cachedIndex;
+      const embedded = document.getElementById('posts-index-data');
+      if (embedded?.textContent) {
+        try {
+          cachedIndex = JSON.parse(embedded.textContent) as PostIndexEntry[];
+          return cachedIndex;
+        } catch {}
+      }
+      const res = await fetch('/posts-index.json');
+      if (!res.ok) return [];
+      cachedIndex = (await res.json()) as PostIndexEntry[];
+      return cachedIndex;
+    }
+
+    async function applyFilter() {
+      if (!feedEl) return;
       const q = (searchInput?.value ?? '').trim().toLowerCase();
-      let visibleCount = 0;
 
-      for (const card of cards) {
-        const matchCat = currentCat === 'all' || card.dataset.category === currentCat;
-        const matchSearch = !q || (card.dataset.search ?? '').includes(q);
-        const show = matchCat && matchSearch;
-        card.hidden = !show;
-        if (show) visibleCount++;
+      // Default unmodified view: restore curated 14-post SSR markup
+      if (currentCat === 'all' && !q) {
+        feedEl.innerHTML = initialFeedHtml;
+        if (emptyMsg) emptyMsg.hidden = true;
+        return;
       }
 
+      const allItems = await ensureIndex();
+      const matched = allItems.filter((item) => {
+        const matchCat = currentCat === 'all' || item.category === currentCat;
+        const matchSearch = !q || item.search.includes(q);
+        return matchCat && matchSearch;
+      });
+
+      feedEl.innerHTML = matched.map(renderPostCard).join('');
       if (emptyMsg) {
-        emptyMsg.hidden = visibleCount > 0;
+        emptyMsg.hidden = matched.length > 0;
       }
+    }
+
+    // Support WebSite SearchAction (/?q=...)
+    const urlQuery = new URLSearchParams(window.location.search).get('q');
+    if (urlQuery && searchInput) {
+      searchInput.value = urlQuery;
+      applyFilter();
+      document.getElementById('feed-heading')?.scrollIntoView({ behavior: 'smooth' });
     }
 
     pills.forEach((pill) => {
