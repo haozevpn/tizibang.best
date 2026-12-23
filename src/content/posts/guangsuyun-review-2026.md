@@ -2,21 +2,21 @@
 title: "光速云评测 | Hysteria2与AnyTLS千兆架构分析"
 seoTitle: "光速云怎么样 2026-2027｜¥15/120GB Hysteria2+AnyTLS抗干扰与千兆带宽解析"
 description: "2026-2027光速云客观档案分析：拆解¥15/月120GB（¥0.125/GB）的BGP+港日新专线混合架构，对比Hysteria2弱网QUIC拥塞控制与AnyTLS抗干扰填充机制，附客户端版本兼容提示。"
-quickAnswer: "光速云位列资料收录区#20，月付¥15含120GB（¥0.125/GB），采用Hysteria2+AnyTLS混合协议及港日新优化专线，标称1000Mbps大带宽且抗干扰强；使用前需确认客户端支持新协议并先买单月自测UDP表现。"
+quickAnswer: "光速云位列资料收录区#24，月付¥15含120GB（¥0.125/GB），采用Hysteria2+AnyTLS混合协议及港日新优化专线，标称1000Mbps大带宽且抗干扰强；使用前需确认客户端支持新协议并先买单月自测UDP表现。"
 keywords: "光速云,光速云机场,Hysteria2机场,AnyTLS协议,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"
 tags: ["光速云", "品牌评测", "Hysteria2", "大带宽", "专线机场"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3000字"
 ---
 
-在传统 Shadowsocks 与 Trojan 协议之外，越来越多对速率和抗干扰有较高要求的用户开始关注新一代传输组合。列于「梯子榜」[39家完整天梯排行榜](/rankings/) 第 #20 位的 **光速云**，以 **¥15/月（120GB/月）** 的主流中档价位，部署了 **Hysteria2 + AnyTLS** 双协议栈，结合 **BGP+专线（港日新优化）** 并标称 **1000Mbps 大带宽**。依照 [评测方法论与排序规则](/methodology/)，它属**资料收录区（#9–#37）**；本文不编造假冒跑分图，而是深度剖析这两种协议的工程互补逻辑、客户端门槛与单位成本账。
+在传统 Shadowsocks 与 Trojan 协议之外，越来越多对速率和抗干扰有较高要求的用户开始关注新一代传输组合。列于「梯子榜」[48家完整天梯排行榜](/rankings/) 第 #20 位的 **光速云**，以 **¥15/月（120GB/月）** 的主流中档价位，部署了 **Hysteria2 + AnyTLS** 双协议栈，结合 **BGP+专线（港日新优化）** 并标称 **1000Mbps 大带宽**。依照 [评测方法论与排序规则](/methodology/)，它属**资料收录区（#9–#48）**；本文不编造假冒跑分图，而是深度剖析这两种协议的工程互补逻辑、客户端门槛与单位成本账。
 
 <div class="info-box">
 <strong>档案与协议兼容性提示：</strong>光速云属于资料收录建立档案产品。由于其核心主打 Hysteria2 与 AnyTLS 新协议，购前务必先确认你常用的客户端已升级至 Mihomo 或 sing-box 现代内核，并坚持<strong>先购 ¥15 单月套餐自测本地网络</strong>。
@@ -33,7 +33,7 @@ wordCount: "约3000字"
 
 <div class="article-cta">
   <h3>光速云 官方通道与档案参数</h3>
-  <p>资料收录区 #20｜¥15/月（120GB）｜Hysteria2 + AnyTLS（BGP+港日新专线）｜1000Mbps 大带宽 · 抗干扰强</p>
+  <p>资料收录区 #24｜¥15/月（120GB）｜Hysteria2 + AnyTLS（BGP+港日新专线）｜1000Mbps 大带宽 · 抗干扰强</p>
   <a href="https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL" class="btn" target="_blank" rel="sponsored nofollow noopener noreferrer">前往光速云官网查看套餐 →</a>
 </div>
 

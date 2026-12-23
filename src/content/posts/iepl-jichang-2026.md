@@ -61,7 +61,7 @@ wordCount: "约8200字"
 | **哆啦A梦** | 入门 IEPL，游戏低延迟优化 | ¥10/月 (100GB) | 轻量专线 | 低丢包；外服联机/日常 | 暂无 | <a href="https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
 | **九云机场** | VLESS 中转 + IEPL 外贸内网 | ¥6/月 (150GB) | 高性价比入门 | 基础 AI 与日常网页 | 暂无 | <a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
 
-更多按价格区间或客户端生态筛选的备选方案，可参考本站实时更新的 [39家天梯排行榜](/rankings/) 与 [最新优惠码汇总](/coupons/)。
+更多按价格区间或客户端生态筛选的备选方案，可参考本站实时更新的 [48家天梯排行榜](/rankings/) 与 [最新优惠码汇总](/coupons/)。
 
 ## 三、四大典型 IEPL 机场深度实测剖析
 

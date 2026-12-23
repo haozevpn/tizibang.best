@@ -79,7 +79,7 @@ whois $(curl -s -x http://127.0.0.1:7890 https://api.ipify.org) | grep -iE "netn
 | **灯塔机场** | IEPL 南北双通道 + 住宅家宽 | ¥22/月 (150GB) | SS · Trojan | 晚高峰丢包 <0.3%<br>TikTok/跨境运营稳健 | 暂无公开折扣码<br><a href="https://www.dengta12.com/reg?ref=Fz0wIDwv" target="_blank" rel="sponsored nofollow noopener noreferrer">灯塔机场注册</a> |
 | **环球梯** | 全球原生高速节点 | ¥19/月 (110GB) | SS · Trojan | 4K/8K 秒开 · TikTok/AI<br>不限设备数 | 暂无公开折扣码<br><a href="https://haozevpn01.huanqiutiaff.com/#/?code=2xpedcFa" target="_blank" rel="sponsored nofollow noopener noreferrer">环球梯官网通道</a> |
 | **神行加速** | BGP 三网优化 + 50+ 原生 | ¥19.88/月 (100GB) | VLESS | NF/Disney+/GPT<br>1.0 倍率不限设备 | 季付9折/年付8折<br><a href="https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn" target="_blank" rel="sponsored nofollow noopener noreferrer">神行加速通道</a> |
-| **鲲鹏加速** | 企业 IPLC 原生住宅 IP | ¥12/月 (99GB) | Trojan · SS | 入门级低门槛原生住宅<br>适配轻量 AI 与办公 | 暂无公开折扣码<br><a href="https://kunpengjiasu.com/#/register?code=QAo8sMhc" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速通道</a> |
+| **鲲鹏加速** | 企业 IPLC 原生住宅 IP | ¥12/月 (99GB) | Trojan · SS | 入门级低门槛原生住宅<br>适配轻量 AI 与办公 | 暂无公开折扣码<br><a href="https://kunpengjiasu.com/#/register?code=DlQpMn0W" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速通道</a> |
 
 ### 1. 极连云 JLY VIP（评分 9.4）—— 全能主力 IEPL 原生首选
 **极连云**是梯子榜综合稳定性榜首。采用 IEPL/IPLC 物理内网专线过境，全节点 1.0 倍率不限设备，支持 SS 与 Trojan（弱网建议选 Trojan）。晚高峰 21:00 实测港台日新节点延迟稳定在 32ms～58ms，美西原生节点在 145ms～175ms 左右，可直通 ChatGPT、Claude、Gemini 及 Netflix 非自制剧。套餐涵盖 ¥15.5/月（100GB）、年付轻量 ¥96/年（60GB/月）及 ¥399/600GB 不限时包，用长期 8 折码 `JLY888` 后性价比极高。详见 [极连云深度测评](/posts/jilianyun-review-2026/) 与 [ChatGPT 机场推荐](/posts/chatgpt-jichang-2026/)。
@@ -93,7 +93,7 @@ whois $(curl -s -x http://127.0.0.1:7890 https://api.ipify.org) | grep -iE "netn
 ### 4. 环球梯（评分 8.9）—— 全球原生大带宽流媒体利器
 **环球梯**（¥19/月起 110GB，不限设备）侧重全球多地区原生高速节点覆盖，涵盖北美、日韩及部分冷门欧洲落地，实测 Netflix、Disney+ 4K/8K 视频秒开拖动无缓冲，同时兼顾 TikTok 与主流 AI 解锁，适合多设备家庭观影用户。详情参阅 [环球梯评测](/posts/huanqiuti-review-2026/) 与 [Netflix 机场推荐](/posts/netflix-jichang-2026/)。
 
-> 备选补充：偏好 **VLESS** 协议与 50+ 原生节点可选 <a href="https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn" target="_blank" rel="sponsored nofollow noopener noreferrer">神行加速</a>；预算有限可先用 <a href="https://kunpengjiasu.com/#/register?code=QAo8sMhc" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速</a>（¥12/月 99GB）或 <a href="https://hyy.52kok.cn/#/register?code=K6h5VWw2" target="_blank" rel="sponsored nofollow noopener noreferrer">52kok</a>（¥15/月 120GB IEPL 住宅 IP）低成本试水。
+> 备选补充：偏好 **VLESS** 协议与 50+ 原生节点可选 <a href="https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn" target="_blank" rel="sponsored nofollow noopener noreferrer">神行加速</a>；预算有限可先用 <a href="https://kunpengjiasu.com/#/register?code=DlQpMn0W" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速</a>（¥12/月 99GB）或 <a href="https://hyy.52kok.cn/#/register?code=K6h5VWw2" target="_blank" rel="sponsored nofollow noopener noreferrer">52kok</a>（¥15/月 120GB IEPL 住宅 IP）低成本试水。
 
 <div class="article-cta">
   <strong>编辑部选型快捷建议：</strong><br>
@@ -127,7 +127,7 @@ rules:
 
 ## 五、2026-2027 机场避坑与防跑路预警
 
-在追求原生家宽节点时，切忌被低价营销噱头诱导。选型前建议先查阅 [39 家机场完整天梯排行榜](/rankings/) 对比长期稳定性与团队口碑，避开高危雷区。
+在追求原生家宽节点时，切忌被低价营销噱头诱导。选型前建议先查阅 [48 家机场完整天梯排行榜](/rankings/) 对比长期稳定性与团队口碑，避开高危雷区。
 
 <div class="notice">
   <strong>2026-2027 跑路预警与低价假家宽避坑提醒：</strong><br>

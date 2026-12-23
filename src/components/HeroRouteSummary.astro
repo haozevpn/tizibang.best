@@ -3,25 +3,31 @@ import { SITE } from '../data/site';
 
 interface Props {
   totalAirports: number;
+  activeCount: number;
   testedCount: number;
   listedCount: number;
   warningCount: number;
+  totalPackages: number;
   totalPosts: number;
   topAirportName: string;
   topAirportScore: number;
   topAirportPrice: string;
+  topAirportUnitCost: string;
   topAirportCode?: string;
 }
 
 const {
   totalAirports,
+  activeCount,
   testedCount,
   listedCount,
   warningCount,
+  totalPackages,
   totalPosts,
   topAirportName,
   topAirportScore,
   topAirportPrice,
+  topAirportUnitCost,
   topAirportCode,
 } = Astro.props;
 ---
@@ -30,7 +36,7 @@ const {
   <div class="hero-summary-head">
     <div class="hero-summary-title-wrap">
       <span class="hero-live-dot" aria-hidden="true"></span>
-      <h2 id="hero-summary-title" class="hero-summary-title">全站实测总结 · IEPL 专线路由动图</h2>
+      <h2 id="hero-summary-title" class="hero-summary-title">IEPL 专线路由与算术核验总览</h2>
     </div>
     <span class="hero-summary-badge">{SITE.updatedMonth}</span>
   </div>
@@ -50,32 +56,27 @@ const {
         </linearGradient>
       </defs>
 
-      <!-- Subtle static comparison tracks -->
       <path class="route-base" d="M 100 60 C 122 60, 134 60, 156 60" />
       <path class="route-base" d="M 250 52 C 276 52, 286 25, 312 25" />
       <path class="route-base" d="M 250 60 C 280 60, 284 62, 312 62" />
       <path class="route-base" d="M 250 68 C 276 68, 286 99, 312 99" />
 
-      <!-- Animated express flow beams -->
       <path class="route-flow route-flow-trunk" d="M 100 60 C 122 60, 134 60, 156 60" />
       <path class="route-flow route-flow-b1" d="M 250 52 C 276 52, 286 25, 312 25" />
       <path class="route-flow route-flow-b2" d="M 250 60 C 280 60, 284 62, 312 62" />
       <path class="route-flow route-flow-b3" d="M 250 68 C 276 68, 286 99, 312 99" />
 
-      <!-- Public transit comparison bypass -->
       <path class="route-public-base" d="M 54 88 C 54 134, 156 138, 312 134" />
       <text class="route-public-caption" x="184" y="124" text-anchor="middle">
         对比：普通公网跨境易受晚高峰 QoS 影响
       </text>
 
-      <!-- Animated data packets along IEPL express lanes -->
       <circle class="route-packet pkt-trunk" r="3.6" cx="0" cy="0" />
       <circle class="route-packet pkt-b1" r="3.4" cx="0" cy="0" />
       <circle class="route-packet pkt-b2" r="3.4" cx="0" cy="0" />
       <circle class="route-packet pkt-b3" r="3.4" cx="0" cy="0" />
       <circle class="route-packet-slow pkt-pub" r="2.8" cx="0" cy="0" />
 
-      <!-- Left Origin Node -->
       <g>
         <rect class="topo-node-box" x="8" y="34" width="92" height="52" rx="10" />
         <text class="topo-node-title" x="54" y="54" text-anchor="middle" dominant-baseline="central">
@@ -88,7 +89,6 @@ const {
         <circle class="topo-port-core" cx="100" cy="60" r="3.2" />
       </g>
 
-      <!-- Center IEPL/IPLC Core Relay Node -->
       <g>
         <rect class="topo-relay-box" x="156" y="33" width="94" height="54" rx="11" />
         <rect class="topo-relay-bar" x="168" y="33" width="70" height="3" rx="1.5" />
@@ -100,7 +100,6 @@ const {
         </text>
       </g>
 
-      <!-- Right Destination Nodes -->
       <g>
         <rect class="topo-dest-box" x="312" y="10" width="120" height="30" rx="8" />
         <text class="topo-dest-text" x="372" y="25" text-anchor="middle" dominant-baseline="central">
@@ -133,39 +132,39 @@ const {
 
   <dl class="hero-summary-metrics">
     <div class="hero-metric-cell">
-      <dt>榜单收录规模</dt>
+      <dt>档案核验规模</dt>
       <dd>
-        <strong>{totalAirports} 家品牌</strong>
-        <span>{testedCount} 家实测 · {listedCount} 家收录 · {warningCount} 家预警</span>
+        <strong>{totalAirports} 家品牌 · {totalPackages} 档套餐</strong>
+        <span>{activeCount} 在营（{testedCount}+{listedCount}）· {warningCount} 预警</span>
       </dd>
     </div>
     <div class="hero-metric-cell">
-      <dt>站内深度评测</dt>
+      <dt>知识库深度内容</dt>
       <dd>
-        <strong>{totalPosts} 篇实测指南</strong>
-        <span>39 家独立长评 + 选型/倍率避坑</span>
+        <strong>{totalPosts} 篇实测与教程</strong>
+        <span>48 家独立档案 + 梯子选型决策树</span>
       </dd>
     </div>
     <div class="hero-metric-cell">
-      <dt>2026-2027 综合榜首</dt>
+      <dt>2026-2027 客观榜首</dt>
       <dd>
         <strong>{topAirportName} ({topAirportScore}分)</strong>
-        <span>{topAirportPrice}起{topAirportCode ? ` · 码 ${topAirportCode} 8 折` : ''}</span>
+        <span>{topAirportPrice}（{topAirportUnitCost}）{topAirportCode ? `· 码 ${topAirportCode}` : ''}</span>
       </dd>
     </div>
     <div class="hero-metric-cell">
-      <dt>核心选型准绳</dt>
+      <dt>风险边界准绳</dt>
       <dd>
-        <strong>1.0 倍率 + 先月付</strong>
-        <span>严审隐性倍率 · 预警奈云 / 隐云</span>
+        <strong>先算每GB · 再月付</strong>
+        <span>严查隐性倍率 · 远离奈云 / 隐云</span>
       </dd>
     </div>
   </dl>
 
   <div class="hero-summary-foot">
-    <a href="/rankings/">完整天梯榜 →</a>
+    <a href="/rankings/">48家天梯榜 →</a>
+    <a href="/posts/tizi-tuijian-2026/">梯子选型 →</a>
     <a href="/posts/jilianyun-review-2026/">榜首实测 →</a>
-    <a href="/posts/ai-online-2026/">AI 原生 IP →</a>
-    <a href="/methodology/">评测方法 →</a>
+    <a href="/methodology/">评测口径 →</a>
   </div>
 </aside>

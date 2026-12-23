@@ -1,7 +1,7 @@
 ---
 title: "极连云机场深度测评 | 为什么它排第一"
 seoTitle: "极连云机场深度测评 2026-2027｜IEPL专线测速、套餐单价与8折优惠码JLY888 - 梯子榜"
-description: "2026-2027–2027 跨年极连云（JLY VIP）深度实测：全线IEPL/IPLC物理内网专线，1.0倍率不限并发设备数。附三网晚高峰Speedtest对比、Trojan与SS协议剖析、6档套餐折后价与优惠码JLY888（长期8折）攻略。"
+description: "2026-2027 跨年极连云（JLY VIP）深度实测：全线IEPL/IPLC物理内网专线，1.0倍率不限并发设备数。附三网晚高峰Speedtest对比、Trojan与SS协议剖析、6档套餐折后价与优惠码JLY888（长期8折）攻略。"
 quickAnswer: "极连云 JLY VIP 在梯子榜五维评测中获 9.4/10 分：IEPL/IPLC 物理专线，港日晚高峰延迟 26–49ms，全节点 1.0 倍率不限设备并发。常规月付 ¥15.5/月（100GB），输入长期 8 折码 JLY888 实付约 ¥12.4/月，轻量年付折合仅 ¥6.4/月，全解锁 ChatGPT/Claude/Netflix。"
 keywords: "极连云,极连云机场,极连云评测,JLY888,IEPL专线,2027机场推荐"
 priority: "P1"

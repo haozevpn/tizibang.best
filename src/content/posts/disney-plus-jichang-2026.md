@@ -79,7 +79,7 @@ wordCount: "约7600字"
 
 - **免配置新手首选「快狸」**：¥18/月起（100GB，优惠码 `kl888` 或 8.5 折 `KL20`），IPLC 专线配自研傻瓜客户端，免 Clash 配置即装即看，点击访问<a href="https://yyo649929.kuailiaff.com/#/register?code=G56QwHto" target="_blank" rel="sponsored nofollow noopener noreferrer">快狸官方注册页</a>。
 - **多原生 IP 备选「神行加速」**：BGP 三网优化专线，¥19.88/月起（100GB），VLESS 协议配 50+ 原生节点与 1.0 倍率，季付 9 折/年付 8 折，点此前往<a href="https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn" target="_blank" rel="sponsored nofollow noopener noreferrer">神行加速官网</a>。
-- **原生住宅 IP 补充**：看重极致 IP 纯净度可关注 IEPL 住宅 IP 专线，如 ¥16/月（120GB，8 折码 `kxy80`）的<a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云</a>、¥12/月（99GB）的<a href="https://kunpengjiasu.com/#/register?code=QAo8sMhc" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速</a>，以及支持 3 天无理由退款的<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点 EdgeNova</a>。
+- **原生住宅 IP 补充**：看重极致 IP 纯净度可关注 IEPL 住宅 IP 专线，如 ¥16/月（120GB，8 折码 `kxy80`）的<a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云</a>、¥12/月（99GB）的<a href="https://kunpengjiasu.com/#/register?code=DlQpMn0W" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速</a>，以及支持 3 天无理由退款的<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点 EdgeNova</a>。
 
 <div class="info-box">
   <strong>编辑选型速查建议：</strong>客厅 4K 大屏重度追剧首选<strong>大佬云</strong>或<strong>环球梯</strong>；追求高性价比与 AI 全能解锁首选<strong>极连云</strong>；看重软路由低功耗与老牌稳态选<strong>光年梯</strong>；不会折腾客户端的新手直接用<strong>快狸</strong>即可。
@@ -125,7 +125,7 @@ rules:
   <strong>高危跑路避坑预警：</strong>切勿轻信「几元钱无限流量解锁全流媒体」噱头。经核实，低价机场<strong>「奈云」已于 2026 年 6 月失联跑路</strong>，其关联同主体平台<strong>「隐云」目前处于高危预警状态</strong>，请务必避开切勿充值续费，避免资金受损。
 </div>
 
-若预算确实紧张且仅手机端轻度观影，可考虑<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS</a>（¥6/月起 45GB，提供 ¥45/100GB 不限时套餐）作为过渡。但客厅 4K 大屏观影仍建议优先选择 IEPL/IPLC 物理专线，先月付实测一周，再通过[机场优惠码汇总](/coupons/)叠加季/年付折扣。更多综合线路对比可查阅[2026-2027 机场天梯排行榜](/rankings/)。
+若预算确实紧张且仅手机端轻度观影，可考虑<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场</a>（¥6/月起 45GB，提供 ¥45/100GB 不限时套餐）作为过渡。但客厅 4K 大屏观影仍建议优先选择 IEPL/IPLC 物理专线，先月付实测一周，再通过[机场优惠码汇总](/coupons/)叠加季/年付折扣。更多综合线路对比可查阅[2026-2027 机场天梯排行榜](/rankings/)。
 
 ## 六、Disney+ 机场常见问答（FAQ）
 

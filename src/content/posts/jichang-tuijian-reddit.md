@@ -102,7 +102,7 @@ curl: (28) Failed to connect to your-vps-ip port 443 after 10002 ms: Connection 
 如果你的预算更敏感，或只需要一套低价按量备用节点以防主力维护，以下几家经实测收录的高性价比机场值得纳入备用清单：
 
 - **可信云**：¥16/月起(120GB/月)，采用 IEPL 全专线 + 原生住宅 IP 落地，叠加优惠码 `kxy80` 可享 8 折，对风控严格的 AI 与金融网站尤为友好（<a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云直达</a>）。
-- **青云梯 & 山海SBS（不限时备选）**：**青云梯** ¥8/月起(60GB/月)，IPLC 专线并提供 ¥68/150GB 不限时流量包（<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯注册</a>）；**山海SBS** ¥6/月起(45GB/月)，全专线且提供 ¥45/100GB 不限时套餐（<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS注册</a>）。
+- **青云梯 & 山海机场（不限时备选）**：**青云梯** ¥8/月起(60GB/月)，IPLC 专线并提供 ¥68/150GB 不限时流量包（<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯注册</a>）；**山海机场** ¥6/月起(45GB/月)，全专线且提供 ¥45/100GB 不限时套餐（<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场注册</a>）。
 - **极致低价与新协议体验**：**九云机场**（¥6/月起 150GB/月，VLESS 中转与 IEPL 外贸内网，<a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云官网</a>）、**极速cloud**（¥8.90/月起 100GB/月，多线 BGP 三网优化，<a href="https://august.jsjc456789.com" target="_blank" rel="sponsored nofollow noopener noreferrer">极速cloud官网</a>）、**yakit**（¥10/月起 200GB/月，采用 Hysteria2 + AnyTLS 实现 1Gbps 全速，<a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">yakit注册</a>），以及支持 3 天无理由退款试错的 **边缘节点(EdgeNova)**（¥16/月起 100GB/月，<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">EdgeNova注册</a>）。
 
 <div class="notice">
@@ -166,7 +166,7 @@ rules:
 - **重度 AI 开发、高频科研与办公主力**：稳定性压倒一切，首选 **极连云 JLY VIP**（9.4 分，全系 AI + 4K 解锁，月付 ¥15.5 起）或 **大佬云**（9.3 分，99.9% SLA + 2.5Gbps 单节点峰值）。如果常访问金融、跨境电商后台，可叠加 **可信云**（原生住宅 IP）。
 - **流媒体重度观影与多设备家庭共享**：优先看 **环球梯**（4K/8K 秒开、TikTok 原生支持）、**光年梯 GNT**（110GB 起步、老牌抗封锁）与 **神行加速**（50+ 原生 IP 节点、不限设备）。
 - **懒人一键上手或短期访华外籍用户**：如果不想配置 Clash 订阅链接，**快狸** 与 **速界** 的自研客户端能提供最接近商业 VPN 的零门槛体验。
-- **低频备用与双保险策略**：所有主力用户都建议在手机或电脑里留一套按量不限时套餐（如 **极连云 ¥399/600GB**、**青云梯 ¥68/150GB** 或 **山海SBS ¥45/100GB**），哪怕主订阅意外到期或遭遇极端网络波动，也能一秒切换不失联。更多实时价格与测速榜单变化，可随时查阅 [梯子榜最新机场排名](/rankings/)。
+- **低频备用与双保险策略**：所有主力用户都建议在手机或电脑里留一套按量不限时套餐（如 **极连云 ¥399/600GB**、**青云梯 ¥68/150GB** 或 **山海机场 ¥45/100GB**），哪怕主订阅意外到期或遭遇极端网络波动，也能一秒切换不失联。更多实时价格与测速榜单变化，可随时查阅 [梯子榜最新机场排名](/rankings/)。
 
 ## 常见问答（FAQ）
 

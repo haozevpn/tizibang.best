@@ -101,7 +101,7 @@ curl -o /dev/null -s -w "time_total: %{time_total}s\n" https://www.baidu.com
 | **大佬云** | IPLC/IEPL 旗舰专线 | ¥19.99/月(100GB) | `DLY666`(阶梯折扣) | SS · Trojan · VLESS | 全流媒体/AI/TikTok，不限设备 | **9.3** | <a href="https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY" target="_blank" rel="sponsored nofollow noopener noreferrer">前往大佬云官网</a> |
 | **神行加速** | BGP 三网优化专线 | ¥19.88/月(100GB) | 季付9折 / 年付8折 | VLESS，50+原生IP | NF/Disney+/ChatGPT，不限设备 | **8.8** | <a href="https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn" target="_blank" rel="sponsored nofollow noopener noreferrer">前往神行加速官网</a> |
 
-对比可见：**速界**在年付价格（¥90 vs 瞬云 ¥99）与新手易用性上更具优势，且相比快狸多出 20GB 起步流量并保留 Clash 生态；若预算允许且专注物理低抖动专线，则可参阅[专线机场推荐](/posts/zhuanxian-jichang-2026/)与[39 家机场天梯榜](/rankings/)，重点考察[极连云](/posts/jilianyun-review-2026/)或[光年梯](/posts/guangnianti-review-2026/)。
+对比可见：**速界**在年付价格（¥90 vs 瞬云 ¥99）与新手易用性上更具优势，且相比快狸多出 20GB 起步流量并保留 Clash 生态；若预算允许且专注物理低抖动专线，则可参阅[专线机场推荐](/posts/zhuanxian-jichang-2026/)与[48 家机场天梯榜](/rankings/)，重点考察[极连云](/posts/jilianyun-review-2026/)或[光年梯](/posts/guangnianti-review-2026/)。
 
 <div class="article-cta">
   <h3>🚀 速界（SpeedWorld）实测推荐配置</h3>

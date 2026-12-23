@@ -192,23 +192,40 @@ if (extractedFaqs.length >= 2) {
         )}
       </div>
 
-      <aside class="article-aside" aria-label="文章目录与推荐">
-        <div class="sidebar-card" style="border-color: color-mix(in srgb, var(--accent) 32%, transparent);">
-          <div class="sidebar-card-title">
-            <span>本月首选专线</span>
-            <span class="badge badge-green">8折码</span>
+      <aside class="article-aside" aria-label="文章目录与导航">
+        {category === 'clients-guides' || category === 'wiki-safety' ? (
+          <div class="sidebar-card" style="border-color: color-mix(in srgb, var(--accent) 32%, transparent);">
+            <div class="sidebar-card-title">
+              <span>客观选购知识库</span>
+              <span class="badge badge-green">48家核验</span>
+            </div>
+            <div style="font-weight: 850; margin-bottom: 6px;">每 GB 成本与排行对照</div>
+            <p style="font-size: 0.82rem; color: var(--muted); margin-bottom: 12px; line-height: 1.6;">
+              商业展位与客观排行完全分离，查看 48 家机场档案、204 档公开套餐单价及 2026-2027 梯子选型决策树。
+            </p>
+            <div style="display: grid; gap: 8px;">
+              <a href="/rankings/" class="btn btn-sm btn-block">查看 48 家天梯榜 →</a>
+              <a href="/posts/tizi-tuijian-2026/" class="btn btn-sm btn-outline btn-block">梯子推荐选型树</a>
+            </div>
           </div>
-          <div style="font-weight: 850; margin-bottom: 6px;">极连云 JLY VIP</div>
-          <p style="font-size: 0.82rem; color: var(--muted); margin-bottom: 12px; line-height: 1.6;">
-            IEPL/IPLC 物理专线，1.0 倍率不限设备，起步 ¥15.5/月。优惠码 <code class="cp-code">JLY888</code>。
-          </p>
-          <AffiliateLink
-            href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW"
-            class="btn btn-sm btn-block"
-          >
-            前往极连云注册 →
-          </AffiliateLink>
-        </div>
+        ) : (
+          <div class="sidebar-card" style="border-color: color-mix(in srgb, var(--accent) 32%, transparent);">
+            <div class="sidebar-card-title">
+              <span>客观榜首 · 商业展位</span>
+              <span class="badge badge-green">8折码</span>
+            </div>
+            <div style="font-weight: 850; margin-bottom: 6px;">极连云（#1 · 9.4分）</div>
+            <p style="font-size: 0.82rem; color: var(--muted); margin-bottom: 12px; line-height: 1.6;">
+              IEPL/IPLC 物理专线，1.0 倍率不限设备，¥15.50/月起（¥0.155/GB），优惠码 <code class="cp-code">JLY888</code>。
+            </p>
+            <AffiliateLink
+              href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW"
+              class="btn btn-sm btn-block"
+            >
+              前往极连云官网（推广）↗
+            </AffiliateLink>
+          </div>
+        )}
 
         {tocHeadings.length > 0 && (
           <div class="sidebar-card">

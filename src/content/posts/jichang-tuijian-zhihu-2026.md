@@ -70,8 +70,8 @@ wordCount: "约8700字"
 <div class="info-box">
 <strong>低预算与特定需求补充收录：</strong>若你关注 10 元以下轻量节点或特定退款保障，可参考以下收录：<br>
 • <a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云机场</a>：¥6/月起（150GB/月），VLESS 中转与 IEPL 外贸内网，适合低成本外贸与文字查阅。<br>
-• <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS</a>：¥6/月起（45GB/月），全专线并配 ¥45/100GB 不限时套餐，适合低频应急备用。<br>
-• <a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>：¥8/月起（60GB/月），IPLC 专线并支持 ¥68/150GB 不限时包，适合轻度日常检索。<br>
+• <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场</a>：¥6/月起（45GB/月），全专线并配 ¥45/100GB 不限时套餐，适合低频应急备用。<br>
+• <a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>：¥8/月起（60GB/月），IPLC 专线并支持 ¥68/150GB 不限时包，适合轻度日常检索。<br>
 • <a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点(EdgeNova)</a>：¥16/月起（100GB/月），支持 3 天无理由退款，适合纯新手低风险试水。
 </div>
 

@@ -9,17 +9,22 @@ category: "budget"
 badgeLabel: "品牌档案评测"
 tags: ["无忧云", "品牌评测", "IEPL专线", "大带宽", "便宜机场推荐"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3100字"
 ---
 
+
+<div class="info-box">
+<strong>2026-2027 档案并轨更新提示：</strong>在最新 48 家客观核验资料库中，本文对应的通道与品牌名称已正式规范并归档为 <strong><a href="/posts/xingdaomeng-review-2026/">星岛梦（#27）</a></strong>。以下历史评测内容保留作参考留档，最新套餐价格与排名请以新版档案及 <a href="/rankings/">48家完整天梯排行榜</a> 为准。
+</div>
+
 面对 4K 视频追剧、海外网盘同步与大体积镜像拉取，普通 100GB/月套餐往往月底捉襟见肘。在[梯子榜 39 家排行榜](/rankings/)位列 **#24 的无忧云**主打差异化路径：月付 ¥16 起步提供 100GB/月，而**入门年付档直接给到月均 800GB 超大流量**，并采用 **IEPL/BGP 多线大带宽** 融合架构。
 
 <div class="info-box">
-<strong>资料收录与透明声明（#24）：</strong>依据<a href="/methodology/">评测方法论</a>，无忧云属于<strong>资料收录区（#9–#37）</strong>。本文根据官方公开规格、IEPL/BGP 架构逻辑、单 GB 账单及买方反馈编写，<strong>不含虚假 30 天监控压测记录</strong>。请务必先买 ¥16 单月验证本地三网晚高峰后再评估年付。
+<strong>资料收录与透明声明（#24）：</strong>依据<a href="/methodology/">评测方法论</a>，无忧云属于<strong>资料收录区（#9–#48）</strong>。本文根据官方公开规格、IEPL/BGP 架构逻辑、单 GB 账单及买方反馈编写，<strong>不含虚假 30 天监控压测记录</strong>。请务必先买 ¥16 单月验证本地三网晚高峰后再评估年付。
 </div>
 
 ## 月付 ¥16 与年付月均 800GB：算清真实流量盈亏线

@@ -12,54 +12,60 @@ export const SITE = {
   name: '梯子榜',
   domain: 'tizibang.best',
   url: 'https://tizibang.best',
-  title: '机场推荐与梯子推荐 2026-2027｜稳定好用、便宜性价比专线实测榜（跨年更新）- 梯子榜',
+  title: '2026-2027 机场推荐与梯子推荐：48家客观核验选购指南与每GB成本排行 - 梯子榜',
   description:
-    '2026-2027跨年机场推荐与梯子推荐更新：梯子榜基于电信、联通、移动三网晚高峰实测，提供从预算到使用需求的梯子选型决策树与39家机场天梯排行榜。严选极连云、光年梯、快狸、大佬云等稳定IEPL/IPLC专线与便宜性价比梯子，附Clash/小火箭教程及跑路避坑。',
+    '2026-2027 机场推荐与梯子推荐客观选购知识库：核验 48 家机场（46 家在营 + 2 家跑路高危预警）与 204 档公开套餐每 GB 成本算术对比，商业展位与客观排行完全分离。基于电信、联通、移动三网晚高峰实测，严选极连云、光年梯、云镜、瞬云机场等 IEPL/IPLC 专线与高性价比梯子。',
   keywords:
-    '机场推荐,梯子推荐,2026-2027机场推荐,2027机场推荐,2027梯子推荐,2026机场推荐,2026梯子推荐,机场梯子排行榜,稳定梯子推荐,便宜机场推荐,专线机场推荐,极连云,梯子榜',
+    '2026-2027机场推荐,2026-2027梯子推荐,机场推荐,梯子推荐,机场排行榜,稳定机场推荐,便宜机场推荐,每GB成本对比,IEPL专线机场,梯子榜',
   author: '老王测评',
-  updatedAt: '2026-12-19',
-  updatedMonth: '2026-2027 跨年更新',
+  updatedAt: '2026-12-23',
+  updatedMonth: '2026–2027 客观核验版',
   ogImage: '/og-cover.png',
   indexNowKey: 'c708b53429f8fffba766da7cb768fba6',
   bingSiteVerification: (import.meta.env.PUBLIC_BING_VERIFICATION as string | undefined) ?? '',
-  disclaimer: '内容仅供学习与网络技术研究，请遵守当地法律法规。部分外链含推广追踪，排序含合作因素，测评结论独立客观。',
+  disclaimer:
+    '内容仅供网络技术研究，请遵守当地法律法规。商业展位与客观排行完全分离，部分外链含推广追踪并统一标明 sponsored，套餐与价格以各官网实时页面为准。',
 };
 
 export const CATEGORIES: Record<string, CategoryMeta> = {
   recommendations: {
     slug: 'recommendations',
     name: '机场推荐',
-    seoTitle: '机场推荐大全 2026-2027｜稳定好用、专线与场景分类排行榜 - 梯子榜',
-    description: '2026-2027年经长期三网晚高峰实测筛选的稳定机场推荐、天梯榜单与深度单品评测，覆盖极连云、光年梯、大佬云、瞬云等主力服务商。',
+    seoTitle: '2026-2027 机场推荐与深度评测｜48家客观核验与IEPL专线排行 - 梯子榜',
+    description:
+      '2026-2027年经三网晚高峰核验的机场推荐清单、48家天梯档案与每GB成本算术拆解，覆盖极连云、光年梯、云镜、瞬云机场、鲲鹏加速等服务商。',
     badgeTone: 'green',
   },
   budget: {
     slug: 'budget',
     name: '性价比方案',
-    seoTitle: '便宜机场推荐 2026-2027｜月付15元内高性价比与按量计费实测 - 梯子榜',
-    description: '2026-2027年月付 ¥6—¥15 高性价比便宜机场推荐、学生党年付套餐与不限时按量计费方案实测，拆解节点倍率与每 GB 真实单价。',
+    seoTitle: '2026-2027 便宜机场推荐｜每GB成本算术对比与按量计费方案 - 梯子榜',
+    description:
+      '2026-2027年月付 ¥5.9—¥15 高性价比便宜机场推荐、学生党年付与永久不限时按量计费方案实测，算清节点倍率与每 GB 真实单价。',
     badgeTone: 'orange',
   },
   'clients-guides': {
     slug: 'clients-guides',
     name: '客户端与教程',
-    seoTitle: '机场客户端与配置教程 2026-2027｜Clash Verge/小火箭/sing-box指南 - 梯子榜',
-    description: '2026-2027最新 Clash Verge、Shadowrocket 小火箭、sing-box、v2rayN 与软路由实战配置教程，含订阅导入与晚高峰卡顿排查。',
+    seoTitle: '2026-2027 机场客户端与配置教程｜Clash Verge/小火箭/sing-box指南 - 梯子榜',
+    description:
+      '2026-2027最新 Clash Verge Rev、Shadowrocket 小火箭、sing-box、v2rayN 与软路由实战配置教程，含订阅导入与晚高峰排错。',
     badgeTone: 'blue',
   },
   'tech-unlock': {
     slug: 'tech-unlock',
     name: '专线与解锁',
-    seoTitle: '专线机场与解锁测评 2026-2027｜IEPL/IPLC专线与ChatGPT原生IP - 梯子榜',
-    description: '2026-2027 IEPL/IPLC 物理内网专线解析、ChatGPT / Claude / Gemini 原生 IP 与 Netflix / Disney+ 4K 流媒体解锁实测。',
+    seoTitle: '2026-2027 专线机场与AI解锁评测｜IEPL/IPLC与ChatGPT原生IP - 梯子榜',
+    description:
+      '2026-2027 IEPL/IPLC 物理内网专线解析、ChatGPT / Claude / Gemini 原生住宅 IP 与 Netflix / Disney+ 4K 流媒体解锁实测。',
     badgeTone: 'purple',
   },
   'wiki-safety': {
     slug: 'wiki-safety',
     name: '百科与防坑',
-    seoTitle: '梯子推荐与机场百科 2026-2027｜梯子选型决策与防跑路预警 - 梯子榜',
-    description: '2026-2027 梯子与代理协议原理科普、科学上网工具选型决策树、新手指引以及高危跑路机场预警识别（含奈云/隐云避雷名单）。',
+    seoTitle: '2026-2027 梯子推荐与选型决策树｜科学上网原理与防跑路预警 - 梯子榜',
+    description:
+      '2026-2027 梯子与代理协议原理科普、科学上网工具选型决策树、新手指引以及高危跑路机场预警识别（含奈云/隐云避雷名单）。',
     badgeTone: 'rose',
   },
 };
@@ -89,7 +95,7 @@ export const NAV_ITEMS: NavItem[] = [
     label: '机场排行榜',
     href: '/rankings/',
     children: [
-      { label: '2026-2027 完整排行榜（39家）', href: '/rankings/' },
+      { label: '2026-2027 完整排行榜（48家）', href: '/rankings/' },
       { label: '2026-2027 梯子推荐与选型', href: '/posts/tizi-tuijian-2026/' },
       { label: '极连云深度评测', href: '/posts/jilianyun-review-2026/' },
       { label: '高危 / 跑路预警', href: '/posts/jichang-paolu-zenmeban/' },

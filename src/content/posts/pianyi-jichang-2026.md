@@ -1,8 +1,8 @@
 ---
 title: "便宜机场推荐 | 月付不到15元的高性价比机场"
-seoTitle: "便宜机场推荐 2026-2027｜月付15元以内高性价比稳定专线机场实测（12月更新）- 梯子榜"
-description: "2026-2027–2027 跨年15元以下便宜机场推荐实测：拆解极连云年付轻量8折后¥6.4/月、速界年付¥7.5/月、瞬云年付¥8.25/月及九云、山海SBS、青云梯等¥6-¥10真专线方案，核算每GB真实单价、节点倍率与防跑路策略。"
-quickAnswer: "2026-2027年¥15/月以内高性价比机场首选：极连云轻量年付（优惠码 JLY888 8折后 ¥76.8/年 ≈ ¥6.4/月，60GB IEPL专线）、速界（¥15/月 120GB，年付 ¥90 ≈ ¥7.5/月）、瞬云（¥15/月 120GB，年付 ¥99 ≈ ¥8.25/月）；纯月付¥6–¥10入门看山海SBS（¥6/月）、青云梯（¥8/月）与九云机场（¥6/月 150GB）。"
+seoTitle: "便宜机场推荐 2026-2027｜月付15元以内高性价比稳定专线机场实测- 梯子榜"
+description: "2026-2027 跨年15元以下便宜机场推荐实测：拆解极连云年付轻量8折后¥6.4/月、速界年付¥7.5/月、瞬云年付¥8.25/月及九云、山海机场、青云梯等¥6-¥10真专线方案，核算每GB真实单价、节点倍率与防跑路策略。"
+quickAnswer: "2026-2027年¥15/月以内高性价比机场首选：极连云轻量年付（优惠码 JLY888 8折后 ¥76.8/年 ≈ ¥6.4/月，60GB IEPL专线）、速界（¥15/月 120GB，年付 ¥90 ≈ ¥7.5/月）、瞬云（¥15/月 120GB，年付 ¥99 ≈ ¥8.25/月）；纯月付¥6–¥10入门看山海机场（¥6/月）、青云梯（¥8/月）与九云机场（¥6/月 150GB）。"
 keywords: "便宜机场推荐,便宜机场推荐2026-2027,低价机场,高性价比机场,月付15元以下机场"
 priority: "P0"
 category: "budget"
@@ -41,13 +41,13 @@ legacyPath: "/posts/pianyi-jichang-2026.html"
 | **速界** | ¥15.0 | **¥7.5/月**（年付¥90） | 120GB（1.0x） | ¥0.063～¥0.125 | 高速大带宽 · 自研端/Clash | 晚高峰大带宽下载、流媒体高并发 |
 | **瞬云** | ¥15.0 | **¥8.25/月**（年付¥99） | 120GB（无倍率） | ¥0.069～¥0.125 | Anycast 智能多入口专线 | 跨省移动/复杂校园网重连快 |
 | **九云机场** | **¥6.0** | — | 150GB（常规1.0x） | **¥0.040** | VLESS 中转 / IEPL 外贸内网 | 极低预算大流量刷剧、外贸辅助 |
-| **山海SBS** | **¥6.0** | —（¥45/100GB不限时） | 45GB（1.0x） | ¥0.133 | 全专线架构 | 低门槛尝鲜、不限时备用防断网 |
+| **山海机场** | **¥6.0** | —（¥45/100GB不限时） | 45GB（1.0x） | ¥0.133 | 全专线架构 | 低门槛尝鲜、不限时备用防断网 |
 | **青云梯** | **¥8.0** | —（¥68/150GB不限时） | 60GB（1.0x） | ¥0.133 | IPLC 物理专线 | 学生党科研查文献、日常AI提问 |
 | **极速cloud** | ¥8.90 | — | 100GB | ¥0.089 | 多线 BGP 三网优化 | 10元内百G流量均衡中转 |
 | **yakit** | ¥10.0 | — | 200GB | ¥0.050 | Hysteria2 + AnyTLS 1Gbps | 大流量追剧、GitHub与镜像拉取 |
 | **云界线** | ¥19.88（券后¥15.9） | 长期1.0x专线备选 | 100GB（1.0x） | ¥0.159（首单） | 全专线 1.0 倍率 | 15元边缘备选，不限设备AI全解锁 |
 
-单位 GB 成本呈现清晰分层：追求地板价流量选**九云机场（¥0.040/GB）**或 **yakit（¥0.050/GB）**；看重晚高峰 20:00～23:00 零丢包与 ChatGPT 原生 IP 稳定解锁，则优先选择**极连云轻量年付（¥6.4/月）**、**速界年付（¥7.5/月）**、<strong>瞬云年付（¥8.25/月）</strong>或 **山海SBS / 青云梯** 这类真专线小流量套餐。
+单位 GB 成本呈现清晰分层：追求地板价流量选**九云机场（¥0.040/GB）**或 **yakit（¥0.050/GB）**；看重晚高峰 20:00～23:00 零丢包与 ChatGPT 原生 IP 稳定解锁，则优先选择**极连云轻量年付（¥6.4/月）**、**速界年付（¥7.5/月）**、<strong>瞬云年付（¥8.25/月）</strong>或 **山海机场 / 青云梯** 这类真专线小流量套餐。
 
 ## 专线年付特惠实测：折合月付6.4～8.25元档
 
@@ -83,24 +83,24 @@ legacyPath: "/posts/pianyi-jichang-2026.html"
 
 <a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往九云机场官网注册</a>
 
-### 山海SBS：¥6/月全专线入门 + ¥45/100GB 不限时备胎
+### 山海机场：¥6/月全专线入门 + ¥45/100GB 不限时备胎
 
-**山海SBS** 走小流量全专线路线：**月付 ¥6 给到 45GB**，另有 **¥45/100GB 不限时套餐**。平时主要查资料、收邮件和轻量问 AI，45GB 足够整月使用且享专线低丢包。我个人十分推荐把它的不限时包放进 Clash 备用策略组防主力断网，更多按量方案对比见[按量计费机场选购指南](/posts/anliang-jifei-jichang/)。
+**山海机场** 走小流量全专线路线：**月付 ¥6 给到 45GB**，另有 **¥45/100GB 不限时套餐**。平时主要查资料、收邮件和轻量问 AI，45GB 足够整月使用且享专线低丢包。我个人十分推荐把它的不限时包放进 Clash 备用策略组防主力断网，更多按量方案对比见[按量计费机场选购指南](/posts/anliang-jifei-jichang/)。
 
-<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往山海SBS官网注册</a>
+<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往山海机场官网注册</a>
 
 ### 青云梯：¥8/月 60GB IPLC 专线，学生科研刚需
 
 **青云梯** 入门 **¥8/月（60GB/月）**，另设 **¥68/150GB 不限时套餐**，依托 **IPLC 专线**保证学术文献检索、GitHub 拉取与晚高峰图书馆 Wi-Fi 下的低延迟响应（¥0.133/GB）。预算严格卡在 10 元内的高校用户可重点匹配，更多校园实测见[学生党高性价比机场2026-2027专题](/posts/xueshengdang-jichang-2026/)。
 
-<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往青云梯官网注册</a>
+<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往青云梯官网注册</a>
 
 ### 8.9～15元边界补充：新协议与特色备选
 
 - **极速cloud（¥8.90/月，100GB）**：多线 BGP 三网优化，10元内百G均衡中转。<a href="https://august.jsjc456789.com" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往极速cloud官网</a>
 - **yakit（¥10/月，200GB）**：Hysteria2 + AnyTLS 1Gbps 全速，海外网盘与开源镜像拉取利器。<a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往yakit官网</a>
 - **光速云 / 52kok（均为 ¥15/月，120GB）**：前者主打 Hysteria2+AnyTLS 高速并发（<a href="https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 光速云官网</a>）；后者提供 IEPL 住宅 IP 节点，适合 YouTube 4K 与流媒体解锁（<a href="https://hyy.52kok.cn/#/register?code=K6h5VWw2" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 52kok官网</a>）。
-- **哆啦A梦 / 鲲鹏加速**：前者 ¥10/月（100GB）侧重 IEPL 游戏低延迟（<a href="https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 哆啦A梦官网</a>）；后者 ¥12/月（99GB）主打企业 IPLC 原生住宅 IP，适合看重 IP 纯净度的风控业务（<a href="https://kunpengjiasu.com/#/register?code=QAo8sMhc" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 鲲鹏加速官网</a>）。
+- **哆啦A梦 / 鲲鹏加速**：前者 ¥10/月（100GB）侧重 IEPL 游戏低延迟（<a href="https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 哆啦A梦官网</a>）；后者 ¥12/月（99GB）主打企业 IPLC 原生住宅 IP，适合看重 IP 纯净度的风控业务（<a href="https://kunpengjiasu.com/#/register?code=DlQpMn0W" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 鲲鹏加速官网</a>）。
 - **云界线（¥19.88/月，100GB，优惠码 `yjx888` 首单8折约 ¥15.9）**：全专线 1.0 倍率、晚高峰不限速不限设备，首单折后贴近 15 元线备选。<a href="https://yiyige163.yunjiexianaff.com/#/?code=cTclFZc7" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往云界线官网注册</a>
 
 ## 年付风控、防偷跑设置与避坑验货清单
@@ -111,7 +111,7 @@ legacyPath: "/posts/pianyi-jichang-2026.html"
 <strong>高危跑路避坑预警（严禁充值）：</strong>根据2026年持续追踪记录，<strong>奈云</strong>已于2026年6月彻底失联跑路；与其同主体的<strong>隐云</strong>目前处于高危预警状态，存在极高连带停服风险。遇到任何「5元无限流量」「永久会员」广告请直接绕道。
 </div>
 
-购买 45GB～60GB 小流量专线套餐时，最容易踩的坑是**客户端开了 Global（全局模式）**，导致国内 B 站视频、网盘下载和系统更新全走海外节点，几天就把月流量跑空。导入订阅后务必切换至 **Rule（规则分流模式）**（具体配置步骤可参考[新手完全入门指南](/posts/tutorials-2026/)），并配合[在线测速与 IP/DNS 检测工具](/tools/)及[39家机场天梯排行榜](/rankings/)完成 5 分钟验货：
+购买 45GB～60GB 小流量专线套餐时，最容易踩的坑是**客户端开了 Global（全局模式）**，导致国内 B 站视频、网盘下载和系统更新全走海外节点，几天就把月流量跑空。导入订阅后务必切换至 **Rule（规则分流模式）**（具体配置步骤可参考[新手完全入门指南](/posts/tutorials-2026/)），并配合[在线测速与 IP/DNS 检测工具](/tools/)及[48家机场天梯排行榜](/rankings/)完成 5 分钟验货：
 
 ```text
 [便宜机场购买后 5 分钟自检清单]
@@ -133,10 +133,10 @@ legacyPath: "/posts/pianyi-jichang-2026.html"
 A：可以。极连云、速界、瞬云、青云梯等均实测支持主流 AI 工具。使用时要注意选原生 IP 节点；若遇热门共享节点偶发风控报错，切到日本、台湾、德国或标注 AI 原生的专线节点即可恢复。
 
 **Q：月付 ¥10 以下的机场到底靠谱吗？**
-A：重点看低价是否符合成本逻辑。极连云年付轻量（¥6.4/月）、速界年付（¥7.5/月）、瞬云年付（¥8.25/月）是靠年付压低专线均价；山海SBS（¥6/45GB）与青云梯（¥8/60GB）是靠小流量保 IPLC 品质；九云（¥6/150GB）与 yakit（¥10/200GB）则是中转或 Hysteria2 协议降本，均可按需选择。
+A：重点看低价是否符合成本逻辑。极连云年付轻量（¥6.4/月）、速界年付（¥7.5/月）、瞬云年付（¥8.25/月）是靠年付压低专线均价；山海机场（¥6/45GB）与青云梯（¥8/60GB）是靠小流量保 IPLC 品质；九云（¥6/150GB）与 yakit（¥10/200GB）则是中转或 Hysteria2 协议降本，均可按需选择。
 
 **Q：学生党预算最低怎么搭配最稳？**
-A：先买一个月极连云（用码 `JLY888` 实付 ¥12.4）或青云梯 ¥8 月付测试本地校园网；稳定后转极连云轻量年付（¥6.4/月）或速界年付（¥7.5/月），再花 ¥45 备一个山海SBS 100GB 不限时备胎，月均不到 10 元即可实现双专线冗余。
+A：先买一个月极连云（用码 `JLY888` 实付 ¥12.4）或青云梯 ¥8 月付测试本地校园网；稳定后转极连云轻量年付（¥6.4/月）或速界年付（¥7.5/月），再花 ¥45 备一个山海机场 100GB 不限时备胎，月均不到 10 元即可实现双专线冗余。
 
 **Q：Hysteria2 便宜大流量机场和 IPLC 专线到底差在哪？**
 A：Hysteria2 基于 UDP QUIC，在公网丢包环境下跑分极高，但容易被校园网或移动晚高峰 UDP QoS 限速；IEPL/IPLC 专线走物理内网跨境通道，延迟抖动极小且不受公网 UDP 干扰。

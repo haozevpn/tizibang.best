@@ -2,21 +2,21 @@
 title: "边缘节点EdgeNova评测 | 3天退款与不限设备解析"
 seoTitle: "边缘节点 EdgeNova 怎么样 2026-2027｜3天无理由退款、BGP/IPLC与自研客户端分析"
 description: "2026-2027边缘节点(EdgeNova)档案分析：拆解¥16/月100GB（¥0.16/GB）定价逻辑、BGP中转+IPLC/IEPL优化与自研客户端体验，重点评估3天无理由退款与不限设备数在试错中的价值。"
-quickAnswer: "边缘节点（EdgeNova）位列资料收录区#18，¥16/月含100GB（¥0.160/GB），结合BGP边缘接入、IPLC/IEPL优化与自研客户端，核心优势是支持新手3天无理由退款且不限设备数，试错门槛较低。"
+quickAnswer: "边缘节点（EdgeNova）位列资料收录区#9，¥16/月含100GB（¥0.160/GB），结合BGP边缘接入、IPLC/IEPL优化与自研客户端，核心优势是支持新手3天无理由退款且不限设备数，试错门槛较低。"
 keywords: "边缘节点,EdgeNova,3天无理由退款机场,自研客户端机场,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"
 tags: ["边缘节点", "品牌评测", "IPLC专线", "自研客户端", "不限设备"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3000字"
 ---
 
-选机场时很多新手最担心“付款后本地宽带跑不动却无法退费”。位列「梯子榜」[39家完整天梯排行榜](/rankings/) 第 #18 位的 **边缘节点（EdgeNova）**，核心定价 **¥16/月（100GB/月）**，并罕见地同时提供**新手 3 天无理由退款**、**不限设备数量**和**自研客户端**。按本站 [评测方法论与排序规则](/methodology/)，它归属**资料收录区（#9–#37）**：下文基于官方规格、BGP 边缘接入+IPLC/IEPL 优化机理、单位成本与买方反馈进行分析，不杜撰 30 天实机跑分日志。
+选机场时很多新手最担心“付款后本地宽带跑不动却无法退费”。位列「梯子榜」[48家完整天梯排行榜](/rankings/) 第 #18 位的 **边缘节点（EdgeNova）**，核心定价 **¥16/月（100GB/月）**，并罕见地同时提供**新手 3 天无理由退款**、**不限设备数量**和**自研客户端**。按本站 [评测方法论与排序规则](/methodology/)，它归属**资料收录区（#9–#48）**：下文基于官方规格、BGP 边缘接入+IPLC/IEPL 优化机理、单位成本与买方反馈进行分析，不杜撰 30 天实机跑分日志。
 
 <div class="info-box">
 <strong>档案与关联说明：</strong>EdgeNova 属于老牌资料收录档案（有关它与 Edge-X 概念差异可见<a href="/posts/edge-x-review-2026/">Edge-X 与边缘节点解析</a>）。虽支持 3 天退款保障，仍建议仅开通<strong>单月套餐</strong>在 48 小时内集中验证后再决定是否留用。
@@ -30,7 +30,7 @@ wordCount: "约3000字"
 
 <div class="article-cta">
   <h3>边缘节点 EdgeNova 官方注册与档案参数</h3>
-  <p>资料收录区 #18｜¥16/月（100GB）｜BGP 中转 + IPLC/IEPL 优化｜自研客户端 · 不限设备 · 3天无理由退款</p>
+  <p>资料收录区 #9｜¥16/月（100GB）｜BGP 中转 + IPLC/IEPL 优化｜自研客户端 · 不限设备 · 3天无理由退款</p>
   <a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" class="btn" target="_blank" rel="sponsored nofollow noopener noreferrer">前往边缘节点 EdgeNova 官网注册 →</a>
 </div>
 
@@ -50,7 +50,7 @@ wordCount: "约3000字"
 | 品牌名称 | 梯队分类 | 月付 / 流量 | 每 GB 单价 | 核心卖点对比 | 官方通道 / 评测 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **边缘节点 EdgeNova** | 资料收录 #18 | ¥16（100GB） | ¥0.160/GB | BGP+IPLC/IEPL · 自研端 · **3天退款** · 不限设备 | <a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">EdgeNova官网</a> |
-| **便捷云** | 资料收录 #22 | ¥22（120GB） | ¥0.183/GB | IPLC/IEPL+BGP · 200M/400M/不限速 · 3天退款 | [便捷云档案](/posts/bianjiecloud-review-2026/) |
+| **边界云** | 资料收录 #17 | ¥22（120GB） | ¥0.183/GB | IPLC/IEPL+BGP · 200M/400M/不限速 · 3天退款 | [边界云档案](/posts/bianjiecloud-review-2026/) |
 | **速界** | 编辑实测 #5 | ¥15（120GB） | ¥0.125/GB | 自研客户端 · 年付 ¥90（8.9 分） | [速界评测](/posts/sujie-review-2026/) · <a href="https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7" target="_blank" rel="sponsored nofollow noopener noreferrer">官网</a> |
 | **极连云 JLY VIP** | 编辑实测 #1 | ¥15.5（100GB） | ¥0.124/GB（8折） | 全 IEPL/IPLC 物理专线 · 1.0 倍率（9.4 分） | [极连云评测](/posts/jilianyun-review-2026/) · <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">官网</a> |
 

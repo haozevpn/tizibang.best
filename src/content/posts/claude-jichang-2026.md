@@ -48,7 +48,7 @@ wordCount: "约7700字"
 | **大佬云** | IPLC/IEPL旗舰专线<br>SS · Trojan · VLESS | ¥19.99/月(100GB) | 99.9% SLA保障，单节点2.5Gbps峰值，高并发Claude Code极稳 | `DLY666`<br>（阶梯折扣） | **9.3** · <a href="https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY" target="_blank" rel="sponsored nofollow noopener noreferrer">大佬云注册</a> |
 | **神行加速** | BGP三网优化专线<br>VLESS协议 | ¥19.88/月(100GB) | 50+原生IP节点池，1.0倍率不限设备，适合多账号独立隔离 | 季付9折<br>年付8折 | **8.8** · <a href="https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn" target="_blank" rel="sponsored nofollow noopener noreferrer">神行加速官网</a> |
 | **边缘节点(EdgeNova)** | 老牌IPLC/IEPL专线 | ¥16/月起(100GB) | 支持3天无理由退款，不限设备，美西节点纯净度佳 | 官网直享 | **8.8** · <a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点注册</a> |
-| **鲲鹏加速** | 企业IPLC原生住宅IP | ¥12/月起(99GB) | 低价入门原生住宅方案，适合轻度网页对话与备用线路 | 官网直享 | **8.7** · <a href="https://kunpengjiasu.com/#/register?code=QAo8sMhc" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速注册</a> |
+| **鲲鹏加速** | 企业IPLC原生住宅IP | ¥12/月起(99GB) | 低价入门原生住宅方案，适合轻度网页对话与备用线路 | 官网直享 | **8.7** · <a href="https://kunpengjiasu.com/#/register?code=DlQpMn0W" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速注册</a> |
 | **灯塔机场** | IEPL南北双通道 + 住宅家宽IP | ¥22/月起(150GB) | 南北双入口容灾加家宽IP出口，适合跨网办公开发者 | 官网直享 | **8.9** · <a href="https://www.dengta12.com/reg?ref=Fz0wIDwv" target="_blank" rel="sponsored nofollow noopener noreferrer">灯塔机场注册</a> |
 
 ## 主力防封 Claude 机场深度评测与分层选型

@@ -2,21 +2,21 @@
 title: "九云机场评测 | 6元150G的VLESS与内网专线解析"
 seoTitle: "九云机场怎么样 2026-2027｜¥6/月150GB与VLESS中转/IEPL外贸隔离机制解读"
 description: "2026-2027九云机场档案评测：剖析¥6/月150GB（单GB低至¥0.04）的极低单价逻辑、VLESS中转与IEPL外贸大内网隔离防泄密机制，对比极速cloud与极连云并给出月付试错建议。"
-quickAnswer: "九云机场位列梯子榜资料收录区#16，以¥6/月150GB（¥0.040/GB）成为门槛极低的大流量方案，主打VLESS中转、IEPL外贸大内网隔离与多设备在线；低价档对晚高峰并发较敏感，建议先买单月自测。"
+quickAnswer: "九云机场位列梯子榜资料收录区#21，以¥6/月150GB（¥0.040/GB）成为门槛极低的大流量方案，主打VLESS中转、IEPL外贸大内网隔离与多设备在线；低价档对晚高峰并发较敏感，建议先买单月自测。"
 keywords: "九云机场,九云机场评测,VLESS中转,6元便宜机场,2027机场推荐"
 priority: "P2"
 category: "budget"
 badgeLabel: "品牌档案评测"
 tags: ["九云机场", "品牌评测", "VLESS", "IEPL专线", "便宜机场推荐"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3000字"
 ---
 
-在超低预算与应急备用方案的讨论中，**九云机场**以 **¥6/月 · 150GB/月** 的激进定价进入不少用户视野，现列「梯子榜」[39家完整天梯排行榜](/rankings/) 第 #16 位。依照本站 [评测方法论与排序规则](/methodology/)，九云机场归入**资料收录区（#9–#37）**。本文不虚构 30 天跨网测速数据，而是从官方规格、每 GB 成本底线、VLESS 中转与大内网隔离机理以及买方反馈出发，拆解它的真实定位与选型界限。
+在超低预算与应急备用方案的讨论中，**九云机场**以 **¥6/月 · 150GB/月** 的激进定价进入不少用户视野，现列「梯子榜」[48家完整天梯排行榜](/rankings/) 第 #21 位。依照本站 [评测方法论与排序规则](/methodology/)，九云机场归入**资料收录区（#9–#48）**。本文不虚构 30 天跨网测速数据，而是从官方规格、每 GB 成本底线、VLESS 中转与大内网隔离机理以及买方反馈出发，拆解它的真实定位与选型界限。
 
 <div class="info-box">
 <strong>档案评估口径提醒：</strong>资料收录区产品以官方规格、协议机理和用户反馈整理为核心依据。超低价大流量套餐对同节点并发极敏感，务必<strong>先花 ¥6 买单月体验本地晚高峰</strong>，切勿贸然购买多年包。
@@ -30,7 +30,7 @@ wordCount: "约3000字"
 
 <div class="article-cta">
   <h3>九云机场 官方档案与注册通道</h3>
-  <p>资料收录区 #16｜¥6/月（150GB/月）｜VLESS 中转（IEPL 外贸内网）｜大内网隔离防泄密 · 多设备同时在线</p>
+  <p>资料收录区 #21｜¥6/月（150GB/月）｜VLESS 中转（IEPL 外贸内网）｜大内网隔离防泄密 · 多设备同时在线</p>
   <a href="https://daoyi.jiuyyq.com" class="btn" target="_blank" rel="sponsored nofollow noopener noreferrer">前往九云机场官网注册（建议单月试用） →</a>
 </div>
 
@@ -49,10 +49,10 @@ wordCount: "约3000字"
 
 | 品牌名称 | 梯队分类 | 起步价 / 流量 | 每 GB 单价 | 核心协议与特性 | 官方通道 / 评测 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **九云机场** | 资料收录 #16 | **¥6（150GB）** | ¥0.040/GB | VLESS 中转 · IEPL 大内网隔离 · 多设备 | <a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云机场官网</a> |
-| **极速cloud** | 资料收录 #15 | ¥8.90（100GB） | ¥0.089/GB | 多线 BGP 三网优化 · 流媒体/AI 解锁 | [极速cloud档案](/posts/jisucloud-review-2026/) |
+| **九云机场** | 资料收录 #21 | **¥6（150GB）** | ¥0.040/GB | VLESS 中转 · IEPL 大内网隔离 · 多设备 | <a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云机场官网</a> |
+| **极速cloud** | 资料收录 #20 | ¥8.90（100GB） | ¥0.089/GB | 多线 BGP 三网优化 · 流媒体/AI 解锁 | [极速cloud档案](/posts/jisucloud-review-2026/) |
 | **极连云 JLY VIP** | 编辑实测 #1 | ¥15.5（100GB）<br>轻量年付 ¥96/年 | ¥0.124/GB（8折） | IEPL/IPLC 物理专线 · 1.0 倍率（9.4 分） | [极连云评测](/posts/jilianyun-review-2026/) · <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">官网</a> |
-| **大佬云** | 编辑实测 #4 | ¥19.99（100GB） | ¥0.200/GB | 旗舰 IPLC/IEPL · 99.9% SLA · 2.5Gbps | [大佬云评测](/posts/dalaoyun-review-2026/) · <a href="https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY" target="_blank" rel="sponsored nofollow noopener noreferrer">官网</a> |
+| **大佬云** | 编辑实测 #7 | ¥19.99（100GB） | ¥0.200/GB | 旗舰 IPLC/IEPL · 99.9% SLA · 2.5Gbps | [大佬云评测](/posts/dalaoyun-review-2026/) · <a href="https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY" target="_blank" rel="sponsored nofollow noopener noreferrer">官网</a> |
 
 总结选择逻辑：预算极低、看重 150GB 大配额或当应急备线，**九云机场**极具价格诱惑力；如果对外贸主号、高频 AI 编程或晚高峰稳定性有刚性要求，则推荐叠加 `JLY888` 长期 8 折码入手 **极连云**（轻量年付折后仅约 ¥6.4/月）或选择 99.9% SLA 的 **大佬云**。切勿贪图来路不明的 2 元“无限流”站点（如已跑路「奈云」及高危「隐云」，避坑详情见[机场跑路应急指南](/posts/jichang-paolu-zenmeban/)）。
 

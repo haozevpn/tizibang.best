@@ -106,7 +106,7 @@ Speedtest 默认开启 8 至 16 线程并发测速，即便单连接只有 30Mbp
     <li><strong>IEPL 低延迟机皇</strong>：<a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">极连云注册通道</a>（优惠码 <code>JLY888</code> 长期8折）</li>
     <li><strong>大带宽性价比之选</strong>：<a href="https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7" target="_blank" rel="sponsored nofollow noopener noreferrer">速界注册通道</a>（优惠码 <code>sujie888</code>）</li>
   </ul>
-  <p>更多折扣码与 39 家完整天梯排行，可查看 <a href="/coupons/">最新优惠码汇总</a> 与 <a href="/rankings/">完整机场天梯榜</a>。</p>
+  <p>更多折扣码与 48 家完整天梯排行，可查看 <a href="/coupons/">最新优惠码汇总</a> 与 <a href="/rankings/">完整机场天梯榜</a>。</p>
 </div>
 
 ## 四、同梯队千兆阵营备选与差异化补充

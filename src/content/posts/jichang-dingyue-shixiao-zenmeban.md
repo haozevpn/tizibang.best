@@ -112,14 +112,14 @@ proxy-groups:
 | **快狸** | IPLC 专线 + 自研傻瓜式客户端，免 Clash 配置与手动换链 | ¥18/月(100GB/月)，不限设备 | 自研客户端内建动态网关；解锁 ChatGPT / Netflix / Disney+ | `kl888` / `KL20`（8.5折）；**9.0** | <a href="https://yyo649929.kuailiaff.com/#/register?code=G56QwHto" target="_blank" rel="sponsored nofollow noopener noreferrer">快狸官网</a> |
 | **速界** | 高速大带宽 + 自研客户端，多域自动切换，不限设备 | ¥15/月(120GB/月)；年付 ¥90(≈¥7.5/月) | 主流加密协议；解锁主流流媒体与 AI 工具 | `sujie888`；综合 **8.9** | <a href="https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7" target="_blank" rel="sponsored nofollow noopener noreferrer">速界官网</a> ｜ [评测](/posts/sujie-review-2026/) |
 | **瞬云** | Anycast 智能多入口专线，全节点无倍率不虚标 | ¥15/月(120GB/月)；年付 ¥99(≈¥8.25/月) | 多入口高可用容灾；解锁 ChatGPT / Netflix | 综合 **8.8** | <a href="https://ddd.jichang.best/#/register?code=o4I4kToe" target="_blank" rel="sponsored nofollow noopener noreferrer">瞬云官网</a> ｜ [评测](/posts/shunyun-review-2026/) |
-| **山海SBS**（备用） | 全专线接入，适合作为防失联应急备份 | ¥6/月起(45GB/月)；不限时 ¥45/100GB | 全专线高性价比不限时备用 | 按量永久有效 | <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS官网</a> |
-| **青云梯**（备用） | IPLC 专线备用池，兼顾低价月付与不限时 | ¥8/月起(60GB/月)；不限时 ¥68/150GB | 稳定 IPLC 通道，应急找回主力新域 | 不限时首选备用 | <a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯官网</a> |
+| **山海机场**（备用） | 全专线接入，适合作为防失联应急备份 | ¥6/月起(45GB/月)；不限时 ¥45/100GB | 全专线高性价比不限时备用 | 按量永久有效 | <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场官网</a> |
+| **青云梯**（备用） | IPLC 专线备用池，兼顾低价月付与不限时 | ¥8/月起(60GB/月)；不限时 ¥68/150GB | 稳定 IPLC 通道，应急找回主力新域 | 不限时首选备用 | <a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯官网</a> |
 
 若看重试错保障，也可选择支持 3 天无理由退款的**边缘节点(EdgeNova)**（¥16/月起 100GB/月，<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点注册</a>），或查阅[2026-2027 稳定机场综合推荐](/posts/wending-jichang-2026/)与[不限时按量计费机场汇总](/posts/buxianshi-jichang-2026/)配置双线容灾。
 
 <div class="article-cta">
 <h3>梯子榜主备容灾组合建议</h3>
-<p>主力建议选择 <strong>极连云 JLY VIP</strong>（优惠码 <code>JLY888</code> 享8折）或 <strong>大佬云</strong>（优惠码 <code>DLY666</code>）；同时备一套 <strong>山海SBS</strong>（¥45/100GB 不限时）或 <strong>青云梯</strong>（¥68/150GB 不限时），即使主力面板换域也能秒级上线取回新地址。</p>
+<p>主力建议选择 <strong>极连云 JLY VIP</strong>（优惠码 <code>JLY888</code> 享8折）或 <strong>大佬云</strong>（优惠码 <code>DLY666</code>）；同时备一套 <strong>山海机场</strong>（¥45/100GB 不限时）或 <strong>青云梯</strong>（¥68/150GB 不限时），即使主力面板换域也能秒级上线取回新地址。</p>
 </div>
 
 ## 六、机场订阅失效常见问答（FAQ）

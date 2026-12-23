@@ -1,22 +1,22 @@
 ---
 title: "榴莲云机场评测 | 140GB大包月IPLC 2.5Gbps专线解读"
 seoTitle: "榴莲云机场评测 | ¥24含140GB物理专线与阶梯折扣分析 2026-2027"
-description: "2026-2027年榴莲云机场档案分析：归属梯子榜资料收录区#11，基于官方规格与社区反馈整理。¥24/月起享140GB流量与全IPLC物理专线（峰值2.5Gbps），原生IP解锁Netflix与ChatGPT，附季付9折/年付8折单价测算。"
-quickAnswer: "榴莲云位列梯子榜资料收录区 #11，定位中大流量全 IPLC 物理专线：月付 ¥24 含 140GB（峰值 2.5Gbps），原生 IP 解锁 Netflix 与 ChatGPT，季付 9 折、年付 8 折后折合约 ¥19.2/月，建议先单月测试验证。"
+description: "2026-2027年榴莲云机场档案分析：归属梯子榜资料收录区#16，基于官方规格与社区反馈整理。¥24/月起享140GB流量与全IPLC物理专线（峰值2.5Gbps），原生IP解锁Netflix与ChatGPT，附季付9折/年付8折单价测算。"
+quickAnswer: "榴莲云位列梯子榜资料收录区 #16，定位中大流量全 IPLC 物理专线：月付 ¥24 含 140GB（峰值 2.5Gbps），原生 IP 解锁 Netflix 与 ChatGPT，季付 9 折、年付 8 折后折合约 ¥19.2/月，建议先单月测试验证。"
 keywords: "榴莲云,榴莲云机场,榴莲云评测,IPLC专线,大流量机场,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"
 tags: ["榴莲云", "品牌评测", "IPLC专线", "2.5Gbps", "原生IP"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3100字"
 ---
 
-> **评测口径说明**：按照「梯子榜 (tizibang.best)」[评测方法论](/methodology/)，**榴莲云**属于 [39家完整天梯排行榜](/rankings/) **资料收录区（#9–#37，当前位列 #11）**。本文严格依据其公开套餐配置、IPLC 专线架构、每 GB 成本账本、协议适应性及买家反馈做客观剖析，**不虚构实测跑分日志**，建议读者先通过**单月购买**验证自身宽带晚高峰适配度。
+> **评测口径说明**：按照「梯子榜 (tizibang.best)」[评测方法论](/methodology/)，**榴莲云**属于 [48家完整天梯排行榜](/rankings/) **资料收录区（#9–#48，当前位列 #11）**。本文严格依据其公开套餐配置、IPLC 专线架构、每 GB 成本账本、协议适应性及买家反馈做客观剖析，**不虚构实测跑分日志**，建议读者先通过**单月购买**验证自身宽带晚高峰适配度。
 
 主流专线机场大多把入门流量卡在 100GB。对每天看 1～2 小时 4K 流媒体或频繁拉取容器镜像的用户来说，100GB 往往月底吃紧，而直接上 200GB 进阶档预算又跃升到 ¥30 以上。**榴莲云**卡位在中间地带：以 **¥24/月给到 140GB/月** 的全 IPLC 物理专线配置，辅以 **2.5Gbps 峰值带宽**与**原生 IP 解锁**，填补了百元流量焦虑线。
 
@@ -33,7 +33,7 @@ wordCount: "约3100字"
 年付 8 折状态下，榴莲云把 **140GB IPLC 专线**均价拉低至 ¥19.20/月（约 ¥0.137/GB），比许多原价 ¥19.88 却只给 100GB（¥0.199/GB）的入门专线单价更低。但务必牢记：折扣再诱人，首单也应买 ¥24 单月试水，确认本地路由合适后再切季付或年付。
 
 <div class="article-cta">
-  <h3>榴莲云官方档案直达（资料收录区 #11）</h3>
+  <h3>榴莲云官方档案直达（资料收录区 #16）</h3>
   <p>全 IPLC 物理专线架构，单节点峰值 2.5Gbps，原生 IP 解锁 Netflix 与 ChatGPT，¥24/月起享 140GB 充裕流量（季付 9 折 / 年付 8 折），建议先月付体验。</p>
   <a href="https://haibing01.liulianyunaff.com/#/?code=0lnqSPF9" target="_blank" rel="sponsored nofollow noopener noreferrer">前往榴莲云官网查看套餐 →</a>
 </div>
@@ -44,13 +44,13 @@ wordCount: "约3100字"
 2. **2.5Gbps 端口应对大流量并发**：140GB 配额天然适配每周多次看 Netflix 4K、YouTube 4K60fps 或开发期频繁 `git clone` 与 Docker 镜像拉取，宽裕出口可有效防止高峰互相抢占。
 3. **原生 IP 解锁与客户端兼容**：节点落地配置原生属性出口以匹配 Netflix 与 ChatGPT；兼容 Clash Verge Rev、Shadowrocket 与 sing-box，建议用 `Rule` 分流避免国内网盘误耗 140GB 配额（教程见 [Clash Verge 指南](/posts/clash-airport-2026/)）。
 
-## 中高配置横向对比：榴莲云（#11）vs 飞猫云、大佬云、极连云
+## 中高配置横向对比：榴莲云（#16）vs 飞猫云、大佬云、极连云
 
 | 机场名称 | 分级定位 | 月付起步价 / 流量 | 专线与带宽规格 | 折扣与核心特征 | 官网 / 评测 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **榴莲云** | 资料收录区 #11 | ¥24/月 (140GB) | 全 IPLC 物理专线 · 2.5Gbps | 季付9折/年付8折 · 原生解锁 NF/GPT | <a href="https://haibing01.liulianyunaff.com/#/?code=0lnqSPF9" target="_blank" rel="sponsored nofollow noopener noreferrer">榴莲云官网</a> |
+| **榴莲云** | 资料收录区 #16 | ¥24/月 (140GB) | 全 IPLC 物理专线 · 2.5Gbps | 季付9折/年付8折 · 原生解锁 NF/GPT | <a href="https://haibing01.liulianyunaff.com/#/?code=0lnqSPF9" target="_blank" rel="sponsored nofollow noopener noreferrer">榴莲云官网</a> |
 | **飞猫云** | 资料收录区 #12 | ¥25/月 (150GB) | 全物理 IPLC · 2.5Gbps | 不限设备 · 另有 ¥120/200GB 按量包 | [飞猫云评测](/posts/feimaoyun-review-2026/) |
-| **大佬云** | 编辑实测区 Top #4（9.3分） | ¥19.99/月 (100GB) | IPLC/IEPL 旗舰 · 2.5Gbps | 99.9% SLA · 码 `DLY666` · 三协议 | [大佬云评测](/posts/dalaoyun-review-2026/) |
+| **大佬云** | 编辑实测区 Top #7（9.3分） | ¥19.99/月 (100GB) | IPLC/IEPL 旗舰 · 2.5Gbps | 99.9% SLA · 码 `DLY666` · 三协议 | [大佬云评测](/posts/dalaoyun-review-2026/) |
 | **极连云 JLY VIP** | 编辑实测区 Top #1（9.4分） | ¥15.5/月(100GB) / ¥30.5(200GB) | IEPL/IPLC · 1.0 倍率 | `JLY888` 长期8折（200GB 折后 ¥24.4） | [极连云评测](/posts/jilianyun-review-2026/) |
 
 极连云进阶 200GB 档叠加 `JLY888` 8 折后实付约 **¥24.4/月（200GB）**，在大流量实测阵营中依然极具攻击力；而大佬云胜在 99.9% SLA 与三协议。榴莲云更适合作为 **140GB 档位专项备选**，入手首月建议用 [在线测速工具](/tools/) 检查 DNS 泄露并测晚高峰 21:00 稳态速率。

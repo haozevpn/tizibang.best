@@ -18,7 +18,7 @@ wordCount: "约11200字"
 
 在苹果生态里，当你咬牙花几百元买断 Surge Mac 5/6、又在 iOS 端开启订阅后，很快会发现一个现实问题：客户端决定上限，但机场节点的协议兼容度、UDP 转发质量与托管配置规范度，才真正决定了你日常工作的流畅度。不少标榜“百元千兆”的机场在 Clash 或小火箭上跑得飞快，一旦切到 Surge Mac 开启增强模式，要么遇到魔改协议无法导入，要么因为 UDP 丢包导致 Surge Ponte 频繁掉线，甚至出现节点列表里混入大量倍率陷阱、iCloud 多端同步配置错乱的尴尬。
 
-过去半年，我们在 macOS（Apple Silicon M3 Pro）与 iOS 18 环境下，持续使用 Surge 5/6 对市面上近四十家主流机场进行了长连接稳定性、晚高峰丢包率与协议兼容性实测。<strong>如果你追求开箱即用、不折腾订阅转换且全天候挂在后台办公，综合推荐首选「极连云 JLY VIP」（9.4 分）与「大佬云」（9.3 分），其次是纯正 SS 协议低延迟标杆「光年梯 GNT」（9.2 分）。</strong>下文将从 Surge 核心特性拆解、协议选型红线、实测天梯对比以及本地安全转换配置四方面，为你提供一份完整落地的指南。如果希望先横向了解全平台客户端差异，可参考站内的[科学上网工具对比指南](/posts/clients-guide-2026/)与[全站 39 家完整天梯排行榜](/rankings/)。
+过去半年，我们在 macOS（Apple Silicon M3 Pro）与 iOS 18 环境下，持续使用 Surge 5/6 对市面上近四十家主流机场进行了长连接稳定性、晚高峰丢包率与协议兼容性实测。<strong>如果你追求开箱即用、不折腾订阅转换且全天候挂在后台办公，综合推荐首选「极连云 JLY VIP」（9.4 分）与「大佬云」（9.3 分），其次是纯正 SS 协议低延迟标杆「光年梯 GNT」（9.2 分）。</strong>下文将从 Surge 核心特性拆解、协议选型红线、实测天梯对比以及本地安全转换配置四方面，为你提供一份完整落地的指南。如果希望先横向了解全平台客户端差异，可参考站内的[科学上网工具对比指南](/posts/clients-guide-2026/)与[全站 48 家完整天梯排行榜](/rankings/)。
 
 ## 一、为什么 Mac/iOS 重度用户依然离不开 Surge 5/6
 
@@ -147,7 +147,7 @@ FINAL,Proxy,dns-failed
   <ul>
     <li><strong>高危跑路预警（切勿充值）：</strong>曾活跃于低价市场的<strong>奈云</strong>已于 2026 年 6 月彻底失联跑路，其同主体马甲<strong>隐云</strong>目前已被列入高危预警名单，请务必远离任何渠道的充值或续费推销！若不幸遇到线路失联，可参照站内<a href="/posts/jichang-paolu-zenmeban/">机场跑路应急指南</a>及时止损。</li>
     <li><strong>注意节点协议与端口的盲区：</strong>部分主打超低价的机场（如某些 6～10 元区间仅提供小众协议的产品）虽然在 <a href="/posts/shadowrocket-jichang-2026/">Shadowrocket 机场配置</a>里表现不错，但缺乏 Surge 原生配置支持；如果你不想折腾本地转换脚本，直接选极连云、光年梯或大佬云会省事得多。</li>
-    <li><strong>“主备分离”容灾策略：</strong>无论主力机场口碑多好，建议采用“月付/季付主力专线 + 一家不限时按量备用”的组合。例如主力用极连云或大佬云月付，同时买一份极连云 ¥399/600GB 不限时套餐或 <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS</a>（¥45/100GB 不限时）、<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥68/150GB 不限时）作为跨网容灾备线，遇到极端路由波动时 1 秒即可在 Surge 策略组切换恢复。</li>
+    <li><strong>“主备分离”容灾策略：</strong>无论主力机场口碑多好，建议采用“月付/季付主力专线 + 一家不限时按量备用”的组合。例如主力用极连云或大佬云月付，同时买一份极连云 ¥399/600GB 不限时套餐或 <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场</a>（¥45/100GB 不限时）、<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥68/150GB 不限时）作为跨网容灾备线，遇到极端路由波动时 1 秒即可在 Surge 策略组切换恢复。</li>
   </ul>
 </div>
 

@@ -66,7 +66,7 @@ wordCount: "约8700字"
 **4. 特殊协议与极低门槛补充**
 - **Hysteria2 抗丢包**：<a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">yakit</a>（¥10/月起 200GB）搭载 Hysteria2 + AnyTLS 1Gbps 全速，导入后切为 `sing_box` 核心即可跑满弱网带宽。
 - **退款保障与住宅 IP**：<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点 EdgeNova</a>（¥16/月起 100GB）支持 3 天无理由退款且不限设备；<a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云</a>（¥16/月起 120GB，码 `kxy80` 8折）提供 IEPL 原生住宅 IP。
-- **极简备用包**：<a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云机场</a>（¥6/月起 150GB，VLESS 中转）与 <a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥8/月起 60GB，另有 ¥68/150GB 不限时）适合充当备用线路。
+- **极简备用包**：<a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云机场</a>（¥6/月起 150GB，VLESS 中转）与 <a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥8/月起 60GB，另有 ¥68/150GB 不限时）适合充当备用线路。
 
 <div class="article-cta">
   <strong>不知道第一家怎么选？</strong>

@@ -76,11 +76,11 @@ IPLC（International Private Leased Circuit，国际私有租用线路）之所�
 | **快狸** | IPLC 专线 | ¥18/月 (100GB) | 自研傻瓜式客户端，免 Clash 配置 | `kl888` · <a href="https://yyo649929.kuailiaff.com/#/register?code=G56QwHto" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
 | **边缘节点 EdgeNova** | 老牌 IPLC/IEPL | ¥16/月 (100GB) | 支持 3 天无理由退款，不限设备 | <a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
 | **闪电鼠** | IPLC/IEPL | ¥19.88/月 (100GB) | 2.5Gbps 带宽，7×24 在线客服 | <a href="https://haozevpn.shandianshuaff.com/#/?code=htqQLwdu" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
-| **青云梯** | IPLC 专线 | ¥8/月 (60GB) | 门槛极低，含 ¥68/150GB 不限时 | <a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
+| **青云梯** | IPLC 专线 | ¥8/月 (60GB) | 门槛极低，含 ¥68/150GB 不限时 | <a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
 | **可信云** | IEPL 全专线 | ¥16/月 (120GB) | 原生住宅 IP，适配防风控注册 | `kxy80` · <a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
 | **榴莲云** | IPLC 专线 | ¥24/月 (140GB) | 2.5Gbps 物理专线，适合 4K 多屏 | <a href="https://haibing01.liulianyunaff.com/#/?code=0lnqSPF9" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
 
-补充选型建议：排斥手动导入[Clash 配置文件](/posts/clash-jichang-2026/)的新手可直接选快狸；有[AI 上网原生住宅 IP](/posts/ai-online-2026/) 刚需者，可对比可信云与 ¥12/月起的<a href="https://kunpengjiasu.com/#/register?code=QAo8sMhc" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速</a>。此外，部分技术讨论中常提及 **寰宇云** 与 **Edge-X**，两者在多线企业路由架构上具备参考特性，但目前均未开放标准个人评测与公开直连体系；追求同等边缘节点冗余与可退款保障的用户，建议优先体验已收录的 **边缘节点 EdgeNova**，或查阅[完整机场天梯排行榜](/rankings/)与[优惠码汇总中心](/coupons/)。
+补充选型建议：排斥手动导入[Clash 配置文件](/posts/clash-jichang-2026/)的新手可直接选快狸；有[AI 上网原生住宅 IP](/posts/ai-online-2026/) 刚需者，可对比可信云与 ¥12/月起的<a href="https://kunpengjiasu.com/#/register?code=DlQpMn0W" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速</a>。此外，部分技术讨论中常提及 **寰宇云** 与 **Edge-X**，两者在多线企业路由架构上具备参考特性，但目前均未开放标准个人评测与公开直连体系；追求同等边缘节点冗余与可退款保障的用户，建议优先体验已收录的 **边缘节点 EdgeNova**，或查阅[完整机场天梯排行榜](/rankings/)与[优惠码汇总中心](/coupons/)。
 
 <div class="article-cta">
 <h3>想立即测试本地宽带下的真 IPLC 专线表现？</h3>

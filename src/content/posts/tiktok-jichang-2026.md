@@ -90,7 +90,7 @@ TikTok 客户端会同步比对 GPS 坐标、附近 Wi-Fi 列表、系统时区�
 - **神行加速**：BGP 三网优化专线（VLESS），50+ 原生 IP 节点，¥19.88/月（100GB，1.0 倍率不限设备，季付 9 折/年付 8 折）。注册：<a href="https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn" target="_blank" rel="sponsored nofollow noopener noreferrer">神行加速官网</a>
 - **可信云**：IEPL 全专线配原生住宅 IP，¥16/月（120GB），优惠码 `kxy80` 可享 8 折。注册：<a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云官网</a>
 - **灯塔机场**：¥22/月（150GB），IEPL 南北双通道搭配住宅家宽 IP，兼顾南方电信与北方联通。注册：<a href="https://www.dengta12.com/reg?ref=Fz0wIDwv" target="_blank" rel="sponsored nofollow noopener noreferrer">灯塔机场官网</a>
-- **鲲鹏加速 & 52kok**：15 元以内原生住宅入门首选，<a href="https://kunpengjiasu.com/#/register?code=QAo8sMhc" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速</a>（¥12/月 99GB 企业 IPLC 原生住宅）与 <a href="https://hyy.52kok.cn/#/register?code=K6h5VWw2" target="_blank" rel="sponsored nofollow noopener noreferrer">52kok</a>（¥15/月 120GB IEPL 住宅 IP）。
+- **鲲鹏加速 & 52kok**：15 元以内原生住宅入门首选，<a href="https://kunpengjiasu.com/#/register?code=DlQpMn0W" target="_blank" rel="sponsored nofollow noopener noreferrer">鲲鹏加速</a>（¥12/月 99GB 企业 IPLC 原生住宅）与 <a href="https://hyy.52kok.cn/#/register?code=K6h5VWw2" target="_blank" rel="sponsored nofollow noopener noreferrer">52kok</a>（¥15/月 120GB IEPL 住宅 IP）。
 
 <div class="article-cta">
   <h4>2026-2027 TikTok 专线机场快速选择建议</h4>

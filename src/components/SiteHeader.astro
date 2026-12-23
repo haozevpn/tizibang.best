@@ -1,7 +1,6 @@
 ---
 import { NAV_ITEMS, SITE } from '../data/site';
 import ThemeToggle from './ThemeToggle.astro';
-import AffiliateLink from './AffiliateLink.astro';
 
 interface Props {
   currentPath: string;
@@ -17,6 +16,7 @@ const activePath = normalize(currentPath);
     <a class="site-logo" href="/">
       <span class="site-logo-mark" aria-hidden="true">T</span>
       <span>{SITE.name}<span class="site-logo-domain">.best</span></span>
+      <span class="site-edition-pill">{SITE.updatedMonth}</span>
     </a>
 
     <nav class="site-nav" aria-label="主导航">
@@ -91,12 +91,9 @@ const activePath = normalize(currentPath);
     </nav>
 
     <div class="header-actions">
-      <AffiliateLink
-        href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW"
-        class="header-cta"
-      >
-        极连云 8折 ↗
-      </AffiliateLink>
+      <a href="/rankings/" class="header-cta">
+        48家总榜 →
+      </a>
       <ThemeToggle />
     </div>
   </div>

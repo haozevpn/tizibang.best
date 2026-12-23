@@ -257,6 +257,23 @@ img {
   color: var(--accent);
   font-weight: 700;
 }
+.site-edition-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 6px;
+  background: #0f2922;
+  color: #bef264;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+}
+@media (max-width: 1120px) {
+  .site-edition-pill {
+    display: none;
+  }
+}
 
 .header-actions {
   display: flex;
@@ -592,13 +609,44 @@ img {
 .badge-rose, .badge-danger { background: var(--danger-soft); color: var(--danger); }
 .badge-amber { background: var(--orange-soft); color: var(--orange); }
 
-/* ===== Blog Hero (Editorial) ===== */
+/* ===== Blog Hero (Editorial + Technical Grid) ===== */
 .blog-hero {
   border-bottom: 1px solid var(--border);
   background:
+    linear-gradient(to right, color-mix(in srgb, var(--border) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--border) 55%, transparent) 1px, transparent 1px),
     radial-gradient(ellipse 80% 70% at 50% -20%, var(--accent-soft), transparent),
     var(--surface);
-  padding-block: 40px 34px;
+  background-size: 36px 36px, 36px 36px, 100% 100%, 100% 100%;
+  padding-block: 38px 34px;
+}
+.hero-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.hero-badge-lime {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 7px;
+  background: #d9f99d;
+  color: #143624;
+  font-size: 0.78rem;
+  font-weight: 800;
+  border: 1px solid color-mix(in srgb, #65a30d 35%, transparent);
+}
+.hero-badge-sep {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--accent-soft) 85%, var(--surface));
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 750;
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
 }
 .blog-hero-grid {
   display: grid;

@@ -1,7 +1,7 @@
 ---
 title: "Lizione机场档案评测 | ¥10/月BGP专线与流媒体解锁"
 seoTitle: "Lizione机场评测 2026-2027｜¥10/月BGP专线流媒体专项配置与多端导入"
-description: "2026-2027年Lizione机场档案评测：拆解¥10/月100GB BGP专线架构、Netflix与Disney+流媒体解锁专项配置及多端一键导入实操，对照极连云、速界、山海SBS等低预算备选方案。"
+description: "2026-2027年Lizione机场档案评测：拆解¥10/月100GB BGP专线架构、Netflix与Disney+流媒体解锁专项配置及多端一键导入实操，对照极连云、速界、山海机场等低预算备选方案。"
 quickAnswer: "Lizione归属梯子榜收录档案#31，主打¥10/月100GB BGP专线与流媒体专项配置，支持多端一键导入，适合轻度追剧月付试水；重度AI与低抖动需求可对照极连云。"
 keywords: "Lizione,Lizione机场,BGP专线机场,流媒体解锁机场,十元机场,2027机场推荐"
 priority: "P2"
@@ -9,14 +9,14 @@ category: "budget"
 badgeLabel: "品牌档案评测"
 tags: ["Lizione", "BGP专线", "流媒体解锁", "便宜机场推荐", "品牌评测"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3300字"
 ---
 
-在十元月付档位里，多数入门机场仅能满足“打开网页”的基准诉求，遇上 Netflix 非自制剧或 Disney+ 时常因出口被拉黑而报错。列于「梯子榜」[39家完整天梯排行榜](/rankings/) 第 **#31** 位的 **Lizione**，将规格锚定在 **¥10/月（100GB/月）**、**纯正 BGP 专线直达**与**流媒体解锁专项配置**，并支持多端一键导入。按本站 [评测方法论](/methodology/)，Lizione 归入资料收录观察序列，以下基于公开参数与流媒体分流逻辑展开剖析。
+在十元月付档位里，多数入门机场仅能满足“打开网页”的基准诉求，遇上 Netflix 非自制剧或 Disney+ 时常因出口被拉黑而报错。列于「梯子榜」[48家完整天梯排行榜](/rankings/) 第 **#42** 位的 **Lizione**，将规格锚定在 **¥10/月（100GB/月）**、**纯正 BGP 专线直达**与**流媒体解锁专项配置**，并支持多端一键导入。按本站 [评测方法论](/methodology/)，Lizione 归入资料收录观察序列，以下基于公开参数与流媒体分流逻辑展开剖析。
 
 <div class="info-box">
 <strong>档案透明声明：</strong>十元预算机场的晚高峰余量与流媒体解锁刷新频率受并发负载影响大，建议先开通<strong>单月 ¥10 套餐</strong>在 21:00–22:30 实测验证，切忌直接购买长周期年付。
@@ -32,10 +32,10 @@ Lizione 单 GB 名义成本为 **¥0.10**，适合不常下载大型安装包、
 
 | 品牌名称 | 榜单定位 | 线路与核心特色 | 起步资费与流量 | 官方通道 / 评测 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Lizione** | 收录档案 #31 | BGP 专线 · 流媒体优化 · 一键导入 | ¥10/月（100GB） | <a href="https://lizione.vip/#/register?code=Wmf3jYMy" target="_blank" rel="sponsored nofollow noopener noreferrer">前往 Lizione 官网</a> |
+| **Lizione** | 收录档案 #42 | BGP 专线 · 流媒体优化 · 一键导入 | ¥10/月（100GB） | <a href="https://lizione.vip/#/register?code=Wmf3jYMy" target="_blank" rel="sponsored nofollow noopener noreferrer">前往 Lizione 官网</a> |
 | **极连云 JLY VIP** | 实测 Top 1（9.4分） | IEPL/IPLC 物理内网 · 全 1.0 倍率 | ¥15.5/月（100GB）<br>码 `JLY888` 约 ¥12.4 | <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">极连云官网</a>（[测评](/posts/jilianyun-review-2026/)） |
-| **速界** | 实测 Top 5（8.9分） | 高速大带宽 · 免配置自研端 | ¥15/月（120GB）<br>年付 ¥90（≈¥7.5/月） | <a href="https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7" target="_blank" rel="sponsored nofollow noopener noreferrer">速界官网</a>（[测评](/posts/sujie-review-2026/)） |
-| **山海SBS** | 收录档案 #30 | 全专线极低预算 + 不限时按量包 | ¥6/月（45GB）<br>¥45/100GB 不限时 | <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS官网</a>（[档案](/posts/shanhai-review-2026/)） |
+| **速界** | 资料收录 #11 | 高速大带宽 · 免配置自研端 | ¥15/月（120GB）<br>年付 ¥90（≈¥7.5/月） | <a href="https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7" target="_blank" rel="sponsored nofollow noopener noreferrer">速界官网</a>（[测评](/posts/sujie-review-2026/)） |
+| **山海机场** | 收录档案 #41 | 全专线极低预算 + 不限时按量包 | ¥6/月（45GB）<br>¥45/100GB 不限时 | <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场官网</a>（[档案](/posts/shanhai-review-2026/)） |
 
 <div class="article-cta">
   <h3>Lizione 官方通道（¥10/月 · 100GB BGP 流媒体优化）</h3>

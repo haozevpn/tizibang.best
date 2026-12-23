@@ -102,6 +102,12 @@ async function main() {
 
     if (!title) errors.push(`${relPath}: missing <title>`);
     if (!desc) errors.push(`${relPath}: missing meta description`);
+    if (title.includes('2026-2027–2027') || desc.includes('2026-2027–2027')) {
+      errors.push(`${relPath}: corrupted year string 2026-2027–2027`);
+    }
+    if ((title.match(/机场推荐/g) ?? []).length > 2 || (title.match(/梯子推荐/g) ?? []).length > 2) {
+      errors.push(`${relPath}: possible keyword stuffing in <title>: "${title}"`);
+    }
 
     const h1Matches = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];
     if (h1Matches.length !== 1) errors.push(`${relPath}: expected 1 <h1>, found ${h1Matches.length}`);
@@ -239,6 +245,26 @@ async function main() {
   const robotsTxt = await fs.readFile(path.join(DIST_DIR, 'robots.txt'), 'utf-8');
   if (!robotsTxt.includes('User-agent: Bingbot') || !robotsTxt.includes(`Sitemap: ${SITE_URL}/sitemap-index.xml`)) {
     errors.push('robots.txt missing Bingbot directive or Sitemap');
+  }
+
+  const airportsTs = await fs.readFile(path.join(ROOT_DIR, 'src/data/airports.ts'), 'utf-8');
+  const airportArrMatch = airportsTs.match(/export const AIRPORTS: Airport\[\] = (\[[\s\S]*?\n\]);/);
+  if (!airportArrMatch) {
+    errors.push('src/data/airports.ts missing AIRPORTS array');
+  } else {
+    const parsedAirports = JSON.parse(airportArrMatch[1]);
+    if (parsedAirports.length !== 48) {
+      errors.push(`Expected 48 airports in AIRPORTS, found ${parsedAirports.length}`);
+    }
+    parsedAirports.forEach((a, idx) => {
+      if (a.rank !== idx + 1) errors.push(`Airport rank mismatch at index ${idx}: got #${a.rank}`);
+      if (!a.reviewUrl || !knownRoutes.has(a.reviewUrl)) {
+        errors.push(`Airport #${a.rank} (${a.name}) has missing/broken reviewUrl: ${a.reviewUrl}`);
+      }
+      if (!isAffiliateUrl(a.url, affHosts)) {
+        errors.push(`Airport #${a.rank} (${a.name}) URL host not in AFFILIATE_HOSTS: ${a.url}`);
+      }
+    });
   }
 
   const siteTs = await fs.readFile(path.join(ROOT_DIR, 'src/data/site.ts'), 'utf-8');

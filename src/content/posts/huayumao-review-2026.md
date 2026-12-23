@@ -9,14 +9,19 @@ category: "recommendations"
 badgeLabel: "品牌档案评测"
 tags: ["花与猫", "IEPL专线", "流媒体解锁", "大带宽", "品牌评测"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3200字"
 ---
 
-到了 ¥15 月付这一黄金主战区，商家几乎清一色宣传高速不卡。然而进入晚上九点高峰期，实际拉流体验常常因为两件事拉开差距：一是底层到底是不是**全线物理 IEPL 专线**（还是混杂了廉价公网中转充数），二是端口能否提供足够的**大带宽突发吞吐**。位列「梯子榜」[39家完整天梯排行榜](/rankings/) 第 **#35** 位的 **花与猫**，定价 **¥15/月（100GB/月）**，核心卖点正是 **IEPL 物理全专线过境** 与 **晚高峰 4K 流畅播放**。以下结合流媒体拉流机制与 15 元档横向基准展开建档分析。
+
+<div class="info-box">
+<strong>2026-2027 档案并轨更新提示：</strong>在最新 48 家客观核验资料库中，本文对应的通道与品牌名称已正式规范并归档为 <strong><a href="/posts/feiniaojichang-review-2026/">飞鸟机场（#46）</a></strong>。以下历史评测内容保留作参考留档，最新套餐价格与排名请以新版档案及 <a href="/rankings/">48家完整天梯排行榜</a> 为准。
+</div>
+
+到了 ¥15 月付这一黄金主战区，商家几乎清一色宣传高速不卡。然而进入晚上九点高峰期，实际拉流体验常常因为两件事拉开差距：一是底层到底是不是**全线物理 IEPL 专线**（还是混杂了廉价公网中转充数），二是端口能否提供足够的**大带宽突发吞吐**。位列「梯子榜」[48家完整天梯排行榜](/rankings/) 第 **#35** 位的 **花与猫**，定价 **¥15/月（100GB/月）**，核心卖点正是 **IEPL 物理全专线过境** 与 **晚高峰 4K 流畅播放**。以下结合流媒体拉流机制与 15 元档横向基准展开建档分析。
 
 <div class="info-box">
 <strong>档案评估界限：</strong>花与猫属于梯子榜资料收录档案 #35，尚无主榜 30 天连续自动化测速跑分。突发吞吐高度依赖即时共享负载，购买前建议先购<strong>单月 ¥15</strong> 实测你所在运营商晚 21:00 的 4K 拖动响应。
@@ -34,8 +39,8 @@ wordCount: "约3200字"
 | :--- | :--- | :--- | :--- | :--- |
 | **花与猫** | 收录档案 #35 | IEPL 物理全专线 · 大带宽突发 4K | ¥15/月（100GB） | <a href="https://fbinv02.fbaff.cc/auth/register?code=tKfsJoVl" target="_blank" rel="sponsored nofollow noopener noreferrer">前往花与猫官网</a> |
 | **极连云 JLY VIP** | 实测 Top 1（9.4分） | IEPL/IPLC 物理内网 · 全 1.0 倍率不限设备 | ¥15.5/月（100GB）<br>码 `JLY888` 约 ¥12.4 | <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">极连云官网</a>（[测评](/posts/jilianyun-review-2026/)） |
-| **瞬云** | 实测 Top 6（8.8分） | Anycast 智能多入口 · 全 1.0 倍率 | ¥15/月（120GB）<br>年付 ¥99（≈¥8.25/月） | <a href="https://ddd.jichang.best/#/register?code=o4I4kToe" target="_blank" rel="sponsored nofollow noopener noreferrer">瞬云官网</a>（[测评](/posts/shunyun-review-2026/)） |
-| **速界** | 实测 Top 5（8.9分） | 高速大带宽 · 自研客户端免配置 | ¥15/月（120GB）<br>年付 ¥90（≈¥7.5/月） | <a href="https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7" target="_blank" rel="sponsored nofollow noopener noreferrer">速界官网</a>（[测评](/posts/sujie-review-2026/)） |
+| **瞬云** | 实测 Top 4（9.0分） | Anycast 智能多入口 · 全 1.0 倍率 | ¥15/月（120GB）<br>年付 ¥99（≈¥8.25/月） | <a href="https://ddd.jichang.best/#/register?code=o4I4kToe" target="_blank" rel="sponsored nofollow noopener noreferrer">瞬云官网</a>（[测评](/posts/shunyun-review-2026/)） |
+| **速界** | 资料收录 #11 | 高速大带宽 · 自研客户端免配置 | ¥15/月（120GB）<br>年付 ¥90（≈¥7.5/月） | <a href="https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7" target="_blank" rel="sponsored nofollow noopener noreferrer">速界官网</a>（[测评](/posts/sujie-review-2026/)） |
 
 <div class="article-cta">
   <h3>花与猫官网入口（¥15/月 · 100GB IEPL 物理全专线）</h3>

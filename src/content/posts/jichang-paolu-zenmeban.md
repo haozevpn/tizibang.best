@@ -125,7 +125,7 @@ proxy-groups:
 | **光年梯** | 老牌稳健主力 | 资深团队 IPLC 专线，高峰期满速不降 | ¥18/月(110GB) | 不限设备 · SS 协议 | **9.2** |
 | **快狸** | 新手免配置主力 | 全线 IPLC + 自研一键客户端，免配置 | ¥18/月(100GB) | 不限设备 · 自研/Clash | **9.0** |
 | **边缘节点(EdgeNova)** | 试错保障主力/备用 | 老牌 IPLC/IEPL，支持 3 天无理由退款 | ¥16/月(100GB) | 不限设备 · 售后有兜底 | 实测收录 |
-| **山海SBS / 青云梯** | 纯按量应急备用 | 全专线 / IPLC，不限时流量包不过期 | ¥45/100GB 或 ¥68/150GB 不限时 | 按量长期兜底，成本极低 | 实测收录 |
+| **山海机场 / 青云梯** | 纯按量应急备用 | 全专线 / IPLC，不限时流量包不过期 | ¥45/100GB 或 ¥68/150GB 不限时 | 按量长期兜底，成本极低 | 实测收录 |
 
 ### 极连云（高性价比主力 + 不限时大流量备用）
 
@@ -147,7 +147,7 @@ proxy-groups:
 
 ### 退赔兜底与轻量按量备用补充
 
-如果希望把试错风险压到最低，老牌 IPLC/IEPL 服务商 **边缘节点(EdgeNova)** 起步 **¥16/月**（100GB/月），不限设备且明确支持 **3 天无理由退款**（<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">前往边缘节点 EdgeNova 注册</a>）；而单纯用于主线故障时的应急兜底，则推荐 **山海SBS** 的 **¥45/100GB 不限时全专线套餐**（月付 ¥6 起，<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">前往山海SBS注册</a>）或 **青云梯** 的 **¥68/150GB 不限时 IPLC 套餐**（月付 ¥8 起，<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">前往青云梯注册</a>），几十元即可换取全年不断网的安全感。
+如果希望把试错风险压到最低，老牌 IPLC/IEPL 服务商 **边缘节点(EdgeNova)** 起步 **¥16/月**（100GB/月），不限设备且明确支持 **3 天无理由退款**（<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">前往边缘节点 EdgeNova 注册</a>）；而单纯用于主线故障时的应急兜底，则推荐 **山海机场** 的 **¥45/100GB 不限时全专线套餐**（月付 ¥6 起，<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">前往山海机场注册</a>）或 **青云梯** 的 **¥68/150GB 不限时 IPLC 套餐**（月付 ¥8 起，<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">前往青云梯注册</a>），几十元即可换取全年不断网的安全感。
 
 <div class="article-cta">
   <h3>极连云当前优惠</h3>

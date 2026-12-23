@@ -9,14 +9,14 @@ category: "tech-unlock"
 badgeLabel: "品牌档案评测"
 tags: ["灯塔机场", "品牌评测", "IEPL专线", "原生住宅IP", "原生IP"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3000字"
 ---
 
-当不少中低价机场都在以“不限速千兆”和“不限设备”作卖点时，位列「梯子榜」[39家完整天梯排行榜](/rankings/) 第 #19 位的 **灯塔机场** 却反其道而行之：定价 **¥22/月（150GB/月）**，明确标定**最高 300Mbps 峰值**并**限制最多 6 台设备**，主推 **IEPL 南北双通道** 与 **住宅家宽 IP / AI 专属节点**。按照本站 [评测方法论与排序规则](/methodology/)，灯塔机场归属**资料收录区（#9–#37）**；下文依据官方规格、并发隔离机理、单位价格核算与买方反馈，分析这种“主动克制参数”背后的真实价值。
+当不少中低价机场都在以“不限速千兆”和“不限设备”作卖点时，位列「梯子榜」[48家完整天梯排行榜](/rankings/) 第 #19 位的 **灯塔机场** 却反其道而行之：定价 **¥22/月（150GB/月）**，明确标定**最高 300Mbps 峰值**并**限制最多 6 台设备**，主推 **IEPL 南北双通道** 与 **住宅家宽 IP / AI 专属节点**。按照本站 [评测方法论与排序规则](/methodology/)，灯塔机场归属**资料收录区（#9–#48）**；下文依据官方规格、并发隔离机理、单位价格核算与买方反馈，分析这种“主动克制参数”背后的真实价值。
 
 <div class="info-box">
 <strong>资料档案声明：</strong>本文依据灯塔机场公开参数、专线架构原理及买方反馈整理，未编造 30 天自动化压测日志。¥22/月属于中端偏高试错档，建议新用户坚持<strong>先开通单月套餐</strong>验证本地电信/联通双通道体验。
@@ -51,9 +51,9 @@ wordCount: "约3000字"
 | 品牌名称 | 梯队分类 | 月付 / 流量 | 每 GB 成本 | 核心差异化定位 | 官方通道 / 评测 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **灯塔机场** | 资料收录 #19 | **¥22（150GB）** | ¥0.147/GB | IEPL 南北双通道 · 限6设备/300Mbps · 住宅家宽 | <a href="https://www.dengta12.com/reg?ref=Fz0wIDwv" target="_blank" rel="sponsored nofollow noopener noreferrer">灯塔机场官网</a> |
-| **可信云** | 资料收录 #17 | ¥16（120GB） | ¥0.107/GB（8折） | IEPL 60+ 节点 · 原生住宅出口 · 码 `kxy80` | [可信云档案](/posts/kexinyun-review-2026/) |
-| **便捷云** | 资料收录 #22 | ¥22（120GB） | ¥0.183/GB | IPLC/IEPL+BGP · 200M/400M/不限速 · 3天退款 | [便捷云档案](/posts/bianjiecloud-review-2026/) |
-| **大佬云** | 编辑实测 #4 | ¥19.99（100GB） | ¥0.200/GB | 旗舰 IPLC/IEPL · 99.9% SLA · 2.5Gbps 不限设备 | [大佬云评测](/posts/dalaoyun-review-2026/) · <a href="https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY" target="_blank" rel="sponsored nofollow noopener noreferrer">官网</a> |
+| **可信云** | 资料收录 #15 | ¥16（120GB） | ¥0.107/GB（8折） | IEPL 60+ 节点 · 原生住宅出口 · 码 `kxy80` | [可信云档案](/posts/kexinyun-review-2026/) |
+| **边界云** | 资料收录 #15 | ¥22（120GB） | ¥0.183/GB | IPLC/IEPL+BGP · 200M/400M/不限速 · 3天退款 | [边界云档案](/posts/bianjiecloud-review-2026/) |
+| **大佬云** | 编辑实测 #7 | ¥19.99（100GB） | ¥0.200/GB | 旗舰 IPLC/IEPL · 99.9% SLA · 2.5Gbps 不限设备 | [大佬云评测](/posts/dalaoyun-review-2026/) · <a href="https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY" target="_blank" rel="sponsored nofollow noopener noreferrer">官网</a> |
 
 选型结论明确：如果你的设备数在 6 台以内，厌倦了不限设备机场晚高峰的嘈杂抢速，看重**低断线与家宽 AI 稳定环境**，灯塔机场非常贴合；若你设备超多、需要 2.5Gbps 大文件高速拉取或明确 99.9% SLA，则首选实测 9.3 分的 **大佬云**。购前同时注意规避「奈云」「隐云」等高危预警平台（见[防跑路避坑指南](/posts/jichang-paolu-zenmeban/)）。
 

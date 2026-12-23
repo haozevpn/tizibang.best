@@ -122,7 +122,7 @@ rules:
   <h3>2026-2027 综合榜首推荐：极连云 JLY VIP</h3>
   <p>IEPL/IPLC 物理专线 ¥15.5/月起，全节点 1.0 倍率、不限设备，稳定解锁 ChatGPT / Claude / Gemini 与 Netflix 4K。结账输入长期 8 折码 <code>JLY888</code> 实付低至 ¥12.4/月。</p>
   <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">立即前往极连云官网（8折码 JLY888）</a>
-  <p>想对比全部 39 家实测排名，欢迎前往 <a href="/rankings/">39家完整天梯排行榜</a>。</p>
+  <p>想对比全部 39 家实测排名，欢迎前往 <a href="/rankings/">48家完整天梯排行榜</a>。</p>
 </div>
 
 ## 六、 极连云与 2026-2027 机场排行常见问答

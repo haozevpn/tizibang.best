@@ -2,14 +2,14 @@
 title: "99吧机场评测 | SS协议99台设备与¥14.9解析"
 seoTitle: "99吧机场评测 2026-2027｜¥14.9/150GB、99台设备并发与优惠码2026-99分析"
 description: "2026-2027 99吧机场资料档案评测：基于¥14.90/月150GB官方规格与优惠码2026-99，解析Shadowsocks经典协议在老设备与软路由上的低负载优势、99台设备并发上限及轻量直连适用边界。"
-quickAnswer: "99吧位列资料收录区#29，月付¥14.90含150GB（约¥0.099/GB，支持优惠码2026-99），采用SS协议并开放99台设备并发，适合查资料、学术检索及路由器多端轻量挂机；重度4K或高阶AI建议先单月试水。"
+quickAnswer: "99吧位列资料收录区#32，月付¥14.90含150GB（约¥0.099/GB，支持优惠码2026-99），采用SS协议并开放99台设备并发，适合查资料、学术检索及路由器多端轻量挂机；重度4K或高阶AI建议先单月试水。"
 keywords: "99吧,99吧机场,99吧评测,2026-99,SS协议机场,99台设备机场,2027机场推荐"
 priority: "P2"
 category: "budget"
 badgeLabel: "品牌档案评测"
 tags: ["99吧", "品牌评测", "不限设备", "便宜机场推荐", "优惠码"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
@@ -19,7 +19,7 @@ wordCount: "约3000字"
 并不是每个人都追求花哨的新协议或绑定专属 App。不少用户只希望代理能稳定跑在百元老路由器上、兼容所有软件、手机平板挂满也不提示超限，平时专心用来查文献、刷 GitHub。在[梯子榜 39 家排行榜](/rankings/)位列 **#29 的 99吧**，正是以 **¥14.90/月（150GB/月）** 叠加专属优惠码 **`2026-99`**，主打「**SS 协议 + 99 台设备 + 轻量直连与中转优化**」。
 
 <div class="info-box">
-<strong>资料收录口径声明（#29）：</strong>根据梯子榜<a href="/methodology/">评测方法论</a>，99吧归入<strong>资料收录区（#9–#37）</strong>。本文严格基于官方公开规格、Shadowsocks 架构特点、单 GB 成本、优惠码政策与买方反馈编写，<strong>不虚构 30 天实测日志</strong>。轻量直连与中转受地区宽带影响较大，购前建议先买单月验线。
+<strong>资料收录口径声明（#29）：</strong>根据梯子榜<a href="/methodology/">评测方法论</a>，99吧归入<strong>资料收录区（#9–#48）</strong>。本文严格基于官方公开规格、Shadowsocks 架构特点、单 GB 成本、优惠码政策与买方反馈编写，<strong>不虚构 30 天实测日志</strong>。轻量直连与中转受地区宽带影响较大，购前建议先买单月验线。
 </div>
 
 ## 为什么 99吧 在 2026-2027 年仍主打 SS 协议与 99 台设备
@@ -39,8 +39,8 @@ wordCount: "约3000字"
 
 | 品牌名称 | 榜单分区 | 套餐与流量 | 单 GB 成本 | 架构与设备策略 | 官方核验入口 |
 | :--- | :---: | :--- | :---: | :--- | :--- |
-| **99吧** | 资料收录 #29 | ¥14.90/月 (150GB) | **¥0.099** | SS 轻量直连/中转 · **99 设备** · 码 `2026-99` | <a href="https://99ba.net/register?code=Uni7IOJh" target="_blank" rel="sponsored nofollow noopener noreferrer">99吧官网</a> |
-| **机长.best** | 资料收录 #26 | ¥15/月 (120GB) | ¥0.125 | Anycast 多入口 · 不限设备（同源瞬云） | [查看机长.best 档案](/posts/jichangbest-review-2026/) |
+| **99吧** | 资料收录 #32 | ¥14.90/月 (150GB) | **¥0.099** | SS 轻量直连/中转 · **99 设备** · 码 `2026-99` | <a href="https://99ba.net/register?code=Uni7IOJh" target="_blank" rel="sponsored nofollow noopener noreferrer">99吧官网</a> |
+| **机长.best** | 资料收录 #4 | ¥15/月 (120GB) | ¥0.125 | Anycast 多入口 · 不限设备（同源瞬云） | [查看机长.best 档案](/posts/jichangbest-review-2026/) |
 | **极连云 JLY VIP** | 编辑实测 #1 | ¥15.5/月 (100GB) | ¥0.155 | IEPL/IPLC 物理专线 · 码 `JLY888` 8 折 | <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">极连云官网</a>（[测评](/posts/jilianyun-review-2026/)） |
 | **光年梯 GNT** | 编辑实测 #2 | ¥18/月 (110GB) | ¥0.164 | 老牌纯 SS IPLC 专线 · 码 `GNT80` 8 折 | <a href="https://gnt001.gntvipaff.cc/#/?code=j1ufpE44" target="_blank" rel="sponsored nofollow noopener noreferrer">光年梯官网</a>（[测评](/posts/guangnianti-review-2026/)） |
 

@@ -2,21 +2,21 @@
 title: "影子VPN评测 | IEPL经典SS协议与99设备并发解析"
 seoTitle: "影子VPN怎么样 2026-2027｜¥18.80/150GB IEPL专线、SS协议与99台设备并发解读"
 description: "2026-2027影子VPN客观档案评测：核算¥18.80/月150GB（约¥0.125/GB）成本账，解析经典SS协议配IEPL跨境专线在软路由与多终端上的低功耗兼容优势，并说明99台设备并发的防审计边界。"
-quickAnswer: "影子VPN位列资料收录区#21，月付¥18.80含150GB（¥0.125/GB），采用经典SS协议配合IEPL跨境专线，支持高达99台设备同时在线并兼顾流媒体与AI解锁，适合多设备家庭与软路由用户先月付测试。"
+quickAnswer: "影子VPN位列资料收录区#22，月付¥18.80含150GB（¥0.125/GB），采用经典SS协议配合IEPL跨境专线，支持高达99台设备同时在线并兼顾流媒体与AI解锁，适合多设备家庭与软路由用户先月付测试。"
 keywords: "影子VPN,影子机场,99台设备机场,SS协议IEPL专线,2027机场推荐"
 priority: "P2"
 category: "recommendations"
 badgeLabel: "品牌档案评测"
 tags: ["影子VPN", "品牌评测", "IEPL专线", "不限设备", "流媒体解锁"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3000字"
 ---
 
-面对新协议层出不穷的 2026-2027 年，仍然有一批偏重多端兼容与路由器部署的用户专门寻找“经典 SS + 专线”方案。位居「梯子榜」[39家完整天梯排行榜](/rankings/) 第 #21 位的 **影子VPN**，起步价 **¥18.80/月提供 150GB 流量**，采用**经典 SS（Shadowsocks）协议叠加 IEPL 跨境专线**，突出卖点是**支持 99 台设备同时在线**与流媒体、AI 解锁。依据本站 [评测方法论与排序规则](/methodology/)，影子VPN归入**资料收录区（#9–#37）**；本文不编造假冒 30 天跨网测速数据，而是聚焦其协议底座、并发策略与每 GB 成本进行客观剖析。
+面对新协议层出不穷的 2026-2027 年，仍然有一批偏重多端兼容与路由器部署的用户专门寻找“经典 SS + 专线”方案。位居「梯子榜」[48家完整天梯排行榜](/rankings/) 第 #21 位的 **影子VPN**，起步价 **¥18.80/月提供 150GB 流量**，采用**经典 SS（Shadowsocks）协议叠加 IEPL 跨境专线**，突出卖点是**支持 99 台设备同时在线**与流媒体、AI 解锁。依据本站 [评测方法论与排序规则](/methodology/)，影子VPN归入**资料收录区（#9–#48）**；本文不编造假冒 30 天跨网测速数据，而是聚焦其协议底座、并发策略与每 GB 成本进行客观剖析。
 
 <div class="info-box">
 <strong>资料收录说明：</strong>影子VPN属于资料建立档案品牌，尚未进行编辑部满周期实付复测。即便看重其多端并发能力，仍建议新用户先购买<strong>¥18.80 单月套餐</strong>验证本地宽带延迟与目标流媒体解锁表现。
@@ -33,7 +33,7 @@ wordCount: "约3000字"
 
 <div class="article-cta">
   <h3>影子VPN 官方档案与注册通道</h3>
-  <p>资料收录区 #21｜¥18.80/月（150GB）｜经典 SS 协议（IEPL 跨境专线）｜支持 99 台设备在线 · 流媒体与 AI 解锁</p>
+  <p>资料收录区 #22｜¥18.80/月（150GB）｜经典 SS 协议（IEPL 跨境专线）｜支持 99 台设备在线 · 流媒体与 AI 解锁</p>
   <a href="https://www.yingzi03.com/register?code=X7XPN1cS" class="btn" target="_blank" rel="sponsored nofollow noopener noreferrer">前往影子VPN官网查看套餐 →</a>
 </div>
 
@@ -47,7 +47,7 @@ wordCount: "约3000字"
 
 | 品牌名称 | 梯队分类 | 月付 / 流量 | 每 GB 成本 | 协议与并发亮点 | 官方通道 / 评测 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **影子VPN** | 资料收录 #21 | **¥18.80（150GB）** | ¥0.125/GB | 经典 SS + IEPL 专线 · **99 台设备** | <a href="https://www.yingzi03.com/register?code=X7XPN1cS" target="_blank" rel="sponsored nofollow noopener noreferrer">影子VPN官网</a> |
+| **影子VPN** | 资料收录 #22 | **¥18.80（150GB）** | ¥0.125/GB | 经典 SS + IEPL 专线 · **99 台设备** | <a href="https://www.yingzi03.com/register?code=X7XPN1cS" target="_blank" rel="sponsored nofollow noopener noreferrer">影子VPN官网</a> |
 | **光年梯 GNT** | 编辑实测 #2 | ¥18（110GB） | ¥0.131/GB（8折） | 老牌 IPLC · SS 协议低延迟 · 码 `GNT80` | [光年梯评测](/posts/guangnianti-review-2026/) · <a href="https://gnt001.gntvipaff.cc/#/?code=j1ufpE44" target="_blank" rel="sponsored nofollow noopener noreferrer">官网</a> |
 | **极连云 JLY VIP** | 编辑实测 #1 | ¥15.5（100GB） | ¥0.124/GB（8折） | IEPL/IPLC · SS/Trojan · 码 `JLY888`（9.4 分） | [极连云评测](/posts/jilianyun-review-2026/) · <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">官网</a> |
 | **灯塔机场** | 资料收录 #19 | ¥22（150GB） | ¥0.147/GB | IEPL 南北双通道 · 限 6 台设备 · 住宅家宽 | [灯塔机场档案](/posts/dengta-review-2026/) |

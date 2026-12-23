@@ -9,12 +9,17 @@ category: "budget"
 badgeLabel: "品牌档案评测"
 tags: ["机长.best", "品牌评测", "Anycast", "不限设备", "便宜机场推荐"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3200字"
 ---
+
+
+<div class="info-box">
+<strong>2026-2027 档案并轨更新提示：</strong>在最新 48 家客观核验资料库中，本文对应的通道与品牌名称已正式规范并归档为 <strong><a href="/posts/shunyun-review-2026/">瞬云机场（#4）</a></strong>。以下历史评测内容保留作参考留档，最新套餐价格与排名请以新版档案及 <a href="/rankings/">48家完整天梯排行榜</a> 为准。
+</div>
 
 当家里同时挂着电脑、平板、两部手机与客厅电视盒子，或者高校宿舍室友想在**同一局域网共享代理**时，「限制 3 台设备」的机场非常憋屈。位列[梯子榜 39 家排行榜](/rankings/) **#26 的机长.best**，正是以 **¥15/月（120GB/月）** 切入 **Anycast 多入口专线 + BGP 多线智能中转 + 不限同时在线设备** 细分场景。
 

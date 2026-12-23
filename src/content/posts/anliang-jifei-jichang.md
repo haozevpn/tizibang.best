@@ -1,8 +1,8 @@
 ---
 title: "按量计费机场 | 只用不浪费的按量机场"
 seoTitle: "按量计费机场 | 只用不浪费的按量机场 - 2026-2027流量包测算指南"
-description: "2026-2027按量计费与不限时机场深度测算指南：详解月均流量盈亏平衡点与月均消耗对照表，实测推荐极连云¥399/600GB、山海SBS¥45/100GB、青云梯¥68/150GB及飞猫云¥120/200GB流量包，附分流省流配置与跑路避坑建议，帮你用更低成本实现小流量稳定备用。"
-quickAnswer: "月均用量低于 25GB 选按量不限时更划算（盈亏平衡点约 25GB）：轻度备用首选山海SBS ¥45/100GB 或青云梯 ¥68/150GB，主力级长效包选极连云 ¥399/600GB；超 40GB 直接买月付。"
+description: "2026-2027按量计费与不限时机场深度测算指南：详解月均流量盈亏平衡点与月均消耗对照表，实测推荐极连云¥399/600GB、山海机场¥45/100GB、青云梯¥68/150GB及飞猫云¥120/200GB流量包，附分流省流配置与跑路避坑建议，帮你用更低成本实现小流量稳定备用。"
+quickAnswer: "月均用量低于 25GB 选按量不限时更划算（盈亏平衡点约 25GB）：轻度备用首选山海机场 ¥45/100GB 或青云梯 ¥68/150GB，主力级长效包选极连云 ¥399/600GB；超 40GB 直接买月付。"
 keywords: "按量计费机场,不限时机场,流量包,小流量备用机场,2027机场推荐"
 priority: "P1"
 category: "budget"
@@ -47,7 +47,7 @@ legacyPath: "/posts/anliang-jifei-jichang.html"
 | 机场名称 | 核心计费方案 | 折合单价/GB | 线路架构与倍率 | 协议与解锁能力 | 并发设备 | 实测定位 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **极连云** | **¥399 / 600GB 不限时**<br>（月付 ¥15.5起 / 年付 ¥96） | ¥0.665/GB | IEPL/IPLC 物理内网<br>全节点 1.0 倍率 | SS · Trojan<br>AI/Netflix/4K 全解锁 | 不限设备 | **主力级长期不限时** |
-| **山海SBS** | **¥45 / 100GB 不限时**<br>（月付 ¥6/45GB 起） | ¥0.450/GB | 全专线节点架构 | 主流协议<br>查资料与 AI 稳定可用 | 常规多端 | **最低门槛小流量备用** |
+| **山海机场** | **¥45 / 100GB 不限时**<br>（月付 ¥6/45GB 起） | ¥0.450/GB | 全专线节点架构 | 主流协议<br>查资料与 AI 稳定可用 | 常规多端 | **最低门槛小流量备用** |
 | **青云梯** | **¥68 / 150GB 不限时**<br>（月付 ¥8/60GB 起） | ¥0.453/GB | IPLC 专线接入 | 主流协议<br>AI 与常规流媒体解锁 | 常规多端 | **性价比专线不限时** |
 | **飞猫云** | **¥120 / 200GB 不限时**<br>（月付 ¥25/150GB 起） | ¥0.600/GB | 全物理专线 IPLC<br>2.5Gbps 峰值 | 原生 IP 完美解锁 | 不限设备 | **原生 IP 高并发备用** |
 | **云界线** | 月付 ¥19.88 / 100GB<br>（月付参考，非不限时） | ¥0.199/GB | 全专线 1.0 倍率<br>晚高峰不限速 | 流媒体与 AI 全解锁 | 不限设备 | **常规月付主力参考** |
@@ -71,17 +71,17 @@ legacyPath: "/posts/anliang-jifei-jichang.html"
   <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" class="btn" target="_blank" rel="sponsored nofollow noopener noreferrer">点击注册极连云 →</a>
 </div>
 
-### 山海SBS：¥45/100GB 超低门槛，纯应急备用首选
+### 山海机场：¥45/100GB 超低门槛，纯应急备用首选
 
 很多用户不愿一上来就花近四百元买 600GB，担心用不完或工作流调整。山海 SBS 的 **¥45/100GB 不限时套餐** 把试错成本压到了最低——折合仅 **¥0.45/GB**，全专线节点架构下，日常查文献、跑 Google Maps 与调用 AI 接口的响应速度均保持在可用水准（港新节点晚高峰延迟约 55ms～90ms）。按每天 300MB 计算能用十个月以上，挂在客户端备用分组里几乎毫无心理负担；此外它还提供 **¥6/月（45GB/月）** 的入门月付，适合先买一个月验证本地宽带适配度。
 
-<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往山海SBS官网注册（¥45/100GB 不限时）</a>
+<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往山海机场官网注册（¥45/100GB 不限时）</a>
 
 ### 青云梯：¥68/150GB IPLC 专线，单价与容量兼得
 
 预算 70 元以内想要更充裕的流量池，可选青云梯 **¥68/150GB 不限时套餐**（折合 **¥0.453/GB**）。它走 **IPLC 专线**接入，在晚高峰跨境拥堵或特殊敏感时期，抗干扰能力明显强于普通公网中转机场。150GB 配额足够每月 10GB～15GB 用量的用户安稳用满一整年，后续如需转包月，也有 **¥8/月起（60GB/月）** 的周期方案平滑过渡。
 
-<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往青云梯官网注册（¥68/150GB 不限时）</a>
+<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">→ 前往青云梯官网注册（¥68/150GB 不限时）</a>
 
 ### 飞猫云：¥120/200GB 原生 IP 备用，多设备友好
 

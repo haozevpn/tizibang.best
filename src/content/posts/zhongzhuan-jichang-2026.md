@@ -121,7 +121,7 @@ curl -o /dev/null -s -w "TCP_Connect: %{time_connect}s\n" telnet://node.example.
 <strong>高危跑路预警（2026 年最新核查）：</strong>原低价机场<strong>「奈云」已于 2026 年 6 月跑路失联</strong>，其同主体关联品牌<strong>「隐云」列入高危预警</strong>，请务必避坑切勿充值或续费！
 </div>
 
-若曾受失联机场波及，请立即清理本地配置并参阅[机场跑路应急指南](/posts/jichang-paolu-zenmeban/)修改关联账号密码。此外，国内机房带宽成本透明，切勿迷信“5 元无限流量全 BGP”；建议始终先月付测过晚高峰，确认稳定后再结合[全站优惠码汇总](/coupons/)选择季付或年付。对于低频备用需求，也可以搭配一份如山海SBS（¥45/100GB 不限时，<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS官网</a>）或青云梯（¥68/150GB 不限时，<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯入口</a>）之类的[按量计费机场](/posts/anliang-jifei-jichang/)作为冗余。
+若曾受失联机场波及，请立即清理本地配置并参阅[机场跑路应急指南](/posts/jichang-paolu-zenmeban/)修改关联账号密码。此外，国内机房带宽成本透明，切勿迷信“5 元无限流量全 BGP”；建议始终先月付测过晚高峰，确认稳定后再结合[全站优惠码汇总](/coupons/)选择季付或年付。对于低频备用需求，也可以搭配一份如山海机场（¥45/100GB 不限时，<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场官网</a>）或青云梯（¥68/150GB 不限时，<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯入口</a>）之类的[按量计费机场](/posts/anliang-jifei-jichang/)作为冗余。
 
 ## 六、常见问题 FAQ
 

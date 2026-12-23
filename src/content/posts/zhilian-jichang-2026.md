@@ -59,8 +59,8 @@ wordCount: "约7600字"
 | **光速云** | 新协议优化（Hysteria2 + AnyTLS） | ¥15/月（120GB/月） | 双协议回落，抗 QoS 能力较强 | <a href="https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
 | **极速cloud** | 多线 BGP 三网优化 | ¥8.90/月（100GB/月） | 10 元内三网优化平替，缓解电信炸线 | <a href="https://august.jsjc456789.com" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
 | **九云机场** | VLESS 中转 / IEPL 外贸内网 | ¥6/月（150GB/月） | 极低门槛 VLESS 中转，适合轻量办公 | <a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
-| **山海SBS** | 全专线 + 不限时套餐 | ¥6/月（45GB/月） | 另有 ¥45/100GB 不限时，适合低频备份 | <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
-| **青云梯** | IPLC 专线入局方案 | ¥8/月（60GB/月） | 另有 ¥68/150GB 不限时，电信稳妥之选 | <a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
+| **山海机场** | 全专线 + 不限时套餐 | ¥6/月（45GB/月） | 另有 ¥45/100GB 不限时，适合低频备份 | <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
+| **青云梯** | IPLC 专线入局方案 | ¥8/月（60GB/月） | 另有 ¥68/150GB 不限时，电信稳妥之选 | <a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
 | **速界** | 高速大带宽 + 自研客户端 | ¥15/月（120GB/月） | 年付 ¥90（≈¥7.5/月），优惠码 `sujie888` | <a href="https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
 | **瞬云** | Anycast 智能多入口专线 | ¥15/月（120GB/月） | 全节点 1.0 倍率不虚标，年付 ¥99 | <a href="https://ddd.jichang.best/#/register?code=o4I4kToe" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
 | **极连云 JLY VIP** | IEPL / IPLC 物理内网专线 | ¥15.5/月（100GB/月） | 评分 9.4，优惠码 `JLY888` 享 8 折主力首选 | <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">官网注册</a> |
@@ -111,7 +111,7 @@ wordCount: "约7600字"
 联通宽带或日间轻度用户想体验直连新协议大流量，可月付试水 <a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">yakit（¥10/200GB）</a>；电信宽带或晚高峰刚需用户，建议直接跳过纯直连，凭优惠码 <code>JLY888</code> 享 8 折入手 <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">极连云 JLY VIP（IEPL物理专线）</a>。
 </div>
 
-更多实时测速评分与折扣信息，可随时查阅 [39家机场天梯排行榜](/rankings/) 与 [最新优惠码汇总](/coupons/)。
+更多实时测速评分与折扣信息，可随时查阅 [48家机场天梯排行榜](/rankings/) 与 [最新优惠码汇总](/coupons/)。
 
 ## 六、直连机场与 Reality 协议常见问答（FAQ）
 

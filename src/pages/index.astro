@@ -5,10 +5,11 @@ import PostCard from '../components/PostCard.astro';
 import Sidebar from '../components/Sidebar.astro';
 import AffiliateLink from '../components/AffiliateLink.astro';
 import HeroRouteSummary from '../components/HeroRouteSummary.astro';
-import { AIRPORTS } from '../data/airports';
+import { AIRPORTS, TOTAL_PACKAGES } from '../data/airports';
 import { CATEGORIES, SITE } from '../data/site';
 import {
   buildAirportItemListSchema,
+  buildDatasetSchema,
   buildFaqSchema,
   buildSpeakableSchema,
   getActiveTagSet,
@@ -49,6 +50,7 @@ const featuredPosts = allPosts.filter((p) => p.data.featured).slice(0, 4);
 const testedAirports = AIRPORTS.filter((a) => a.tier === 'tested');
 const listedAirports = AIRPORTS.filter((a) => a.tier === 'listed');
 const warningAirports = AIRPORTS.filter((a) => a.tier === 'warning');
+const activeAirportsCount = testedAirports.length + listedAirports.length;
 
 const tagCountMap = new Map<string, number>();
 for (const p of allPosts) {
@@ -65,49 +67,49 @@ const scenarios = [
   {
     badge: '2026-2027 总榜',
     tone: 'green',
-    title: '综合天梯排行榜（39家）',
-    desc: '覆盖 8 家编辑部晚高峰实测主力、29 家资料库及 2 家高危跑路预警。',
-    pick: '榜首：极连云（9.4 分 · ¥15.5/月起）',
+    title: `综合天梯排行榜（${AIRPORTS.length}家）`,
+    desc: `覆盖 ${testedAirports.length} 家实测主力、${listedAirports.length} 家资料核验档案与 ${warningAirports.length} 家高危跑路预警，共 ${TOTAL_PACKAGES} 档公开套餐。`,
+    pick: '榜首：极连云（9.4 分 · ¥0.155/GB）',
     href: '/rankings/',
   },
   {
     badge: '梯子选型决策树',
     tone: 'purple',
     title: '2026-2027 梯子推荐：梯子哪个好？',
-    desc: '从预算与需求对比商业 VPN、专线机场订阅与自建 VPS，3 分钟锁定最佳方案。',
+    desc: '按预算（¥5.9–¥39+）与使用需求对比专线机场订阅、自建 VPS 与商业 VPN，3 分钟锁定最佳方案。',
     pick: '决策树：专线机场 > 自建 VPS > 商业 VPN',
     href: '/posts/tizi-tuijian-2026/',
   },
   {
     badge: '稳定不掉线',
     tone: 'blue',
-    title: '晚高峰稳定机场实测横评',
-    desc: '针对 20:30–23:00 电信/联通/移动三网拥堵连续 30 天采样与丢包核查。',
-    pick: '稳健：极连云 · 光年梯 · 大佬云',
+    title: '晚高峰稳定专线实测横评',
+    desc: '聚焦 20:30–23:00 电信/联通/移动三网拥塞窗口，核查 IEPL/IPLC 专线、Anycast 入口与丢包率。',
+    pick: '主力：极连云 · 光年梯 · 云镜 · 大佬云',
     href: '/posts/wending-jichang-2026/',
   },
   {
-    badge: '便宜高性价比',
+    badge: '每 GB 算术低价',
     tone: 'orange',
-    title: '月付 ¥6–¥15 高性价比方案',
-    desc: '按每 GB 真实单价与 1.0 倍率实测筛选，含学生党年付与不限时按量包。',
-    pick: '高性价比：速界 · 瞬云 · 山海SBS',
+    title: '月付 ¥5.9–¥15 高性价比方案',
+    desc: '按每 GB 真实单价与 1.0 倍率实测筛选，含鲲鹏加速 ¥5.9 起、瞬云年付 ¥99 及按量不限时包。',
+    pick: '高性价比：瞬云机场 · 鲲鹏加速 · 山海机场',
     href: '/posts/pianyi-jichang-2026/',
   },
   {
     badge: 'AI 原生 IP',
     tone: 'green',
     title: 'ChatGPT / Claude / Gemini 解锁',
-    desc: '甄别干净住宅与原生出口 IP，减少人机验证、防降智与账号风控封号。',
-    pick: 'AI 优选：极连云 · 大佬云 · 可信云',
+    desc: '甄别干净住宅与原生出口 IP，减少 Cloudflare 滑块验证、防降智与账号风控封号。',
+    pick: 'AI 优选：极连云 · 云图机场 · 闪电鼠',
     href: '/posts/ai-online-2026/',
   },
   {
     badge: '新手 / 客户端',
     tone: 'blue',
     title: 'Clash / 小火箭 / 新手教程',
-    desc: '零基础 5 步上手科学上网、全平台客户端对比，以及订阅导入与排错教程。',
-    pick: '免配置：快狸自研端 / Clash Verge',
+    desc: '零基础 5 步上手科学上网、mihomo/sing-box 客户端对比，以及免配置自研客户端指南。',
+    pick: '入门：Cloud / Clash Verge / 快狸自研端',
     href: '/posts/tutorials-2026/',
   },
 ];
@@ -116,17 +118,17 @@ const homeFaqs: FaqEntry[] = [
   {
     question: '2026-2027 年机场推荐和梯子推荐哪个最稳定好用？',
     answer:
-      '综合晚高峰实测、1.0 倍率透明计费与优惠后单价，2026–2027 年跨年首选极连云 JLY VIP（IEPL/IPLC 专线，¥15.5/月起，优惠码 JLY888 长期 8 折约 ¥12.4/月，不限设备）；看重多年抗封锁口碑选光年梯（¥18/月，8 折码 GNT80）；新手免配置 Clash 选快狸（自研客户端，码 kl888）；企业或重度高可用选大佬云（99.9% SLA，峰值 2.5Gbps）；预算在 ¥15/月内可选速界、瞬云，轻度按量备用可选山海SBS（¥45/100GB 不限时）。',
+      '综合晚高峰三网表现、1.0 倍率透明计费与每 GB 算术单价，2026–2027 年客观榜首为极连云（#1，9.4 分，IEPL/IPLC 物理内网专线，¥15.50/月起，8 折码 JLY888 折后约 ¥12.4/月，不限设备）；老牌抗封锁选光年梯（#2，¥18/月，8 折码 GNT80）；mihomo 千兆高速与分级售后选云镜（#3，¥18/月 100GiB，另有 ¥59 Air 年重置包）；Anycast 多入口无倍率选瞬云机场（#4，¥15/月 120GB）；¥10 内高性价比选鲲鹏加速（#5，¥5.90/月起）。',
   },
   {
     question: '梯子哪个好？商业 VPN、机场订阅和自建 VPS 怎么选？',
     answer:
-      '按“梯子选型决策树”：90% 国内日常办公、追剧与 AI 用户首选 IEPL/IPLC 专线机场订阅（性价比最高、支持精细分流）；海外传统商业 VPN 因协议特征明显在国内极易断流且贵；自建 VPS 适合需要固定独享 IP 的开发者或配合不限时机场双持备用；免费公益梯子存在流量劫持与跑路风险，切勿主力使用。',
+      '按“梯子选型决策树”：90% 国内日常办公、追剧与 AI 用户首选 IEPL/IPLC 专线机场订阅（每 GB 成本仅 ¥0.10–¥0.18，支持规则分流）；海外传统商业 VPN 协议特征明显在国内极易断流；自建 VPS 适合需要固定独享 IP 的开发者配合不限时机场双持；免费公益梯子存在流量劫持与跑路风险，切勿主力使用。',
   },
   {
-    question: '便宜好用的梯子怎么选？如何避开倍率虚标陷阱？',
+    question: '怎么算清机场每 GB 真实成本，避开节点倍率陷阱？',
     answer:
-      '月付 ¥15 以内高性价比推荐极连云年付轻量版（折后约 ¥6.4/月 60GB）、速界（¥15/月 120GB，年付 ¥90 ≈ ¥7.5/月）、瞬云（¥15/月 120GB，年付 ¥99 ≈ ¥8.25/月）以及入门 ¥6–¥10 档的山海SBS、青云梯、九云机场。买前务必核对节点倍率（优选全节点 1.0 倍率），并用“实付月费 ÷ (标称流量 ÷ 常用节点倍率)”核算真实每 GB 单价。',
+      '用“实付月费 ÷ (标称月流量 ÷ 常用节点倍率)”计算真实每 GB 成本。例如极连云基础版 ¥15.50/100GB 为 ¥0.155/GB（8 折后约 ¥0.124/GB），瞬云机场 ¥15/120GB 为 ¥0.125/GB，且全节点均为 1.0 倍率；若某低价机场把港日主力节点标为 2x–3x 倍率，实际可用流量直接缩水一半以上。',
   },
   {
     question: 'IPLC / IEPL 专线机场和普通中转机场有什么区别？',
@@ -134,12 +136,12 @@ const homeFaqs: FaqEntry[] = [
       '普通公网中转在境内机房与境外落地之间仍走民用国际公网出口，晚高峰 20:00–23:00 易遇 QoS 限速与 5%–10% 丢包；IPLC/IEPL 物理内网专线走运营商点对点私有光缆跨境，绕开拥堵公网，港日节点晚高峰延迟常稳在 30–65ms 且极少丢包，更适合 ChatGPT/Claude、远程办公与 4K 流媒体。',
   },
   {
-    question: '新手买机场梯子先买月付还是年付？哪些千万别买？',
+    question: '新手买机场梯子先买月付还是年付？哪些平台高危别买？',
     answer:
-      '首次接触任何新品牌都建议先买单月套餐或小额不限时按量包，连续观察 3 天晚高峰延迟及流媒体/AI 解锁后再决定是否年付。务必避开远低于带宽成本的超低价年付收割盘，并远离已确认跑路的「奈云」（2026 年 6 月失联）及其同主体高危平台「隐云」。',
+      '任何品牌首次接触都建议先买单月套餐或小额不限时按量包，连续观察 3–7 个晚高峰延迟及流媒体/AI 解锁后再决定是否长续。务必避开远低于带宽成本的超低价年付收割盘，并远离已确认跑路的「奈云」（#39，2026 年 6 月失联）及其同主体高危平台「隐云」（#40）。',
   },
   {
-    question: '订阅链接怎么导入 Clash 或 Shadowrocket（小火箭）？',
+    question: '订阅链接怎么导入 Clash Verge 或 Shadowrocket（小火箭）？',
     answer:
       '在官网后台点击「复制订阅链接」：Clash Verge Rev 用户打开左侧「订阅」→ 右上角「新建/导入」粘贴链接并更新即可；iPhone/iPad 小火箭用户点右上角「+」→ 类型选 Subscribe → 粘贴 URL 保存后刷新节点，建议默认使用 Rule（规则分流）模式而非全局代理。',
   },
@@ -150,7 +152,7 @@ const blogJsonLd = [
     '@type': ['Blog', 'CollectionPage'],
     '@id': `${SITE.url}/#webpage`,
     name: SITE.title,
-    headline: '2026-2027 机场推荐与梯子推荐：稳定好用、高性价比专线排行榜',
+    headline: '2026-2027 机场推荐与梯子推荐知识库：算清每 GB 成本、线路架构与风险边界',
     description: SITE.description,
     url: SITE.url,
     inLanguage: 'zh-CN',
@@ -158,9 +160,10 @@ const blogJsonLd = [
     isPartOf: { '@id': `${SITE.url}/#website` },
     speakable: buildSpeakableSchema(['h1', '.aeo-quick-answer', '.blog-hero-desc']),
   },
+  buildDatasetSchema(AIRPORTS.length, activeAirportsCount, TOTAL_PACKAGES, homeLastmod),
   buildAirportItemListSchema(
     testedAirports,
-    '2026-2027 机场与梯子推荐 Top 8 实测排行榜',
+    '2026-2027 机场与梯子推荐 Top 8 客观核验榜',
     `${SITE.url}/#top-comparison`
   ),
   buildFaqSchema(homeFaqs),
@@ -172,21 +175,26 @@ const blogJsonLd = [
     <div class="container">
       <div class="blog-hero-grid">
         <div class="blog-hero-inner">
-          <div class="hero-kicker">{SITE.updatedMonth} · 三网晚高峰实测 · 收录 {AIRPORTS.length} 家（含预警）</div>
-          <h1>2026-2027 机场推荐与梯子推荐：<span style="display: inline-block;">稳定好用、</span>高性价比专线排行榜</h1>
+          <div class="hero-badge-row">
+            <span class="hero-badge-lime">中文机场与梯子技术知识库 · {activeAirportsCount} 家在营核验</span>
+            <span class="hero-badge-sep">商业展位与客观排行完全分离</span>
+          </div>
+          <h1>
+            2026-2027 机场推荐与梯子推荐知识库：<span style="display: inline-block;">算清每 GB 成本、</span>线路架构与风险边界
+          </h1>
           <p class="blog-hero-desc">
-            基于电信、联通、移动晚高峰真实吞吐与丢包核查，为你提供跨年适用的梯子选型决策树与 39 家天梯排行榜。严选极连云、光年梯、快狸、大佬云等稳定 IEPL/IPLC 专线与便宜好用的梯子，附 AI 原生 IP 解锁、Clash / 小火箭教程及跑路高危预警。
+            中文机场技术知识库（<strong>{AIRPORTS.length} 家档案核验 · {TOTAL_PACKAGES} 档公开套餐算术对比</strong>）。基于电信、联通、移动三网晚高峰实测，为你整理跨年适用的梯子选型决策树与最新天梯排行榜，严选极连云、光年梯、云镜、瞬云机场、鲲鹏加速等专线与性价比方案，附 AI 原生 IP 与跑路高危预警。
           </p>
           <div class="hero-cta-group">
             <a href="/rankings/" class="btn">查看 {AIRPORTS.length} 家完整天梯榜 →</a>
             <a href="/posts/tizi-tuijian-2026/" class="btn btn-outline">2026-2027 梯子推荐</a>
-            <a href="#top-comparison" class="btn btn-outline">Top 8 实测对比表</a>
+            <a href="#top-comparison" class="btn btn-outline">Top 8 算术对比表</a>
             <a href="/coupons/" class="btn btn-outline">优惠码汇总</a>
           </div>
           <div class="hero-meta-bar">
-            <span>测评文章 <strong>{allPosts.length}</strong> 篇</span>
+            <span>深度文章 <strong>{allPosts.length}</strong> 篇</span>
             <span>·</span>
-            <span>实测主力 <strong>{testedAirports.length}</strong> 家 / 资料收录 <strong>{listedAirports.length}</strong> 家 / 预警 <strong>{warningAirports.length}</strong> 家</span>
+            <span>实测主力 <strong>{testedAirports.length}</strong> 家 / 资料核验 <strong>{listedAirports.length}</strong> 家 / 预警 <strong>{warningAirports.length}</strong> 家</span>
             <span>·</span>
             <span>最近核验 <time datetime={SITE.updatedAt}><strong>{SITE.updatedAt}</strong></time></span>
           </div>
@@ -194,13 +202,16 @@ const blogJsonLd = [
 
         <HeroRouteSummary
           totalAirports={AIRPORTS.length}
+          activeCount={activeAirportsCount}
           testedCount={testedAirports.length}
           listedCount={listedAirports.length}
           warningCount={warningAirports.length}
+          totalPackages={TOTAL_PACKAGES}
           totalPosts={allPosts.length}
           topAirportName={testedAirports[0].name}
           topAirportScore={testedAirports[0].score ?? 9.4}
           topAirportPrice={testedAirports[0].price}
+          topAirportUnitCost={testedAirports[0].unitCost}
           topAirportCode={testedAirports[0].couponCode}
         />
       </div>
@@ -212,34 +223,34 @@ const blogJsonLd = [
     <div class="container">
       <div class="aeo-answer-grid">
         <div class="aeo-summary-card">
-          <span class="aeo-card-label">2026–2027 跨年 · 快速答案（Direct Answer）</span>
+          <span class="aeo-card-label">2026–2027 客观核验 · 快速答案（Direct Answer）</span>
           <h2 id="quick-answer-heading" style="font-size: 1.12rem; font-weight: 850; margin: 0;">
-            2026-2027 年机场与梯子哪个好？按需求 10 秒直接选
+            2026-2027 年机场与梯子哪个好？按成本与需求 10 秒选型
           </h2>
           <div class="aeo-quick-answer" style="font-size: 0.92rem;">
             <p>
-              <strong>综合性价比首选 <a href="/posts/jilianyun-review-2026/">极连云</a>（9.4分）</strong>：IEPL/IPLC 物理内网专线，全节点 <strong>1.0 倍率不限设备</strong>，¥15.5/月起（优惠码 <code class="cp-code">JLY888</code> 8 折约 ¥12.4/月），ChatGPT / Claude / Netflix 全解锁。
+              <strong>综合榜首 <a href="/posts/jilianyun-review-2026/">#1 极连云</a>（9.4 分 · ¥0.155/GB）</strong>：IEPL/IPLC 物理内网专线，全节点 <strong>1.0 倍率不限设备</strong>，¥15.50/月起（优惠码 <code class="cp-code">JLY888</code> 8 折约 ¥12.40/月），ChatGPT / Claude / Netflix 全解锁。
             </p>
             <p>
-              <strong>分场景优选：</strong>老牌抗封选 <a href="/posts/guangnianti-review-2026/">光年梯</a>（¥18/月，码 <code class="cp-code">GNT80</code>）；新手免配置 Clash 选 <strong>快狸</strong>（自研一键端，码 <code class="cp-code">kl888</code>）；旗舰 99.9% SLA 选 <a href="/posts/dalaoyun-review-2026/">大佬云</a>；¥15/月内高性价比选 <a href="/posts/sujie-review-2026/">速界</a> / <a href="/posts/shunyun-review-2026/">瞬云</a>；¥6–¥10 入门或按量备用选 <strong>山海SBS / 青云梯</strong>。
+              <strong>Top 2–8 分场景优选：</strong>老牌抗封选 <a href="/posts/guangnianti-review-2026/">#2 光年梯</a>（¥18/月，码 <code class="cp-code">GNT80</code>）；mihomo 千兆高速与年重置备用选 <a href="/posts/yunjing-review-2026/">#3 云镜</a>（¥18/月 100GiB）；Anycast 无倍率高性价比选 <a href="/posts/shunyun-review-2026/">#4 瞬云机场</a>（¥15/120GB）；¥5.9 起极低门槛选 <a href="/posts/kunpengjiasu-review-2026/">#5 鲲鹏加速</a>；金融级 150GB 选 <a href="/posts/yuntujc-review-2026/">#6 云图机场</a>（码 <code class="cp-code">yt88</code>）；99.9% SLA 2.5Gbps 选 <a href="/posts/dalaoyun-review-2026/">#7 大佬云</a> / <a href="/posts/shandianshu-review-2026/">#8 闪电鼠</a>。
             </p>
             <p style="color: var(--danger); font-size: 0.86rem;">
-              <strong>跑路避雷：</strong>「奈云」已于 2026 年 6 月跑路失联，「隐云」为同主体高危预警，请绝对避免充值！
+              <strong>风险边界警示：</strong>「奈云」(#39) 已于 2026 年 6 月跑路失联，「隐云」(#40) 为同主体高危预警，严禁充值！
             </p>
           </div>
         </div>
 
         <div class="aeo-summary-card is-secondary">
-          <span class="aeo-card-label">预算 → 需求 · 梯子选型决策树</span>
-          <h2 style="font-size: 1.06rem; font-weight: 850; margin: 0;">三步选对不踩坑的稳定梯子</h2>
+          <span class="aeo-card-label">算清成本 → 架构与风险边界 · 决策树</span>
+          <h2 style="font-size: 1.06rem; font-weight: 850; margin: 0;">三步选对不易踩坑的稳定梯子</h2>
           <ul class="aeo-summary-list">
-            <li><strong>1. 先看形态：</strong>日常/AI/追剧首选 <strong>专线机场订阅</strong>，优于易断流的传统海外 VPN；极客可用自建 VPS + 备用不限时包。</li>
-            <li><strong>2. 核对底线：</strong>确认全节点 <strong>1.0 倍率</strong>（不虚标），首单坚持 <strong>先月付试水</strong>，观察 3 晚 20:30–23:00 延迟再考虑年付。</li>
-            <li><strong>3. 一键配端：</strong>桌面推荐 <a href="/posts/clash-jichang-2026/">Clash Verge</a>，iOS 推荐 <a href="/posts/shadowrocket-jichang-2026/">小火箭</a>，默认用规则分流模式。</li>
+            <li><strong>1. 先算单价：</strong>用「月费 ÷ (流量 ÷ 倍率)」核对每 GB 真实成本，优先全节点 <strong>1.0 倍率</strong>，拒绝超低价年付套现盘。</li>
+            <li><strong>2. 再看架构：</strong>高频 AI/办公选 <strong>IEPL/IPLC 物理专线</strong>或 Anycast 多入口；个人极客可配自建 VPS + 永久不限时包双持。</li>
+            <li><strong>3. 先月付试水：</strong>桌面用 <a href="/posts/clash-jichang-2026/">Clash Verge</a>，iOS 用 <a href="/posts/shadowrocket-jichang-2026/">小火箭</a>，连测 3–7 晚 20:30–23:00 延迟再长续。</li>
           </ul>
           <div style="margin-top: auto; display: flex; gap: 12px; flex-wrap: wrap;">
             <a href="/posts/tizi-tuijian-2026/" style="font-size: 0.84rem; font-weight: 700;">完整梯子选型决策树 →</a>
-            <a href="/posts/jichang-shi-shenme/" style="font-size: 0.84rem; font-weight: 700;">机场科普全解 →</a>
+            <a href="/methodology/" style="font-size: 0.84rem; font-weight: 700;">评分与核验口径 →</a>
           </div>
         </div>
       </div>
@@ -251,26 +262,27 @@ const blogJsonLd = [
     <div class="container">
       <div class="section-head">
         <div>
-          <h2 class="section-heading" id="top-table-heading">2026-2027 机场与梯子排行榜：编辑部实测 Top 8 横向对比</h2>
+          <h2 class="section-heading" id="top-table-heading">2026-2027 机场与梯子排行榜：Top 8 客观核验与每 GB 成本对比</h2>
           <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">
-            均经连续周期实付购买测试，全节点严格核验倍率与设备限制 · 数据核验日期：{SITE.updatedAt}
+            严格依据 48 家新排序档案核验套餐与倍率 · 商业外链统一标注 sponsored · 核验日期：{SITE.updatedAt}
           </p>
         </div>
         <a href="/rankings/" class="section-sublink">查看全部 {AIRPORTS.length} 家完整天梯榜 →</a>
       </div>
 
-      <div class="table-wrapper" tabindex="0" role="region" aria-label="2026-2027 机场与梯子推荐 Top 8 实测对比表">
+      <div class="table-wrapper" tabindex="0" role="region" aria-label="2026-2027 机场与梯子推荐 Top 8 客观核验对比表">
         <table class="data-table">
           <thead>
             <tr>
               <th>排名</th>
-              <th>名称</th>
-              <th>线路与协议</th>
-              <th>起步价格 / 流量</th>
-              <th>专属优惠码</th>
-              <th>核心特色与适用人群</th>
+              <th>名称与深度档案</th>
+              <th>线路与并发规格</th>
+              <th>起步套餐 / 流量</th>
+              <th>每 GB 成本</th>
+              <th>优惠信息</th>
+              <th>核心特点</th>
               <th>评分</th>
-              <th>官网直达</th>
+              <th>官网（推广）</th>
             </tr>
           </thead>
           <tbody>
@@ -280,18 +292,25 @@ const blogJsonLd = [
                   <span class={`rank-badge ${a.rank <= 3 ? 'top' : ''}`}>#{a.rank}</span>
                 </td>
                 <td>
-                  <div style="font-weight: 850; color: var(--text);">{a.name}</div>
+                  <div style="font-weight: 850; color: var(--text); white-space: nowrap;">
+                    {a.reviewUrl ? <a href={a.reviewUrl} style="color: var(--text);">{a.name}</a> : a.name}
+                  </div>
                   {a.reviewUrl && (
-                    <a href={a.reviewUrl} style="font-size: 0.78rem; font-weight: 600;">深度评测 →</a>
+                    <a href={a.reviewUrl} style="font-size: 0.76rem; font-weight: 600; white-space: nowrap;">深度档案 →</a>
                   )}
                 </td>
                 <td>
-                  <div style="font-size: 0.84rem; font-weight: 600; color: var(--text);">{a.protocols}</div>
-                  <div style="font-size: 0.76rem; color: var(--muted);">{a.tagline.split('·')[0]}</div>
+                  <div style="font-size: 0.83rem; font-weight: 600; color: var(--text);">{a.protocols}</div>
+                  <div style="font-size: 0.75rem; color: var(--muted);">{a.packages.length} 档公开套餐</div>
                 </td>
-                <td>
+                <td style="white-space: nowrap;">
                   <strong style="color: var(--orange);">{a.price}</strong>
                   <div style="font-size: 0.78rem; color: var(--muted);">{a.traffic}</div>
+                </td>
+                <td style="white-space: nowrap;">
+                  <span style="font-family: var(--font-mono); font-size: 0.82rem; font-weight: 700; color: var(--accent);">
+                    {a.unitCost}
+                  </span>
                 </td>
                 <td>
                   {a.couponCode ? (
@@ -306,12 +325,12 @@ const blogJsonLd = [
                     <span style="font-size: 0.8rem; color: var(--muted);">{a.couponNote ?? '官网直购'}</span>
                   )}
                 </td>
-                <td style="min-inline-size: 210px; font-size: 0.84rem;">{a.description}</td>
+                <td style="min-inline-size: 200px; font-size: 0.83rem;">{a.description}</td>
                 <td>
                   <strong style="color: var(--accent); font-size: 0.98rem;">{a.score}</strong>
                 </td>
-                <td>
-                  <AffiliateLink href={a.url} class="btn btn-sm">注册 ↗</AffiliateLink>
+                <td style="white-space: nowrap;">
+                  <AffiliateLink href={a.url} class="btn btn-sm btn-outline">直达 ↗</AffiliateLink>
                 </td>
               </tr>
             ))}
@@ -326,9 +345,9 @@ const blogJsonLd = [
     <div class="container">
       <div class="section-head">
         <div>
-          <h2 class="section-heading" id="scenarios-heading">按预算与使用场景分类：精准直达对应榜单</h2>
+          <h2 class="section-heading" id="scenarios-heading">按预算、每 GB 成本与使用场景直达专题</h2>
           <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">
-            涵盖综合排行、梯子选型决策树、晚高峰稳定专线、高性价比方案与 AI 原生 IP 专项
+            涵盖综合天梯榜、梯子选型决策树、晚高峰稳定专线、低价高性价比与 AI 原生 IP 专项
           </p>
         </div>
         <a href="/categories/" class="section-sublink">浏览全部分类专栏 →</a>
@@ -353,7 +372,7 @@ const blogJsonLd = [
     <section class="section-block" aria-labelledby="featured-heading">
       <div class="container">
         <div class="section-head">
-          <h2 class="section-heading" id="featured-heading">置顶精选榜单与核心评测</h2>
+          <h2 class="section-heading" id="featured-heading">置顶精选榜单与核心指南</h2>
           <a href="/posts/jichang-tuijian-2026/" class="section-sublink">阅读 2026-2027 完整推荐榜单 →</a>
         </div>
         <div class="featured-grid">
@@ -385,7 +404,7 @@ const blogJsonLd = [
   <section class="section-block-tight" id="methodology" aria-labelledby="methodology-heading">
     <div class="container">
       <div class="section-head">
-        <h2 class="section-heading" id="methodology-heading">评测口径、核验机制与透明披露</h2>
+        <h2 class="section-heading" id="methodology-heading">评测口径、算术核验与独立透明声明</h2>
         <div style="display: flex; gap: 14px; flex-wrap: wrap;">
           <a href="/methodology/" class="section-sublink">评测方法与评分规则 →</a>
           <a href="/about/" class="section-sublink">关于我们与纠错 →</a>
@@ -398,19 +417,19 @@ const blogJsonLd = [
           <p class="methodology-card-desc">聚焦每晚 20:00–23:00 跨境高拥塞窗口，核查 TCPing 延迟、丢包率与 4K 实际吞吐。</p>
         </div>
         <div class="methodology-card">
-          <div class="methodology-card-kicker">五维加权评分</div>
-          <div class="methodology-card-val">速度 35% · 稳定 30%</div>
-          <p class="methodology-card-desc">叠加价格与 1.0 倍率透明度（20%）及 AI/流媒体解锁与工单响应（15%）综合评分。</p>
+          <div class="methodology-card-kicker">每 GB 算术对比</div>
+          <div class="methodology-card-val">{TOTAL_PACKAGES} 档公开套餐核算</div>
+          <p class="methodology-card-desc">逐一拆解年付、月付、不限时流量的单 GB 实际成本与 1.0 倍率透明度，戳破虚标。</p>
         </div>
         <div class="methodology-card">
-          <div class="methodology-card-kicker">数据更新记录</div>
+          <div class="methodology-card-kicker">档案核验记录</div>
           <div class="methodology-card-val">核验于 {SITE.updatedAt}</div>
-          <p class="methodology-card-desc">核对 39 家机场最新价格、优惠码与官网状态，剔除跑路平台「奈云」及高危主体「隐云」。</p>
+          <p class="methodology-card-desc">收录 {AIRPORTS.length} 家品牌（{activeAirportsCount} 家在营），明确标红跑路主体「奈云」(#39) 及高危「隐云」(#40)。</p>
         </div>
         <div class="methodology-card">
-          <div class="methodology-card-kicker">独立与合规声明</div>
-          <div class="methodology-card-val">推广披露 · 真实数据</div>
-          <p class="methodology-card-desc">商业外链统一标明 sponsored，缺点与高危预警如实披露，详见<a href="/privacy/">隐私与免责</a>。</p>
+          <div class="methodology-card-kicker">商业展位与排行分离</div>
+          <div class="methodology-card-val">推广标注 · 独立结论</div>
+          <p class="methodology-card-desc">商业外链统一标明 sponsored，风险边界与真实短板如实披露，详见<a href="/privacy/">隐私与免责</a>。</p>
         </div>
       </div>
     </div>
@@ -444,7 +463,7 @@ const blogJsonLd = [
               id="post-search"
               type="search"
               class="search-input"
-              placeholder="搜索全站文章（如 梯子 / Clash / AI）..."
+              placeholder="搜索全站文章（如 梯子 / 云镜 / Clash）..."
             />
           </div>
         </div>
@@ -580,7 +599,6 @@ const blogJsonLd = [
       if (!feedEl) return;
       const q = (searchInput?.value ?? '').trim().toLowerCase();
 
-      // Default unmodified view: restore curated 14-post SSR markup
       if (currentCat === 'all' && !q) {
         feedEl.innerHTML = initialFeedHtml;
         if (emptyMsg) emptyMsg.hidden = true;
@@ -600,7 +618,6 @@ const blogJsonLd = [
       }
     }
 
-    // Support WebSite SearchAction (/?q=...)
     const urlQuery = new URLSearchParams(window.location.search).get('q');
     if (urlQuery && searchInput) {
       searchInput.value = urlQuery;

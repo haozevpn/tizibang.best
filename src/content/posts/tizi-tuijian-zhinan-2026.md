@@ -2,7 +2,7 @@
 title: "梯子推荐完全指南 | 一篇文章解决所有问题"
 seoTitle: "梯子选型与配置全景手册 2026-2027｜科学上网分场景配置、YAML规则与排错 - 梯子榜"
 description: "2026-2027科学上网与梯子工具全景操作指南：从办公、AI大模型、4K流媒体到学术备用五大场景出发，对比极连云、大佬云、光年梯实测数据，附带全平台客户端选型与防泄漏YAML配置。"
-quickAnswer: "科学上网一站式稳妥方案为「1 家主力专线（极连云 / 大佬云 / 光年梯）+ 1 家不限时备用包（山海SBS / 青云梯）」，搭配 Clash Verge Rev 或 Shadowrocket 并开启 Rule 分流与 TUN 模式，即可同时搞定办公、AI 与 4K 流媒体。"
+quickAnswer: "科学上网一站式稳妥方案为「1 家主力专线（极连云 / 大佬云 / 光年梯）+ 1 家不限时备用包（山海机场 / 青云梯）」，搭配 Clash Verge Rev 或 Shadowrocket 并开启 Rule 分流与 TUN 模式，即可同时搞定办公、AI 与 4K 流媒体。"
 keywords: "梯子推荐,梯子工具,科学上网完全指南,机场选型路线图,2027梯子推荐,2027机场推荐"
 priority: "P2"
 category: "wiki-safety"
@@ -74,7 +74,7 @@ wordCount: "约10100字"
 
 轻度检索或备选防失联线路，可搭配以下高性价比收录品牌（更多见 [2026平价机场合集](/posts/pianyi-jichang-2026/) 与 [不限时按量专题](/posts/anliang-jifei-jichang/)）：
 
-* **超低月付/按量备用**：<a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云机场</a>（¥6/月起 150GB，VLESS中转/IEPL外贸内网）；<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS</a>（¥6/月起 45GB，全专线+¥45/100GB不限时）；<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥8/月起 60GB，IPLC专线+¥68/150GB不限时）。
+* **超低月付/按量备用**：<a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云机场</a>（¥6/月起 150GB，VLESS中转/IEPL外贸内网）；<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场</a>（¥6/月起 45GB，全专线+¥45/100GB不限时）；<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥8/月起 60GB，IPLC专线+¥68/150GB不限时）。
 * **大流量与新协议**：<a href="https://august.jsjc456789.com" target="_blank" rel="sponsored nofollow noopener noreferrer">极速cloud</a>（¥8.90/月起 100GB，多线BGP三网优化）；<a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">yakit</a>（¥10/月起 200GB，Hysteria2+AnyTLS 1Gbps全速）。
 * **退款保障与住宅IP**：<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点(EdgeNova)</a>（¥16/月起 100GB，支持3天无理由退款）；<a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云</a>（¥16/月起 120GB，IEPL全专线+原生住宅IP，优惠码 `kxy80` 8折）。
 
@@ -158,7 +158,7 @@ curl -x http://127.0.0.1:7897 -I --connect-timeout 5 https://google.com
 ## 七、 梯子推荐与使用常见问答（FAQ）
 
 ### 1. 买一个主力机场够用吗，有必要配备用梯子吗？
-轻度查资料单买月付主力即可；但若用于远程办公或 AI 生产，强烈建议“1 主力 + 1 不限时备用”。花 45～68 元备一套山海SBS或青云梯的不限时流量包冷备，能在光缆故障或维护时无缝顶上。
+轻度查资料单买月付主力即可；但若用于远程办公或 AI 生产，强烈建议“1 主力 + 1 不限时备用”。花 45～68 元备一套山海机场或青云梯的不限时流量包冷备，能在光缆故障或维护时无缝顶上。
 
 ### 2. 为什么在家很快，到公司或校园网就完全连不上？
 企业内网和校园网常对 UDP 协议（如 Hysteria2）或非常规端口实施 QoS 阻断。切换为使用 443 端口且伪装成标准 HTTPS 的 Trojan 节点或 IPLC 专线即可穿透。

@@ -28,7 +28,7 @@ wordCount: "约9400字"
 
 ### 最低周期门槛与不限时流量包屏蔽
 
-许多老牌专线机场（如光年梯、大佬云）会将核心大额优惠码与付费周期强绑定。部分面板会在代码中设置 `min_period` 校验，例如限定季付或年付以上才允许核销；同时，绝大多数机场的<strong>“按量不限时流量包”</strong>（如极连云 ¥399/600GB、山海SBS ¥45/100GB、青云梯 ¥68/150GB）在后台配置中默认禁用优惠券，避免低频用户长期占用冗余带宽。此外，部分限时活动码（如业界常见的 `yt88`、`xk808` 等尾缀为数字的阶段性口令）通常带有总兑换次数上限或节假日时效，一旦配额耗尽便会提示无效，切忌轻信网络二手截图直接盲目充值余额。
+许多老牌专线机场（如光年梯、大佬云）会将核心大额优惠码与付费周期强绑定。部分面板会在代码中设置 `min_period` 校验，例如限定季付或年付以上才允许核销；同时，绝大多数机场的<strong>“按量不限时流量包”</strong>（如极连云 ¥399/600GB、山海机场 ¥45/100GB、青云梯 ¥68/150GB）在后台配置中默认禁用优惠券，避免低频用户长期占用冗余带宽。此外，部分限时活动码（如业界常见的 `yt88`、`xk808` 等尾缀为数字的阶段性口令）通常带有总兑换次数上限或节假日时效，一旦配额耗尽便会提示无效，切忌轻信网络二手截图直接盲目充值余额。
 
 <div class="info-box">
 <strong>编辑实测提示：</strong>部分面板支持“折上折”逻辑——即套餐本身自带周期折扣（例如神行加速默认季付 9 折、年付 8 折），输入优惠码后可在折后价基础上再减；但也有部分面板采用“互斥覆盖”规则，输入通用码后会覆盖原有的周期优惠。下单前务必在最终支付弹窗核对实付金额与下期续费预览价格。
@@ -36,7 +36,7 @@ wordCount: "约9400字"
 
 ## 2026-2027 主流机场优惠码实测横向对比总表
 
-以下表格汇总了我近期实测核销成功的 8 家主流专线及高性价比机场核心参数、优惠码门槛与直达通道，数据均以各家当前官网结算页为准（完整线路测速榜可查阅[39家天梯排行榜](/rankings/)）：
+以下表格汇总了我近期实测核销成功的 8 家主流专线及高性价比机场核心参数、优惠码门槛与直达通道，数据均以各家当前官网结算页为准（完整线路测速榜可查阅[48家天梯排行榜](/rankings/)）：
 
 | 机场名称 | 线路与协议架构 | 起步原价与流量 | 核心优惠码与规则 | 设备与倍率 | 注册直达链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -82,7 +82,7 @@ wordCount: "约9400字"
 
 ### 无需填码的周期直减与极低价年付替代方案
 
-并非所有优质机场都依赖手动输入口令。例如 **神行加速**（¥19.88/月，VLESS 协议 + 50+ 原生 IP）直接在结算页内置了季付 9 折、年付 8 折的自动减免机制，省去了找码的麻烦；而 **瞬云**（评分 8.8，Anycast 智能多入口，见[瞬云评测](/posts/shunyun-review-2026/)）干脆将年付定价压至 ¥99/年（约 ¥8.25/月，120GB/月无倍率虚标）。如果你的预算在百元以内且无需繁琐优惠码，建议直接参考我整理的[低价年付机场实测榜单](/posts/dijia-nianfu-jichang-2026/)，像 **九云机场**（¥6/月起，150GB，<a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云官网</a>）、**青云梯**（¥8/月起，IPLC 专线，<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯入口</a>）和 **山海SBS**（¥6/月起，提供 ¥45/100GB 不限时套餐，<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS入口</a>）本身就已经打穿了底价；追求备用按量计费的用户还可延伸阅读[按量计费机场对比](/posts/anliang-jifei-jichang/)。
+并非所有优质机场都依赖手动输入口令。例如 **神行加速**（¥19.88/月，VLESS 协议 + 50+ 原生 IP）直接在结算页内置了季付 9 折、年付 8 折的自动减免机制，省去了找码的麻烦；而 **瞬云**（评分 8.8，Anycast 智能多入口，见[瞬云评测](/posts/shunyun-review-2026/)）干脆将年付定价压至 ¥99/年（约 ¥8.25/月，120GB/月无倍率虚标）。如果你的预算在百元以内且无需繁琐优惠码，建议直接参考我整理的[低价年付机场实测榜单](/posts/dijia-nianfu-jichang-2026/)，像 **九云机场**（¥6/月起，150GB，<a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云官网</a>）、**青云梯**（¥8/月起，IPLC 专线，<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯入口</a>）和 **山海机场**（¥6/月起，提供 ¥45/100GB 不限时套餐，<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场入口</a>）本身就已经打穿了底价；追求备用按量计费的用户还可延伸阅读[按量计费机场对比](/posts/anliang-jifei-jichang/)。
 
 ### 如何核验第三方流传的限时折扣码（如 yt88、xk808 等）
 

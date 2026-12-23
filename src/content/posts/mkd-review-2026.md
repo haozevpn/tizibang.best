@@ -9,14 +9,19 @@ category: "budget"
 badgeLabel: "品牌档案评测"
 tags: ["MKD", "IEPL专线", "外贸机场", "便宜机场推荐", "品牌评测"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3200字"
 ---
 
-外贸与跨境团队挑代理时，诉求与个人追剧完全不同：独立站后台、WhatsApp 沟通、海外 ERP 与 Zoom 会议最怕链路中途闪断，或者出口 IP 在港、新、美之间频繁跳变触发风控拦截。列于「梯子榜」[39家完整天梯排行榜](/rankings/) 第 **#37** 位的 **MKD**，采取了“**¥10/月（100GB/月）轻量中转入门** + **金牌 IEPL 专线商业办公**”的双层定位。下面从分层成本逻辑、外贸稳态指标与固定节点分流三方面展开建档评估。
+
+<div class="info-box">
+<strong>2026-2027 档案并轨更新提示：</strong>在最新 48 家客观核验资料库中，本文对应的通道与品牌名称已正式规范并归档为 <strong><a href="/posts/keda-review-2026/">可达加速器（#38）</a></strong>。以下历史评测内容保留作参考留档，最新套餐价格与排名请以新版档案及 <a href="/rankings/">48家完整天梯排行榜</a> 为准。
+</div>
+
+外贸与跨境团队挑代理时，诉求与个人追剧完全不同：独立站后台、WhatsApp 沟通、海外 ERP 与 Zoom 会议最怕链路中途闪断，或者出口 IP 在港、新、美之间频繁跳变触发风控拦截。列于「梯子榜」[48家完整天梯排行榜](/rankings/) 第 **#37** 位的 **MKD**，采取了“**¥10/月（100GB/月）轻量中转入门** + **金牌 IEPL 专线商业办公**”的双层定位。下面从分层成本逻辑、外贸稳态指标与固定节点分流三方面展开建档评估。
 
 <div class="info-box">
 <strong>建档与分档核验提示：</strong>MKD 属于资料收录序列 #37（非 Top 8 自动跑分队列）。凡是同时标称“十元入门轻量中转”与“高标准金牌 IEPL 专线”的服务商，下单前务必看清 <strong>¥10 套餐是否已含金牌 IEPL 节点</strong>、是否存在高倍率扣费，避免低价入场却发现主力线在更高档位。
@@ -31,7 +36,7 @@ wordCount: "约3200字"
 | 品牌名称 | 榜单定位 | 路线与商业特点 | 起步资费与流量 | 官方入口 / 延伸测评 |
 | :--- | :--- | :--- | :--- | :--- |
 | **MKD** | 收录档案 #37 | 轻量中转入门 + 金牌 IEPL 商业专线 | ¥10/月（100GB） | <a href="https://1.mkd997.com/#/register?code=JgTY5JiT" target="_blank" rel="sponsored nofollow noopener noreferrer">前往 MKD 官网</a> |
-| **大佬云** | 实测 Top 4（9.3分） | IPLC/IEPL 旗舰 · 99.9% SLA · 2.5Gbps | ¥19.99/月（100GB） | <a href="https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY" target="_blank" rel="sponsored nofollow noopener noreferrer">大佬云官网</a>（[测评](/posts/dalaoyun-review-2026/)） |
+| **大佬云** | 实测 Top 7（9.3分） | IPLC/IEPL 旗舰 · 99.9% SLA · 2.5Gbps | ¥19.99/月（100GB） | <a href="https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY" target="_blank" rel="sponsored nofollow noopener noreferrer">大佬云官网</a>（[测评](/posts/dalaoyun-review-2026/)） |
 | **极连云 JLY VIP** | 实测 Top 1（9.4分） | IEPL/IPLC 物理内网 · 1.0 倍率不限设备 | ¥15.5/月（100GB）<br>码 `JLY888` 约 ¥12.4 | <a href="https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW" target="_blank" rel="sponsored nofollow noopener noreferrer">极连云官网</a>（[测评](/posts/jilianyun-review-2026/)） |
 | **可信云** | 收录档案 #17 | IEPL 60+ 节点 · 原生住宅级 IP | ¥16/月（120GB）<br>码 `kxy80` 约 ¥12.8 | <a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云官网</a>（[档案](/posts/kexinyun-review-2026/)） |
 

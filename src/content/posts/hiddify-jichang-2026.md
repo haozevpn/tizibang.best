@@ -32,7 +32,7 @@ wordCount: "约8600字"
 
 ## Hiddify 支持的机场有哪些？2026-2027 主流兼容性横评表
 
-从协议原理来说，只要机场提供标准协议节点并开放通用订阅，Hiddify 即可接入；反之，强绑定私有加密客户端、不开放第三方订阅或仅剩老旧 SSR 协议的服务商则无法兼容。以下为编辑部实测订阅识别率 100%、且在 2026-2027 年晚高峰表现稳健的 8 家主力机场对比（完整榜单可见 [39家完整天梯排行榜](/rankings/)）：
+从协议原理来说，只要机场提供标准协议节点并开放通用订阅，Hiddify 即可接入；反之，强绑定私有加密客户端、不开放第三方订阅或仅剩老旧 SSR 协议的服务商则无法兼容。以下为编辑部实测订阅识别率 100%、且在 2026-2027 年晚高峰表现稳健的 8 家主力机场对比（完整榜单可见 [48家完整天梯排行榜](/rankings/)）：
 
 | 机场名称 | 线路与协议支持 | Hiddify 兼容度 | 起步月付 / 流量 | 核心解锁与特点 | 评分 | 注册与优惠 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -128,4 +128,4 @@ Hiddify 坚持去中心化开源路线，无云端账号同步，多端一致建
 
 ### 5. 预算 10 元以内，有哪些支持 Hiddify 的平价机场？
 
-轻度查阅资料或备用线路可考虑 <a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云机场</a>（¥6/月 150GB，VLESS 中转/IEPL 内网）、<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS</a>（¥6/月 45GB，含 ¥45/100GB 不限时）、<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥8/月 60GB，IPLC 专线）或 <a href="https://august.jsjc456789.com" target="_blank" rel="sponsored nofollow noopener noreferrer">极速cloud</a>（¥8.90/月 100GB，BGP 三网优化）。但低价大流量节点晚高峰并发拥堵概率高于 15 元以上纯专线，建议仅作备用。
+轻度查阅资料或备用线路可考虑 <a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云机场</a>（¥6/月 150GB，VLESS 中转/IEPL 内网）、<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场</a>（¥6/月 45GB，含 ¥45/100GB 不限时）、<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥8/月 60GB，IPLC 专线）或 <a href="https://august.jsjc456789.com" target="_blank" rel="sponsored nofollow noopener noreferrer">极速cloud</a>（¥8.90/月 100GB，BGP 三网优化）。但低价大流量节点晚高峰并发拥堵概率高于 15 元以上纯专线，建议仅作备用。

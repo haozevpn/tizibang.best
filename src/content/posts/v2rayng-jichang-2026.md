@@ -49,7 +49,7 @@ wordCount: "约8400字"
 
 ## 三、2026-2027 Android 实测：Top 8 兼容 v2rayNG 高稳机场横向对比
 
-我们在 2026 年第四季度使用官方最新版 v2rayNG（Android 15/16 环境），在电信千兆 Wi-Fi 与联通 5G 双网下对收录的 39 家机场进行了连续 14 天真连接延迟与晚高峰 4K 码率实测，筛选出以下 8 家对安卓端最友好的主力专线机场（完整数据见[39家机场天梯总榜](/rankings/)）：
+我们在 2026 年第四季度使用官方最新版 v2rayNG（Android 15/16 环境），在电信千兆 Wi-Fi 与联通 5G 双网下对收录的 48 家机场进行了连续 14 天真连接延迟与晚高峰 4K 码率实测，筛选出以下 8 家对安卓端最友好的主力专线机场（完整数据见[48家机场天梯总榜](/rankings/)）：
 
 | 机场名称 | 线路架构 | 主力兼容协议 | 起步价 / 流量 | 设备与倍率 | 实测核心优势与解锁 | 评分 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -74,7 +74,7 @@ wordCount: "约8400字"
 
 ### 低价备用与特色选择
 
-预算更紧或需要不限时流量做备份，可看：**九云机场** ¥6/月起（150GB，VLESS/IEPL，<a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云注册</a>）；**青云梯** ¥8/月起（60GB，另有 ¥68/150GB 不限时 IPLC，<a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯注册</a>）；**边缘节点 EdgeNova** ¥16/月（100GB，老牌 IPLC 支持 3 天无理由退款，<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点注册</a>）；**可信云** ¥16/月（120GB 住宅 IP，8 折码 `kxy80`，<a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云注册</a>）；**yakit** ¥10/月（200GB，Hysteria2+AnyTLS，<a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">yakit 注册</a>）需用新版 v2rayNG 的 Hysteria2 节点或改用 sing-box。更多优惠见[机场优惠码汇总](/coupons/)。
+预算更紧或需要不限时流量做备份，可看：**九云机场** ¥6/月起（150GB，VLESS/IEPL，<a href="https://daoyi.jiuyyq.com" target="_blank" rel="sponsored nofollow noopener noreferrer">九云注册</a>）；**青云梯** ¥8/月起（60GB，另有 ¥68/150GB 不限时 IPLC，<a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯注册</a>）；**边缘节点 EdgeNova** ¥16/月（100GB，老牌 IPLC 支持 3 天无理由退款，<a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点注册</a>）；**可信云** ¥16/月（120GB 住宅 IP，8 折码 `kxy80`，<a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">可信云注册</a>）；**yakit** ¥10/月（200GB，Hysteria2+AnyTLS，<a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">yakit 注册</a>）需用新版 v2rayNG 的 Hysteria2 节点或改用 sing-box。更多优惠见[机场优惠码汇总](/coupons/)。
 
 <div class="article-cta">
   <strong>编辑实测推荐：极连云 JLY VIP &amp; 大佬云</strong>

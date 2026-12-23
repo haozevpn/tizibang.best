@@ -132,13 +132,13 @@ rules:
 | **神行加速** | BGP 三网优化专线<br>VLESS 50+ 原生 IP | ¥19.88/月 (100GB)<br>季付9折/年付8折 | 不限设备<br>1.0 倍率 | Netflix / Disney+<br>ChatGPT | **8.8** | <a href="https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
 | **可信云** | IEPL 全专线 + 住宅 IP | ¥16/月 (120GB) | 原生纯净 IP | 严苛风控 AI / 流媒体 | **推荐** | <a href="https://haibing822.kosingaff.com/#/register?code=zcjBlIde" target="_blank" rel="sponsored nofollow noopener noreferrer">注册 (8折码 kxy80)</a> |
 | **yakit** | Hysteria2 + AnyTLS | ¥10/月 (200GB) | 1Gbps 全速 | 专为 Mihomo 优化 | **推荐** | <a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
-| **山海SBS** | 全专线高性价比 | ¥6/月 (45GB)<br>¥45/100GB 不限时 | 低成本备用 | 日常办公与流媒体 | **推荐** | <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
+| **山海机场** | 全专线高性价比 | ¥6/月 (45GB)<br>¥45/100GB 不限时 | 低成本备用 | 日常办公与流媒体 | **推荐** | <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">直达注册</a> |
 
 ### 实测选型点评
 
 * **综合主力首选极连云 JLY VIP**：面板 Clash 订阅规范度极高，一键导入与手动链接均内置精细化 AI 与流媒体分流组，同时提供 ¥399/600GB 不限时流量包与 ¥96/年轻量套餐。全线 IEPL/IPLC 物理内网且 1.0 倍率不虚标，实测详情见 [极连云深度测评](/posts/jilianyun-review-2026/)。
 * **高吞吐与老牌稳健之选**：需要单节点 2.5Gbps 峰值与 99.9% SLA 保障的开发者可选 **大佬云**（[大佬云评测](/posts/dalaoyun-review-2026/)）；偏爱老牌抗封锁架构则推荐 **光年梯 GNT**（[光年梯评测](/posts/guangnianti-review-2026/)，可用优惠码 `GNT80` 或 `GNT2026`）与 **瞬云**（[瞬云评测](/posts/shunyun-review-2026/)）。
-* **新协议与轻量预算**：使用 Clash Verge Rev 的用户搭配 **yakit** 的 Hysteria2 节点可充分跑满千兆带宽；低频备用机可选 **山海SBS** 不限时套餐。完整榜单汇总与月付方案可查看 [2026-2027 Clash 专属机场推荐](/posts/clash-airport-2026/)。
+* **新协议与轻量预算**：使用 Clash Verge Rev 的用户搭配 **yakit** 的 Hysteria2 节点可充分跑满千兆带宽；低频备用机可选 **山海机场** 不限时套餐。完整榜单汇总与月付方案可查看 [2026-2027 Clash 专属机场推荐](/posts/clash-airport-2026/)。
 
 <div class="notice">
 <strong>高危避坑警示：</strong>选购前务必核实机场运营口碑，坚决远离已被确认于 <strong>2026 年 6 月跑路的「奈云」</strong>以及与其同主体的高危预警平台<strong>「隐云」</strong>，切勿向风险站点充值大额年费套餐。

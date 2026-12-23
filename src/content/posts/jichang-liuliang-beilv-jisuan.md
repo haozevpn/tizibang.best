@@ -82,11 +82,11 @@ wordCount: "约7900字"
 | **瞬云** | Anycast 智能多入口专线 | ¥15/月 (120GB) | **全节点 1.0x** | ¥0.125/GB (年付 ¥0.069) | 全节点无倍率不虚标，不限设备，解锁 ChatGPT/Netflix，[瞬云深度测评](/posts/shunyun-review-2026/) · <a href="https://ddd.jichang.best/#/register?code=o4I4kToe" target="_blank" rel="sponsored nofollow noopener noreferrer">前往瞬云官网</a> |
 | **神行加速** | BGP 三网优化专线 · VLESS | ¥19.88/月 (100GB) | **全节点 1.0x** | 约 ¥0.198/GB (年付8折) | 50+ 原生 IP 节点，不限设备，解锁 Netflix/Disney+/ChatGPT，<a href="https://haozevpn01.shenxingaff.com/#/?code=c2XNz7jn" target="_blank" rel="sponsored nofollow noopener noreferrer">神行加速注册</a> |
 | **大佬云** | IPLC/IEPL 旗舰 · SS/Trojan/VLESS | ¥19.99/月 (100GB) | 透明标注无暗坑 | 约 ¥0.20/GB (阶梯折扣) | 99.9% SLA 保障，单节点 2.5Gbps 峰值，[大佬云测评](/posts/dalaoyun-review-2026/) · <a href="https://haozevpn01.dalaoyunaff.com/#/?code=xA9jCleY" target="_blank" rel="sponsored nofollow noopener noreferrer">大佬云直达(码 DLY666)</a> |
-| **山海SBS** | 全专线中转 + 不限时流量包 | ¥6/月 (45GB) | 透明低门槛 | ¥0.133/GB (月付) | 提供 ¥45/100GB 不限时套餐，极低月耗备用首选，<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS注册</a> |
+| **山海机场** | 全专线中转 + 不限时流量包 | ¥6/月 (45GB) | 透明低门槛 | ¥0.133/GB (月付) | 提供 ¥45/100GB 不限时套餐，极低月耗备用首选，<a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场注册</a> |
 
 从实测表现来看，[极连云深度测评](/posts/jilianyun-review-2026/) 中表现突出的 **极连云 JLY VIP** 属于“真 1.0 倍率专线代表”：全系采用 IEPL/IPLC 物理内网，配合长期 8 折优惠码 `JLY888`，月付 100GB 折后仅 **¥12.4/月**（真实单价 ¥0.124/GB），轻量年付低至 ¥96/年（60GB/月），并支持 ¥399/600GB 不限时流量包，对多设备 AI 办公与 4K 流媒体非常友好。
 
-如果你更看重包年性价比，[瞬云深度测评](/posts/shunyun-review-2026/) 推荐的 **瞬云** 同样坚持全节点无倍率不虚标，起步 ¥15/月给足 120GB 纯净 1.0x 流量，年付仅 ¥99（折合 ¥8.25/月，每 GB 仅约 6.9 分），在 Anycast 多入口加持下晚高峰依然能跑满宽带。平时仅在移动端查阅资料或偶尔使用 AI 的低频用户，可关注 [不限时流量机场](/posts/buxianshi-jichang-2026/) 中收录的山海 SBS（¥45/100GB 不限时）或 <a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥68/150GB 不限时），彻底告别月底流量清零焦虑。
+如果你更看重包年性价比，[瞬云深度测评](/posts/shunyun-review-2026/) 推荐的 **瞬云** 同样坚持全节点无倍率不虚标，起步 ¥15/月给足 120GB 纯净 1.0x 流量，年付仅 ¥99（折合 ¥8.25/月，每 GB 仅约 6.9 分），在 Anycast 多入口加持下晚高峰依然能跑满宽带。平时仅在移动端查阅资料或偶尔使用 AI 的低频用户，可关注 [不限时流量机场](/posts/buxianshi-jichang-2026/) 中收录的山海 SBS（¥45/100GB 不限时）或 <a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥68/150GB 不限时），彻底告别月底流量清零焦虑。
 
 <div class="article-cta">
 <strong>编辑实测推荐：拒绝倍率套路，首选全节点 1.0x 专线</strong><br>

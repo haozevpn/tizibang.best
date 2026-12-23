@@ -9,17 +9,22 @@ category: "budget"
 badgeLabel: "品牌档案评测"
 tags: ["yakit", "品牌评测", "Hysteria2", "IPLC专线", "大带宽", "流媒体解锁", "ChatGPT", "便宜机场推荐", "低价机场"]
 pubDate: 2026-12-19
-updatedDate: 2026-12-19
+updatedDate: 2026-12-23
 author: "老王测评"
 featured: false
 readingTime: "阅读约6分钟"
 wordCount: "约3300字"
 ---
 
+
+<div class="info-box">
+<strong>2026-2027 档案并轨更新提示：</strong>在最新 48 家客观核验资料库中，本文对应的通道与品牌名称已正式规范并归档为 <strong><a href="/posts/lumina-review-2026/">Lumina（#30）</a></strong>。以下历史评测内容保留作参考留档，最新套餐价格与排名请以新版档案及 <a href="/rankings/">48家完整天梯排行榜</a> 为准。
+</div>
+
 十元档机场通常只给 60–100GB 配额，稍微看几部 4K 视频就捉襟见肘。而在[梯子榜 39 家排行榜](/rankings/)位列 **#28 的 yakit**，直接打出 **¥10/月 200GB（仅 ¥0.05/GB）** 的高配额，并采用 **Hysteria2 + AnyTLS** 现代双协议栈，标称 **1Gbps 全速** 与全流媒体、ChatGPT 解锁。这套配置有哪些技术优势、又有哪些容易被忽视的客户端门槛与成本边界？
 
 <div class="info-box">
-<strong>资料收录口径声明（#28）：</strong>依据<a href="/methodology/">评测方法论</a>，yakit 归入<strong>资料收录区（#9–#37）</strong>。本文据官方公开规格、Hysteria2/AnyTLS 协议原理、成本规律核算及买方反馈编写，<strong>不编造 30 天机房压测数据</strong>。新协议对客户端核心与运营商 UDP 策略敏感，强烈建议先买单月自测后再决定续费。
+<strong>资料收录口径声明（#28）：</strong>依据<a href="/methodology/">评测方法论</a>，yakit 归入<strong>资料收录区（#9–#48）</strong>。本文据官方公开规格、Hysteria2/AnyTLS 协议原理、成本规律核算及买方反馈编写，<strong>不编造 30 天机房压测数据</strong>。新协议对客户端核心与运营商 UDP 策略敏感，强烈建议先买单月自测后再决定续费。
 </div>
 
 ## Hysteria2 + AnyTLS 双协议协同：抢带宽与防 UDP 限速

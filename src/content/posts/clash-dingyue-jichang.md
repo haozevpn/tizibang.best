@@ -120,7 +120,7 @@ Android 端推荐使用 **Clash Meta for Android** 或 **FlClash**：进入「�
 
 ## 五、2026-2027 原生优质 Clash 订阅机场推荐与实测对比
 
-我们在「梯子榜」分别在电信与联通宽带环境下，针对原生 Clash/mihomo 订阅拉取速度、规则完整度（AI/流媒体独立分组）及晚高峰延迟做了多轮实测，精选以下 8 家主力机场（完整榜单见[39家完整天梯排行榜](/rankings/)，更多筛选见[Clash机场推荐](/posts/clash-jichang-2026/)）。
+我们在「梯子榜」分别在电信与联通宽带环境下，针对原生 Clash/mihomo 订阅拉取速度、规则完整度（AI/流媒体独立分组）及晚高峰延迟做了多轮实测，精选以下 8 家主力机场（完整榜单见[48家完整天梯排行榜](/rankings/)，更多筛选见[Clash机场推荐](/posts/clash-jichang-2026/)）。
 
 | 机场名称 | 线路与协议 | 起步套餐与优惠 | 实测核心亮点 | 评分 | 官方入口 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -137,7 +137,7 @@ Android 端推荐使用 **Clash Meta for Android** 或 **FlClash**：进入「�
 
 * **主力高频首选**：**极连云 JLY VIP** 晚高峰港台日专线延迟稳定在 28～45ms，后端直接下发分流清晰的 Clash 与 mihomo 订阅，导入后无需折腾转换就能自动区分 AI 与流媒体流量，配合 1.0 倍率与不限设备非常适合长期主力使用（详见[极连云深度测评](/posts/jilianyun-review-2026/)）；**大佬云**（[大佬云评测](/posts/dalaoyun-review-2026/)）在 2.5Gbps 大吞吐与 VLESS 协议上表现拔尖；**光年梯 GNT**（[光年梯评测](/posts/guangnianti-review-2026/)）与 **神行加速** 则是老牌 SS 抗封锁与原生 IP 场景的稳妥之选。
 * **高性价比与免配置替代**：预算敏感选 **速界**（[速界评测](/posts/sujie-review-2026/)）或 **瞬云**（[瞬云评测](/posts/shunyun-review-2026/)），年付低至 ¥7.5～¥8.25/月；**环球梯**（[环球梯评测](/posts/huanqiuti-review-2026/)）原生流媒体体验均衡；不想折腾导入可直接用 **快狸** 的自研客户端。
-* **协议尝鲜与不限时备用**：想测试 Hysteria2 + AnyTLS 可看 <a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">yakit</a>（¥10/月起 200GB）与 <a href="https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL" target="_blank" rel="sponsored nofollow noopener noreferrer">光速云</a>（¥15/月 120GB）；备用不限时推荐 <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海SBS</a>（¥45/100GB 不限时）或 <a href="https://inv05.lmaff01.cc/register?aff=fQgKL9YC" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥68/150GB 不限时）；老牌 <a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点(EdgeNova)</a> 支持 3 天无理由退款（与企业级 IPLC 定位的 Edge-X 及寰宇云属同类方案，后两者暂无公开注册链接）。领券前可查[优惠码汇总](/coupons/)。
+* **协议尝鲜与不限时备用**：想测试 Hysteria2 + AnyTLS 可看 <a href="https://lumina.yakit.de5.net/#/register?code=dCgHyjFi" target="_blank" rel="sponsored nofollow noopener noreferrer">yakit</a>（¥10/月起 200GB）与 <a href="https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL" target="_blank" rel="sponsored nofollow noopener noreferrer">光速云</a>（¥15/月 120GB）；备用不限时推荐 <a href="https://shanhai.sbs/#/register?code=qVTbPfWP" target="_blank" rel="sponsored nofollow noopener noreferrer">山海机场</a>（¥45/100GB 不限时）或 <a href="https://a09.qytaff02.cc/register?aff=FSYW2vrc" target="_blank" rel="sponsored nofollow noopener noreferrer">青云梯</a>（¥68/150GB 不限时）；老牌 <a href="https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ" target="_blank" rel="sponsored nofollow noopener noreferrer">边缘节点(EdgeNova)</a> 支持 3 天无理由退款（与企业级 IPLC 定位的 Edge-X 及寰宇云属同类方案，后两者暂无公开注册链接）。领券前可查[优惠码汇总](/coupons/)。
 * **跑路避坑预警**：**奈云**已于 2026 年 6 月失联跑路，同主体关联的**隐云**目前处于高危预警状态，请勿充值。
 
 <div class="article-cta">
