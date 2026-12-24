@@ -220,7 +220,7 @@ export function buildAirportItemListSchema(airports: Airport[], listName: string
       '@type': 'ListItem',
       position: index + 1,
       name: airport.name,
-      description: `${airport.tagline}｜${airport.price}（${airport.traffic}，基准 ${airport.unitCost}）｜${airport.protocols}｜${airport.description}`,
+      description: `${airport.tagline}｜${airport.price}（${airport.traffic}）｜${airport.protocols}｜${airport.description}`,
       url: airport.reviewUrl ? new URL(airport.reviewUrl, SITE.url).href : `${SITE.url}/rankings/`,
     })),
   };
@@ -229,16 +229,16 @@ export function buildAirportItemListSchema(airports: Airport[], listName: string
 export function buildDatasetSchema(totalAirports: number, activeAirports: number, totalPackages: number, dateModified: string) {
   return {
     '@type': 'Dataset',
-    name: '2026-2027 中文机场与梯子技术知识库及套餐成本基准数据集',
-    description: `客观核验 ${totalAirports} 家机场（${activeAirports} 家在营核验与 ${totalAirports - activeAirports} 家跑路高危预警）共 ${totalPackages} 档公开套餐价格、流量配额、每 GB 算术单价、线路架构与设备并发限制。`,
+    name: '梯子榜 (tizibang.best) 2026-2027 48家机场与梯子实测档案数据集',
+    description: `收录 ${totalAirports} 家机场与梯子服务商（${activeAirports} 家在营档案与 ${totalAirports - activeAirports} 家跑路高危预警）共 ${totalPackages} 档公开套餐规格、三网晚高峰延迟稳定性、线路架构与设备并发限制。`,
     url: `${SITE.url}/rankings/`,
     inLanguage: 'zh-CN',
     dateModified,
     creator: { '@id': `${SITE.url}/#organization` },
     variableMeasured: [
-      '每 GB 算术成本 (CNY/GB)',
+      '三网晚高峰延迟与可用率',
       '跨境传输架构 (IEPL/IPLC/Anycast/BGP)',
-      '晚高峰三网连通性与可用率',
+      '公开套餐价格与流量配额',
       '同时在线设备并发上限',
       'AI 与流媒体原生解锁状态',
     ],

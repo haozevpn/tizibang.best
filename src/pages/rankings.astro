@@ -15,8 +15,8 @@ const listedAirports = AIRPORTS.filter((a) => a.tier === 'listed');
 const warningAirports = AIRPORTS.filter((a) => a.tier === 'warning');
 const activeCount = testedAirports.length + listedAirports.length;
 
-const rankingsTitle = `2026-2027 机场排行榜与梯子推荐｜${AIRPORTS.length}家档案核验与${TOTAL_PACKAGES}档套餐每GB成本 - ${SITE.name}`;
-const rankingsDesc = `2026-2027机场与梯子完整天梯排行榜：客观核验${AIRPORTS.length}家机场（${activeCount}家在营+${warningAirports.length}家跑路高危预警）共${TOTAL_PACKAGES}档公开套餐，算清每GB成本、IEPL/IPLC专线与设备限制，商业展位与客观排行完全分离。`;
+const rankingsTitle = `2026-2027 机场排行榜与梯子推荐｜${AIRPORTS.length}家天梯榜与${TOTAL_PACKAGES}档套餐对比 - ${SITE.name}`;
+const rankingsDesc = `梯子榜2026-2027机场与梯子完整天梯排行榜：收录${AIRPORTS.length}家机场（${activeCount}家在营+${warningAirports.length}家跑路高危预警）共${TOTAL_PACKAGES}档公开套餐，实测IEPL/IPLC专线稳定性、1.0倍率计费与设备并发，推广链接明确标注。`;
 
 const rankingsJsonLd = [
   {
@@ -36,7 +36,7 @@ const rankingsJsonLd = [
   buildDatasetSchema(AIRPORTS.length, activeCount, TOTAL_PACKAGES, SITE.updatedAt),
   buildAirportItemListSchema(
     testedAirports,
-    '2026-2027 机场与梯子排行榜（编辑部实测 Top 8）',
+    '梯子榜 2026-2027 机场与梯子排行榜（编辑部实测 Top 8）',
     `${SITE.url}/rankings/#tested-section`
   ),
 ];
@@ -45,7 +45,7 @@ const rankingsJsonLd = [
 <BaseLayout
   title={rankingsTitle}
   description={rankingsDesc}
-  keywords="2026-2027机场排行榜,2026-2027机场推荐,2026-2027梯子推荐,48家机场对比,每GB成本对比,极连云,光年梯,云镜,瞬云机场,鲲鹏加速"
+  keywords="2026-2027机场排行榜,2026-2027机场推荐,2026-2027梯子推荐,48家天梯榜,IEPL专线机场,极连云,光年梯,云镜,瞬云机场,鲲鹏加速"
   jsonLd={rankingsJsonLd}
 >
   <section class="blog-hero" style="padding-block: 36px 28px;">
@@ -56,14 +56,14 @@ const rankingsJsonLd = [
         <span aria-current="page" style="color: var(--text);">机场与梯子排行榜</span>
       </nav>
       <div class="hero-badge-row" style="margin-bottom: 10px;">
-        <span class="hero-badge-lime">{SITE.updatedMonth} · {activeCount} 家在营核验</span>
-        <span class="hero-badge-sep">商业展位与客观排行完全分离</span>
+        <span class="hero-badge-lime">{SITE.updatedMonth} · {activeCount} 家在营收录</span>
+        <span class="hero-badge-sep">三网晚高峰实测 · 推广明确标注</span>
       </div>
       <h1 style="font-size: clamp(1.5rem, 3.1vw, 2.15rem); font-weight: 900; margin-bottom: 8px;">
-        2026-2027 机场与梯子天梯排行榜（{AIRPORTS.length} 家档案核验 · {TOTAL_PACKAGES} 档套餐）
+        2026-2027 机场与梯子天梯排行榜（{AIRPORTS.length} 家收录 · {TOTAL_PACKAGES} 档套餐）
       </h1>
       <p style="color: var(--muted); max-inline-size: 72ch;">
-        严格依据最新 <strong>{AIRPORTS.length}</strong> 家机场档案重新排序（{testedAirports.length} 家重点实测主力 + {listedAirports.length} 家在营资料核验 + {warningAirports.length} 家高危跑路预警，含 {TOTAL_PACKAGES} 档公开套餐算术对比）。先算每 GB 单价与倍率，预警名单务必避开，选型逻辑可参阅 <a href="/posts/tizi-tuijian-2026/">2026-2027 梯子选型决策树</a>。
+        梯子榜（tizibang.best）依据最新 <strong>{AIRPORTS.length}</strong> 家机场档案重新排序（{testedAirports.length} 家重点实测主力 + {listedAirports.length} 家在营套餐档案 + {warningAirports.length} 家高危跑路预警，含 {TOTAL_PACKAGES} 档公开套餐对照）。优先选择 1.0 倍率且先月付试水，预警名单务必避开，选型逻辑可参阅 <a href="/posts/tizi-tuijian-2026/">2026-2027 梯子选型决策树</a>。
       </p>
       <div class="hero-meta-bar">
         <span>核验日期：<time datetime={SITE.updatedAt}><strong>{SITE.updatedAt}</strong></time></span>
@@ -104,7 +104,7 @@ const rankingsJsonLd = [
       <div class="section-head">
         <div>
           <h2 class="section-heading">重点实测主力区 Top 8（#1 — #8）</h2>
-          <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">按 48 家新排序榜单排列，展示起步单价、每 GB 算术成本与官方深度档案入口。</p>
+          <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">按梯子榜 48 家最新排序展示，包含起步月费、线路协议、倍率核验与深度评测入口。</p>
         </div>
         <a href="/posts/jichang-tuijian-2026/" class="section-sublink">阅读详细测评文章 →</a>
       </div>
@@ -144,7 +144,6 @@ const rankingsJsonLd = [
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); flex-wrap: wrap;">
               <div>
                 <span style="font-size: 1.05rem; font-weight: 900; color: var(--orange);">{a.price}</span>
-                <span style="font-size: 0.78rem; color: var(--accent); font-weight: 700; margin-left: 6px;">({a.unitCost})</span>
                 {a.couponCode ? (
                   <span style="margin-left: 8px; display: inline-flex; align-items: center; gap: 5px;">
                     <code class="cp-code">{a.couponCode}</code>
@@ -169,8 +168,8 @@ const rankingsJsonLd = [
     <div id="listed-section" style="margin-bottom: 40px;">
       <div class="section-head">
         <div>
-          <h2 class="section-heading">在营资料核验区（#9 — #48，剔除 #39–#40 预警）</h2>
-          <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">以下 {listedAirports.length} 家按 48 家新档案序号排列，均含公开套餐算术对比，建议首次购买先选月付试水。</p>
+          <h2 class="section-heading">在营资料收录区（#9 — #48，剔除 #39–#40 预警）</h2>
+          <p style="font-size: 0.86rem; color: var(--muted); margin-top: 4px;">以下 {listedAirports.length} 家按梯子榜 48 家最新档案序号排列，均展示公开套餐起步价与线路规格，建议首次购买先选月付试水。</p>
         </div>
       </div>
 
@@ -192,7 +191,7 @@ const rankingsJsonLd = [
               </div>
               <div style="text-align: right; flex-shrink: 0;">
                 <div style="font-size: 0.96rem; font-weight: 850; color: var(--orange);">{a.price}</div>
-                <div style="font-size: 0.72rem; color: var(--accent); font-weight: 700;">{a.unitCost}</div>
+                <div style="font-size: 0.72rem; color: var(--muted);">{a.traffic}</div>
               </div>
             </div>
 
@@ -262,7 +261,7 @@ const rankingsJsonLd = [
     </div>
 
     <div id="disclosure" class="notice" style="margin-top: 28px;">
-      <strong>商业展位与客观排行分离声明：</strong>本站部分注册外链含推广返佣（已统一标注 <code>sponsored</code>）。客观排序、每 GB 成本核算、短板披露与跑路预警完全独立于推广关系，不会因合作而掩盖缺点或保留高危机场。价格以各官网实时页面为准。
+      <strong>推广关系与实测披露声明：</strong>梯子榜（tizibang.best）部分官网直达链接含推广返佣（已统一标注 <code>sponsored</code>）。实测数据、短板披露与高危跑路预警不受合作影响，不会因推广而掩盖高倍率陷阱或保留跑路平台。价格以各官网实时页面为准。
     </div>
   </section>
 
